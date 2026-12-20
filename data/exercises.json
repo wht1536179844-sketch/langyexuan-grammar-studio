@@ -7,7 +7,7 @@
     "v2Questions": 129,
     "withAnswer": 776,
     "withExplanation": 776,
-    "withHint": 573
+    "withHint": 694
   },
   "units": [
     {
@@ -32,7 +32,7 @@
           "zh": "我喜欢她",
           "en": "I like her.",
           "enRaw": "I like her.",
-          "hints": "特殊情况加es 等",
+          "hints": "喜欢=like",
           "explanation": "主语=我=I=第一人称单数，非单三，故谓语like 不需要加s。"
         },
         {
@@ -176,7 +176,7 @@
           "zh": "我想念他们",
           "en": "I miss them.",
           "enRaw": "I miss them.",
-          "hints": "想念=miss",
+          "hints": "",
           "explanation": "主语=我=I=第一人称单数，非单三，故谓语miss 不需加s。"
         }
       ],
@@ -221,7 +221,7 @@
           "zh": "那是她的房子",
           "en": "That is her house.",
           "enRaw": "That is her house.",
-          "hints": "喂=feed, 狗=dog",
+          "hints": "房子=house",
           "explanation": "看上面第1 期的“部分要点内容”就知道，那个=that，是=is，所以还是同样的写法。"
         },
         {
@@ -261,7 +261,7 @@
           "zh": "她穿着她的裙子",
           "en": "She wears her dress.",
           "enRaw": "She wears her dress.",
-          "hints": "喜欢=like，苹果=apple",
+          "hints": "穿=wear，裙子=dress",
           "explanation": "主语=She，谓语=wears，宾语=her dress（其中her 是特殊的形容词，即“限定词”。如上述“部分要点总结”所示）"
         },
         {
@@ -301,7 +301,7 @@
           "zh": "她洗她的脸",
           "en": "She washes her face.",
           "enRaw": "She washes her face.",
-          "hints": "鸟=bird，吃=eat，虫子=bug",
+          "hints": "洗=wash，脸=face",
           "explanation": "此处wash 结尾应+es 来变成单三形式washes，因为该单词结尾是sh，为了使读音更加清晰，让人清楚地听出你结尾加了s，故规\n定-sh 结尾的单词在加s 时，应转而加es。\n具体发音规则，可重看我前几期的视频，有提到过；或在以后我单独开篇讲读音或小语法的时候，关注我的视频教学。"
         },
         {
@@ -333,7 +333,7 @@
           "zh": "我喜欢我们的教室",
           "en": "I like our classroom.",
           "enRaw": "I like our classroom.",
-          "hints": "",
+          "hints": "教室=classroom",
           "explanation": "主语=I，谓语=like，宾语=our classroom（其中our 是特殊的形容词，即“限定词”。如上述“部分要点总结”所示）"
         },
         {
@@ -341,7 +341,7 @@
           "zh": "他骑他的自行车",
           "en": "He rides his bike.",
           "enRaw": "He rides his bike.",
-          "hints": "看见=see，一道彩虹=rainbow",
+          "hints": "骑=ride，自行车=bike",
           "explanation": "主语=He，谓语=rides，宾语=his bike（其中his 是特殊的形容词，即“限定词”。如上述“部分要点总结”所示）"
         },
         {
@@ -349,7 +349,7 @@
           "zh": "我有我的兴趣",
           "en": "I have my interest.",
           "enRaw": "I have my interest.",
-          "hints": "",
+          "hints": "有(此处指拥有)=have，兴趣=interest",
           "explanation": "此处的“有”指的是“拥有”，才能用have，这个很重要！因为在之后的练习中，可能会出现其他的“有”但并不表示“拥有”，就不能\n用have 了，要引起注意。"
         }
       ],
@@ -370,7 +370,7 @@
           "zh": "我们是中国人",
           "en": "We are Chinese.",
           "enRaw": "We are Chinese.",
-          "hints": "可理解为特殊名词，类似I, you, he, them, him 等",
+          "hints": "中国人Chinese，单复数同型",
           "explanation": "主语=我们=We=第一人称复数，非单三=其他=are"
         },
         {
@@ -466,7 +466,7 @@
           "zh": "我是一个天才",
           "en": "I am a genius.",
           "enRaw": "I am a genius.",
-          "hints": "",
+          "hints": "天才=genius",
           "explanation": "主语=我=I，接am。"
         },
         {
@@ -506,7 +506,7 @@
           "zh": "她很聪明",
           "en": "She is clever.",
           "enRaw": "She is clever.",
-          "hints": "",
+          "hints": "聪明=clever",
           "explanation": "主语=她=She=第三人称单数=单三=is"
         },
         {
@@ -543,7 +543,7 @@
           "zh": "这是我的书，但那是你的",
           "en": "This is my book, but that is yours.",
           "enRaw": "This is my book, but that is yours.",
-          "hints": "可理解为特殊名词，类似I, you, he, them, him 等",
+          "hints": "书=book，但=but",
           "explanation": "此处but=但是，属于“连词”，这类词可接一个新句子，故需要再写一个“主谓宾”。下同且不再赘述。\n备注：此处的This is my book 严格讲属于“主系表”，但这个具体会在“（连）系动词”这一节做详解，到时候就知道了，这里都暂\n且当做“主谓宾”理解即可（主系表属于特殊的主谓宾）。下同且不再赘述。"
         },
         {
@@ -607,7 +607,7 @@
           "zh": "那些骨头是它的",
           "en": "Those bones are its.",
           "enRaw": "Those bones are its.",
-          "hints": "女人=woman，丑=ugly[adj.]",
+          "hints": "骨头=bone",
           "explanation": "注意句子后半部分的“它的”实则指的是“它的骨头”，故理解为“它的东西”，即its。"
         },
         {
@@ -623,7 +623,7 @@
           "zh": "我的就是你的",
           "en": "Mine is yours",
           "enRaw": "Mine is yours",
-          "hints": "梨=pear",
+          "hints": "",
           "explanation": "mine 和yours 均为名词属性（本期表格列出的所有单词均如此），所以可放在主语或宾语的位置。\n此处注意：“我的”实则表示“我的东西”，“你的”实则表示“你的东西”，而这个“东西”可以理解为单数或复数（我的一\n个东西或多个东西都是成立的），故be 动词用is 或are 都是正确的。"
         },
         {
@@ -724,7 +724,7 @@
           "zh": "我们早上读书吗？",
           "en": "Do we read books in the morning?",
           "enRaw": "Do we read books in the morning?",
-          "hints": "",
+          "hints": "读=read, （在）早上=in the morning， 少数时间名词要写成“介词+名词”的形式放句子结尾，如这里 的in the morning=在早上",
           "explanation": "此处未指明具体读哪本书，只是概念上提及“书”，故直接写名词的复数形式books，且前面不加任何限定词。下同且不再赘述\nin the morning 是表示时间的“介词短语”，绝大多数情况下，表示时间的状语会放在句子末尾，或有时也能放在句子开头。\n状语具体的摆放位置，后面学到关于“状语”的知识点就能知道，慢慢往下学就行了。\n句子变化：\n陈述句：We read books in the morning. 我们早上读书\n疑问句：Do we read books in the morning? 我们早上读书吗？"
         },
         {
@@ -748,7 +748,7 @@
           "zh": "这座图书馆很漂亮吗？",
           "en": "Is this library pretty?",
           "enRaw": "Is this library pretty?",
-          "hints": "",
+          "hints": "图书馆=library； 漂亮=pretty/beautiful[adj.] 温馨提醒：此题注意“一句一谓”",
           "explanation": "此处注意，助动词用be 动词（此题为is）放开头进行提问，因为主语是this library=单三; 以及如果不补充be 动词，则此句\n缺少谓语动词，故be 作为工具人来补充此句的谓语，以遵循“一句一谓”的原则。下同且不再赘述\n句子变化：\n陈述句：This library is pretty. 这座图书馆很漂亮。\n疑问句：（有be 作助动词，则直接提前即可）Is this library pretty? 这座图书馆很漂亮吗？"
         },
         {
@@ -764,7 +764,7 @@
           "zh": "你老公住在中国吗？",
           "en": "Does your husband live in China?",
           "enRaw": "Does your husband live in China?",
-          "hints": "",
+          "hints": "老公=husband，住在=live in，中国 =China",
           "explanation": "此处注意，“你老公”实则指的是“你的老公”，所以应该翻译成your husband，属于单三。千万别看到your 就以为是第二人称，这\n只是一个形容词而已，主语的主体部分（即名词部分）是“老公husband”，所以仍然属于单三，那么do 就要变成does。\nlive 这里是“不及物动词”，所以后面不能直接接宾语“China”，而是中间要插入介词in（表示在...里面），这个在题目中就提到过，\n就不多赘述。\n句子变化：\n陈述句：Your husband lives in China=你老公住在中国。\n疑问句：Does your husband live in China?=你老公住在中国吗？"
         },
         {
@@ -788,7 +788,7 @@
           "zh": "咱吃晚餐吗？",
           "en": "Do we have supper?",
           "enRaw": "Do we have supper?",
-          "hints": "",
+          "hints": "吃=have，晚餐=supper；此处have 表示任 何“把东西放到口中并吞下”的行为，所以泛指“吃或喝”等动 作",
           "explanation": "此处注意have 的用法，其可表示任何将食物或饮料等放入口中并吞下的动作，所以一般能表示“吃或喝”的动作，例如:\nhave a coffee=喝一杯咖啡，have breakfast=吃早餐，have tea=喝茶等等。所以此处have supper 即表示吃晚餐。\n句子变化：\n陈述句：We have supper=咱吃晚餐。\n疑问句：Do we have supper?=咱吃晚餐吗？"
         },
         {
@@ -796,7 +796,7 @@
           "zh": "你看电视吗？",
           "en": "Do you watch TV?",
           "enRaw": "Do you watch TV?",
-          "hints": "",
+          "hints": "看=watch, 电视=TV；此处watch 指的是“观 看”",
           "explanation": "此处“电视”其实是“电视节目”，且只是概念上提及，即泛指，这样的话前面就无需任何限定词.\n句子变化：\n陈述句：You watch TV. = 你看电视。\n疑问句：Do you watch TV?=你看电视吗?"
         },
         {
@@ -804,7 +804,7 @@
           "zh": "你爸爸开车吗？",
           "en": "Does your father drive?",
           "enRaw": "Does your father drive?",
-          "hints": "",
+          "hints": "爸爸=father，开（驾驶）=drive，车=car； 此处drive 也可单指“开车”这个动作",
           "explanation": "此处仍然注意，主语是“你爸爸”，其实是“你的爸爸”，所以写为your father, 主语的主体名词部分是“爸爸”，故为单三。\ndrive 可以表示“驾驶”，及物动词，比如drive a car 驾驶一辆汽车, drive a bus 驾驶一辆公交车等等，而这词也同样具有不及物\n动词的属性，故也能单独使用且后面不接任何东西（上面提到，不及物动词必须加介词才能再接宾语，当然这里说的是其另一个\n性质：也可以后方不接任何东西。具体学到后面的“及物不及物动词”那一期就能明白，这里不再赘述。）\n所以单独一个drive 作谓语即可表示广义上的“开车”。\n句子变化：\n陈述句：Your father drives=你爸爸开车。\n疑问句：Does your father drive?=你爸爸开车吗？"
         },
         {
@@ -812,7 +812,7 @@
           "zh": "他老婆喜欢冰淇淋吗？",
           "en": "Does his wife like ice cream?",
           "enRaw": "Does his wife like ice cream?",
-          "hints": "",
+          "hints": "老婆=wife，冰淇淋=ice cream;此 处ice=冰，cream=奶油（不可数）",
           "explanation": "此处ice cream 为不可数名词，并且这里也是概念上提及“冰淇淋”这个名词，所以ice cream 前面不接任何限定词。\ndo 记得抢走谓语动词like 的单三形式。\n句子变化：\n陈述句：His wife likes ice cream=他老婆喜欢冰淇淋。\n疑问句：Does his wife like ice cream?=他老婆喜欢冰淇淋吗？"
         },
         {
@@ -844,7 +844,7 @@
           "zh": "这个瓶子在桌子上吗？",
           "en": "Is this bottle on the table?",
           "enRaw": "Is this bottle on the table?",
-          "hints": "",
+          "hints": "瓶子=bottle，在桌子上=on the table; 此处on 是介词，在XXX 上面=on the XXX",
           "explanation": "此处注意：陈述句=这个瓶子在桌子上。但千万别写成This bottle on the table. 因为如果这么写，句子就缺少谓语了。\nThis bottle 是主语，on the table 是介词短语（介词+名词），明显缺少谓语动词，但句意完整，所以必须补充be 动词来满足\n“一句一谓”的要求。所以正确应写为This bottle is on the table.\n句子变化：\n陈述句：This bottle is on the table.=这个瓶子在桌子上。\n疑问句：Is this bottle on the table?=这个瓶子在桌子上吗？"
         },
         {
@@ -897,7 +897,7 @@
           "zh": "他啥时候起床？",
           "en": "When does he get up?",
           "enRaw": "When does he get up?",
-          "hints": "读=read, （在）早上=in the morning， 少数时间名词要写成“介词+名词”的形式放句子结尾，如这里 的in the morning=在早上",
+          "hints": "起床=get up",
           "explanation": "先锁定疑问词“啥时候”=when，接着发现句中的谓语包含具体动作“起床”，故助动词选do；主语=他=he=单三，故助动词do 变单\n三does\n最后写剩下的陈述句=他起床=he get up（注意这里的谓语get 要保持原形，详见上述“要点内容总结”第2 点，下同不再赘述）"
         },
         {
@@ -905,7 +905,7 @@
           "zh": "谁是他们的朋友？",
           "en": "Who is their friend?",
           "enRaw": "Who is their friend?",
-          "hints": "玩=play，足球=football",
+          "hints": "朋友=friend",
           "explanation": "1. Where do you live?\n11. Whose potatoes are those?\n2. When does he get up?\n12. How does it come to my factory?\n3. Who is their friend?\n13. Why do I hate this movie?\n4. Why does Xiaoming learn French?\n14. Why is Xiaohong clever?\n5. How do you feel today?\n15. Where does Xiaoming buy this toy?\n6. Which bike does she ride?\n16. Who touches my cake?\n7. What is your favorite fruit?\n17. Whose gift do you get?\n8. What time do we sleep?\n18. Why do they look at me?\n9. Where do you travel now?\n19. How do you find the thief?\n10. Which season is their favorite?\n20. Who do we help now?\nB站·温州浪叶轩原创\n这里疑问词“谁”问得是主语，故直接写成主谓宾即可，主=Who，谓=is，宾=their friend。"
         },
         {
@@ -921,7 +921,7 @@
           "zh": "你今天感觉怎么样？",
           "en": "How do you feel today?",
           "enRaw": "How do you feel today?",
-          "hints": "图书馆=library； 漂亮=pretty/beautiful[adj.] 温馨提醒：此题注意“一句一谓”",
+          "hints": "感觉=feel，今天=today",
           "explanation": "先锁定疑问词“怎么样”=how，接着发现句中的谓语包含具体动作“感觉”，故助动词选do；主语=你=you=非单三，故助动词do\n保持不变，最后写剩下的陈述句=你今天感觉=you feel today（注意这里的谓语feel 要保持原形，today 是时间名词作状语，直接加\n末尾即可。此处之后的答案解析不再提“时间名词作状语”的知识点）"
         },
         {
@@ -937,7 +937,7 @@
           "zh": "你最喜欢的水果是什么？",
           "en": "What is your favorite fruit?",
           "enRaw": "What is your favorite fruit?",
-          "hints": "老公=husband，住在=live in，中国 =China",
+          "hints": "水果=fruit ，最喜欢的 =favorite[adj.]",
           "explanation": "先锁定疑问词“什么”=what，接着发现句中无具体动作（提醒：“最喜欢的”是修饰成分，这里看的“动作”是指主干部分，也就是主\n谓宾部分的“谓语”是否是具体动作，这个别搞错了！这里的谓语是“是”，并不是具体动作），故助动词选be；\n主语=水果=fruit=单三，故助动词be 变为is，最后写剩下的陈述句=你最喜欢的水果=your favorite fruit"
         },
         {
@@ -945,7 +945,7 @@
           "zh": "我们什么时间睡觉？",
           "en": "What time do we sleep?",
           "enRaw": "What time do we sleep?",
-          "hints": "晚上=in the evening",
+          "hints": "时间=time，睡觉=sleep",
           "explanation": "先锁定疑问词“什么”=what，注意：此处“什么”和“时间”紧密相连，故要在其后直接跟time，形成what time；\n注意：此处的“什么时间”也可以理解为“啥时候”，故也能直接用疑问词“when”。\n接着发现句中的谓语包含具体动作“睡觉”，故助动词选do；主语=我们=we=非单三，故助动词do 保持不变，最后写剩下的\n陈述句=我们睡觉=we sleep"
         },
         {
@@ -953,7 +953,7 @@
           "zh": "你们现在去哪旅游？",
           "en": "Where do you travel now?",
           "enRaw": "Where do you travel now?",
-          "hints": "下午=in the afternoon, 会议=meeting",
+          "hints": "旅游=travel，现在=now",
           "explanation": "先锁定疑问词“哪”=where，接着发现句中的谓语包含具体动作“旅游”，故助动词选do；主语=你们=you=非单三，故助动词do\n保持不变，最后写剩下的陈述句=你们现在去旅游=you travel now（注意：travel 已经表示“去某地旅游”，“去”的含义已经包含在\ntravel 里面了）"
         },
         {
@@ -961,7 +961,7 @@
           "zh": "哪个季节是他们的最爱？",
           "en": "Which season is their favorite?",
           "enRaw": "Which season is their favorite?",
-          "hints": "吃=have，晚餐=supper；此处have 表示任 何“把东西放到口中并吞下”的行为，所以泛指“吃或喝”等动 作",
+          "hints": "季节=season",
           "explanation": "这里疑问词“哪个季节”问得是主语，故直接写成主谓宾即可。\n主语=哪个季节=which season，谓语=是=is，宾语=他们的最爱=their favorite"
         },
         {
@@ -969,7 +969,7 @@
           "zh": "那些是谁的土豆？",
           "en": "Whose potatoes are those?",
           "enRaw": "Whose potatoes are those?",
-          "hints": "看=watch, 电视=TV；此处watch 指的是“观 看”",
+          "hints": "土豆=potato（复数potatoes）",
           "explanation": "先锁定疑问词“谁的”=whose，注意：此处“谁的”和“土豆”紧密相连，故要在其后直接跟potatoes，形成whose potatoes；\n并且根据“那些”推断出“土豆”是复数，故用复数形式potatoes. 接着发现句中无具体动作，故助动词选be（此处相当于中文的“是”）；\n主语=那些=those=非单三，故助动词be 变为are，最后写剩下的陈述句=那些=those"
         },
         {
@@ -985,7 +985,7 @@
           "zh": "我为啥讨厌这部电影？",
           "en": "Why do I hate this movie?",
           "enRaw": "Why do I hate this movie?",
-          "hints": "老婆=wife，冰淇淋=ice cream;此 处ice=冰，cream=奶油（不可数）",
+          "hints": "电影=film/movie，讨厌=hate",
           "explanation": "先锁定疑问词“为啥”=why，接着发现句中的谓语包含具体动作“讨厌”，故助动词选do；主语=我=I=非单三，故助动词do 保持不\n变，最后写剩下的陈述句=我讨厌这部电影=I hate this movie"
         },
         {
@@ -993,7 +993,7 @@
           "zh": "小红为啥聪明？",
           "en": "Why is Xiaohong clever?",
           "enRaw": "Why is Xiaohong clever?",
-          "hints": "做=do，作业=homework",
+          "hints": "聪明=clever[adj.]",
           "explanation": "先锁定疑问词“为啥”=why，接着发现句中无具体动作，故助动词选be；\n主语=小红=Xiaohong=单三，故助动词be 变为is，最后写剩下的陈述句=小红聪明=Xiaohong clever"
         },
         {
@@ -1001,7 +1001,7 @@
           "zh": "小明在哪里买这个玩具？",
           "en": "Where does Xiaoming buy this toy?",
           "enRaw": "Where does Xiaoming buy this toy?",
-          "hints": "窗户=window，白色的=white",
+          "hints": "买=buy，玩具=toy",
           "explanation": "先锁定疑问词“在哪里”=where，接着发现句中的谓语包含具体动作“买”，故助动词选do；主语=小明=Xiaoming=单三，故助动词\ndo 变单三does，最后写剩下的陈述句=小明买这个玩具=Xiaoming buy this toy（注意这里的谓语buy 要保持原形）"
         },
         {
@@ -1017,7 +1017,7 @@
           "zh": "你得到谁的礼物？",
           "en": "Whose gift do you get?",
           "enRaw": "Whose gift do you get?",
-          "hints": "瓶子=bottle，在桌子上=on the table; 此处on 是介词，在XXX 上面=on the XXX",
+          "hints": "得到=get，礼物=gift",
           "explanation": "先锁定疑问词“谁的”=whose，注意：此处“谁的”和“礼物”紧密相连，故要在其后直接跟gift，形成whose gift；\n接着发现句中的谓语包含具体动作“得到”，故助动词选do；主语=你=you=非单三，故助动词do 保持不变，最后写剩下的\n陈述句=你得到=you get"
         },
         {
@@ -1041,7 +1041,7 @@
           "zh": "我们现在帮谁？",
           "en": "Who do we help now?",
           "enRaw": "Who do we help now?",
-          "hints": "老板=boss",
+          "hints": "帮=help",
           "explanation": "先锁定疑问词“谁”=who，接着发现句中的谓语包含具体动作“帮”，故助动词选do；主语=我们=we=非单三，故助动词do 保持不\n变，最后写剩下的陈述句=我们现在帮=we help now"
         }
       ],
@@ -1251,7 +1251,7 @@
           "zh": "小明将要进行一次数学测验。",
           "en": "Xiaoming will have a maths test.",
           "enRaw": "Xiaoming will have a maths test.",
-          "hints": "",
+          "hints": "进行=have，数学=maths，测 验=test",
           "explanation": "及物动词have 能表达很多意思，而此处表示“进行某个动作”，类似的还有have a talk 做一次谈话，have class 上课，\nhave a walk 做一次散步（散个步），have a look 做一次“看”的动作（看一看）等等。"
         },
         {
@@ -1291,7 +1291,7 @@
           "zh": "这些人打算下个月举行一场音乐会",
           "en": "These people will hold a concert next month.",
           "enRaw": "These people will hold a concert next month.",
-          "hints": "",
+          "hints": "下个月=next month（月 =month），举行=hold，音乐会=concert",
           "explanation": "“打算”表明是未来要做的事情，属于“将来时”，故用will do sth.（此处为will hold a concert）"
         },
         {
@@ -1307,7 +1307,7 @@
           "zh": "这支队伍将会非常受欢迎。",
           "en": "This team will be very popular.",
           "enRaw": "This team will be very popular.",
-          "hints": "",
+          "hints": "队伍=team，非常=very，受欢迎 =popular[adj.]",
           "explanation": "此句无具体动作，所以选择be 作为谓语。但因为存在动词老大哥“情态助动词”的缘故，谓语be 只能保持原形。"
         },
         {
@@ -1315,7 +1315,7 @@
           "zh": "他明晚要搬运六台机器",
           "en": "He will carry six machines tomorrow evening.",
           "enRaw": "He will carry six machines tomorrow evening.",
-          "hints": "",
+          "hints": "明晚=tomorrow evening，搬运 =carry，机器=machine",
           "explanation": "“要”体现了“意愿”，某种程度上也可理解为“将来时”，故能使用will 来造句。\n注意machine 机器要用复数形式，因为是“六台”。"
         },
         {
@@ -1323,7 +1323,7 @@
           "zh": "这个邮递员会如何送出这些包裹？",
           "en": "How will this mailman send these packages?",
           "enRaw": "How will this mailman send these packages?",
-          "hints": "",
+          "hints": "邮递员=mailman（mail= 邮件，man=男人），送出=send，包裹=package",
           "explanation": "句子变化：\n陈述句：This mailman will send these packages=这个邮递员会送出这些包裹。\n一般疑问句：Will this mailman send these packages?=这个邮递员会送出这些包裹吗？（提前助动词will）\n特殊疑问句：How will this mailman send these packages?=这个邮递员会如何送出这些包裹？（最前面加how，表示“如何”）"
         },
         {
@@ -1339,7 +1339,7 @@
           "zh": "这头熊明天会参加那项活动",
           "en": "The bear will join that activity tomorrow.",
           "enRaw": "The bear will join that activity tomorrow.",
-          "hints": "",
+          "hints": "熊=bear，参加=join，活动 =activity",
           "explanation": "“明天”表示用将来时。"
         },
         {
@@ -1347,7 +1347,7 @@
           "zh": "巨大的风将会推动这块岩石.",
           "en": "The huge wind will pull this rock.",
           "enRaw": "The huge wind will pull this rock.",
-          "hints": "",
+          "hints": "巨大的=huge[adj.]，风=wind， 推动=push，岩石=rock",
           "explanation": "开头的The 记得加进去，因为是特指这阵大风。"
         },
         {
@@ -1363,7 +1363,7 @@
           "zh": "户外探险会增加我们的知识。",
           "en": "Outdoor adventure will increase our knowledge.",
           "enRaw": "Outdoor adventure will increase our knowledge.",
-          "hints": "",
+          "hints": "户外=outdoor[adj.]，探险 =adventure，增加=increase，知识=knowledge",
           "explanation": "此处主语Outdoor adventure 前面不添加任何限定词，因为没有指向任何一次具体的户外探险，只是概念上的提及。\nB站·温州浪叶轩原创"
         },
         {
@@ -1371,7 +1371,7 @@
           "zh": "那个小女孩为啥打算装饰她的椅子？",
           "en": "Why will that little girl decorate her chair?",
           "enRaw": "Why will that little girl decorate her chair?",
-          "hints": "",
+          "hints": "小=little[adj.]，女孩 =girl，装饰=decorate，椅子=chair",
           "explanation": "此句单词较多，下方列出转化过程。\n先锁定疑问词“为啥”=why，因为此句包含情态助动词（此处是will），故直接选择will 作为提前的助动词；\n最后写剩下的陈述句=那个小女孩装饰她的椅子=that little girl decorate her chair（注意此处谓语decorate 要保持原形）"
         },
         {
@@ -1379,7 +1379,7 @@
           "zh": "他们将在实验室里完成他们的研究吗？",
           "en": "Will they finish their research in the lab?",
           "enRaw": "Will they finish their research in the lab?",
-          "hints": "",
+          "hints": "实验室=lab （laboratory），完成=finish，研究=research（不可数）",
           "explanation": "在实验室里=in the lab/laboratory，介词短语作地点状语放句子结尾。\nresearch 不可数名词，故只能用单数形式。"
         }
       ],
@@ -1432,7 +1432,7 @@
           "zh": "这些人在聊天吗？",
           "en": "Are these people chatting?",
           "enRaw": "Are these people chatting?",
-          "hints": "生日=birthday，派对=party",
+          "hints": "聊天=chat[chatting]",
           "explanation": "“在”=“正在”=进行，故为进行时。但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去进行时”都算正确，\n即are/were chatting 都可以。\n此处注意：进行时必定含有助动词be，故疑问句提前助动词时，一定是提前助动词be。"
         },
         {
@@ -1448,7 +1448,7 @@
           "zh": "昨天下午，Tom 打算离开这块土地",
           "en": "Yesterday afternoon, Tom was leaving this land.",
           "enRaw": "Yesterday afternoon, Tom was leaving this land.",
-          "hints": "输掉=lose, 比赛=match",
+          "hints": "离开=leave，土地=land",
           "explanation": "此处“离开”为短暂动词，故可用进行时表示“将来”。\n注意谓语动词be 要改为过去式was，因为前面提到“昨天下午”，所以是过去的时间。下同不再赘述\n当然这里也可以用be going to do 的格式，例如....., Tom was going to leave this land. 也是对的。"
         },
         {
@@ -1472,7 +1472,7 @@
           "zh": "它正在准备早餐",
           "en": "It is preparing breakfast.",
           "enRaw": "It is preparing breakfast.",
-          "hints": "队伍=team，非常=very，受欢迎 =popular[adj.]",
+          "hints": "准备=prepare[vt.]，早餐=breakfast",
           "explanation": "“正在”=进行，故为进行时。prepare 结尾e 不发音，所以要记得删掉e，然后再加ing。\nbreakfast 一般作不可数名词，除非指“多顿早餐”，但一般没人这么说，所以都是把它作为不可数名词的，故此题写单数形式。"
         },
         {
@@ -1480,7 +1480,7 @@
           "zh": "这些山羊就快死了。",
           "en": "The goats are dying.",
           "enRaw": "The goats are dying.",
-          "hints": "明晚=tomorrow evening，搬运 =carry，机器=machine",
+          "hints": "山羊=goat，死=die[dying][vi.]",
           "explanation": "依然是短暂动词die 变形为dying 表示“将来”的概念，当然也可写为The goats are going to die. 下同不再赘述"
         },
         {
@@ -1488,7 +1488,7 @@
           "zh": "她下周就要回到她的国家",
           "en": "She is going to return to her country next week.",
           "enRaw": "She is going to return to her country next week.",
-          "hints": "邮递员=mailman（mail= 邮件，man=男人），送出=send，包裹=package",
+          "hints": "下周=next week，回=return[vi.]， 国家=country",
           "explanation": "“就要”表示将来，而be going to 相当于will，故is going to return 即will return，即表示将来的动作。\n此句也可写为：She will return to her country next week.或She is returning to her country next week.（短暂动词return 的ing 形式\nreturning 也可以表示将来的动作）"
         },
         {
@@ -1520,7 +1520,7 @@
           "zh": "九个工人正在建造一座牢房",
           "en": "Nine workers are building a jail.",
           "enRaw": "Nine workers are building a jail.",
-          "hints": "巨大的=huge[adj.]，风=wind， 推动=push，岩石=rock",
+          "hints": "工人=worker，建造=build[vt.]， 牢房=jail",
           "explanation": "“正在”=进行，故为进行时。"
         },
         {
@@ -1536,7 +1536,7 @@
           "zh": "这部电影将在十分钟内开始",
           "en": "This movie is starting in ten minutes.",
           "enRaw": "This movie is starting in ten minutes.",
-          "hints": "户外=outdoor[adj.]，探险 =adventure，增加=increase，知识=knowledge",
+          "hints": "在十分钟内=in ten minutes， 开始=begin/start[vi.]，",
           "explanation": "此句利用“短暂动词+ing 表示将来”的概念，即is starting 表示“将要关、将会关”。\n当然也可将is starting 改成will start 或is going to start."
         },
         {
@@ -1544,7 +1544,7 @@
           "zh": "这块钟正在响吗？",
           "en": "Is this clock ringing?",
           "enRaw": "Is this clock ringing?",
-          "hints": "小=little[adj.]，女孩 =girl，装饰=decorate，椅子=chair",
+          "hints": "钟=clock，响=ring[vi.]",
           "explanation": "“正在”=进行，故为进行时。进行时的助动词一定是be，所以用is 提问。\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去进行时”都算正确，即Is 或Was 都可以。"
         },
         {
@@ -1581,7 +1581,7 @@
           "zh": "我已经知道了这个信息",
           "en": "I have known this information.",
           "enRaw": "I have known this information.",
-          "hints": "",
+          "hints": "知道=know[knew/known][vt.]，信息 =information",
           "explanation": "“已经”表明用完成时。此处注意know 的过去分词是known，不规则变化，与其过去式写法不同（过去式=knew）。"
         },
         {
@@ -1613,7 +1613,7 @@
           "zh": "你去哪里了？",
           "en": "Where have you gone?",
           "enRaw": "Where have you gone?",
-          "hints": "去=go[went/gone]",
+          "hints": "",
           "explanation": "疑问词=哪里=where 开头，其次写助动词have，道理与上述第5 题一样，必然是提前助动词have；接着写完剩下的：你去了==you\ngone（这里gone 就是have done 后面的过去分词done）。"
         },
         {
@@ -1621,7 +1621,7 @@
           "zh": "我在中午就已经卖了五个杯子",
           "en": "I had sold five cups at noon.",
           "enRaw": "I had sold five cups at noon.",
-          "hints": "",
+          "hints": "卖=sell[sold/sold]，杯子=cup， 中午=noon（在中午=at noon；at 表示在某个点，中午是一个较 精确的时间点，而不是类似“早上”这么一个较宽的时间范围）",
           "explanation": "在中午=过去时，已经=完成时，故为过去完成时had done，即had sold。"
         },
         {
@@ -1645,7 +1645,7 @@
           "zh": "这只猫已经在广场上等一小时了。",
           "en": "This cat has waited on the square for one hour.",
           "enRaw": "This cat has waited on the square for one hour.",
-          "hints": "",
+          "hints": "广场=square，等=wait[vi.]， 小时=hour",
           "explanation": "此处注意状语的一般摆放顺序：时间状语放末尾，地点状语倒数第二\n此处时间状语=for one hour，放最后；地点状语on the square 放倒数第二。下同且不再赘述"
         },
         {
@@ -1653,7 +1653,7 @@
           "zh": "你的电话响了八秒",
           "en": "Your phone has rung for eight seconds.",
           "enRaw": "Your phone has rung for eight seconds.",
-          "hints": "",
+          "hints": "电话=phone/telephone ，响 =ring[rang/rung][vi.]，秒=second",
           "explanation": "ring 的过去式rang，过去分词rung；\nfor+时间段=做前面的动作（此处为“响”）花了多久，所以是for eight seconds."
         },
         {
@@ -1669,7 +1669,7 @@
           "zh": "他们已经在今天早上逃脱了",
           "en": "They had escaped this morning.",
           "enRaw": "They had escaped this morning.",
-          "hints": "",
+          "hints": "今天早上=this morning，逃 脱、逃跑=escape[vi.]",
           "explanation": "“已经”=完成时，“今天早上”=过去时，所以是过去完成时had done（此处为had escaped）"
         },
         {
@@ -1677,7 +1677,7 @@
           "zh": "我把这份报纸撕了。",
           "en": "I have torn this newspaper.",
           "enRaw": "I have torn this newspaper.",
-          "hints": "",
+          "hints": "撕=tear[tore/torn][vt.] ，报纸 =newspaper",
           "explanation": "注意中文的“把”字句，英文要化成最基础的“主谓宾”格式，即“我撕了这份报纸”，答案如上述所示。"
         },
         {
@@ -1685,7 +1685,7 @@
           "zh": "小红已经说了一千个单词了",
           "en": "Xiaohong has said one thousand words.",
           "enRaw": "Xiaohong has said one thousand words.",
-          "hints": "",
+          "hints": "说=say[said/said][vt.]，一千=one thousand，单词=word",
           "explanation": "“已经”=完成时，所以是have done（此处为has said，注意单三has）\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去完成时”都算正确，即has 或had 都可以。"
         },
         {
@@ -1693,7 +1693,7 @@
           "zh": "这头狼已经呼吸了两分钟",
           "en": "This wolf has breathed for two minutes.",
           "enRaw": "This wolf has breathed for two minutes.",
-          "hints": "",
+          "hints": "狼=wolf，呼吸=breathe[vi.]， 分钟=minute",
           "explanation": "“已经”=完成时，所以是have done（此处为has breathed，注意单三has）\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去完成时”都算正确，即has 或had 都可以。"
         },
         {
@@ -1701,7 +1701,7 @@
           "zh": "在此刻，这些玉米已经长大了。",
           "en": "At this moment, the corn has grown up.",
           "enRaw": "At this moment, the corn has grown up.",
-          "hints": "",
+          "hints": "时刻=moment，在此刻=at this moment，玉米=corn（不可数），长大=grow up[grew/grown]",
           "explanation": "注意corn 是不可数名词，只有单数这一种形式，所以助动词have 变成单三has。\n陈述句中，时间状语At this moment 放开头、结尾都是正确的；疑问句中，则只能放最后。"
         },
         {
@@ -1709,7 +1709,7 @@
           "zh": "每个人都获得了一份奖品。",
           "en": "Everyone has got a prize.",
           "enRaw": "Everyone has got a prize.",
-          "hints": "",
+          "hints": "每个人=everyone（单数），获 得=get[got/got/gotten（过去分词这2 种写法都是正确的）]，奖 品=prize",
           "explanation": "此处got 或gotten 都是对的，而为了简洁，get 的过去分词大多都习惯写为got。\n注意everyone 属于单数，所以助动词have 写成单三形式has。这类带有“every（每个）”字样的单词都是单数形式，例如every person，\nevery student（每一个人，每一个学生）都属于单数。\n其实这个单词是一个组合词，即every（每个）+one（一人）=everyone（每个人）。"
         },
         {
@@ -1717,7 +1717,7 @@
           "zh": "这些鹿在草地上待了三天了。",
           "en": "These deer have stayed on the grass for three days.",
           "enRaw": "These deer have stayed on the grass for three days.",
-          "hints": "",
+          "hints": "鹿=deer（单复数同型），草地 =grass，待、停留=stay，天=day",
           "explanation": "注意此处的deer 是“单复数同型”，即复数也是deer，结尾不加s；类似的单词比如sheep（绵羊）也是单复数同型，一只或多只\n绵羊都只有一个写法sheep。但虽如此，如果是复数，则谓语要进行相应的变形，即写法虽然一样，但实际是复数那就按复数看，\n是单数就按单数看。\n这里的deer 明确说明是“多只鹿”，所以理解为复数，后面助动词用have（而不是has）。\n我现在没在海鲜市场。=I am not in the seafood market now.\n此句无具体动作，所以选用be 作为谓语。同时be 也是助动词，故not 加在be 后面，即am not。"
         },
         {
@@ -1725,7 +1725,7 @@
           "zh": "我们已经忘了那次旅程",
           "en": "We have forgotten that journey.",
           "enRaw": "We have forgotten that journey.",
-          "hints": "",
+          "hints": "忘记=forget[forgot/forgotten][vt.]， 旅程=journey",
           "explanation": "“已经”=完成时，所以是have done（此处为have forgotten）\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去完成时”都算正确，即have 或had 都可以。\nB站·温州浪叶轩原创\n10.5 期（补档）：否定句的底层逻辑\n1.我不喜欢咖啡=I don't like coffee.\n普通主谓宾结构，否定加do not 即可（注意do 的正确形式即可，如单三does，过去式did）\n一定注意，此处的do 本身就是存在的，只是在否定句中，do 不得已而现身罢了（因为not 要加在助动词后面，不然没地方放了，\n所以助动词do 必须显形，才能让not 跟在do 后面形成否定句）\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去时”都算正确，即don't 或didn't 都可以。\n2.她不吃猪肉的=She doesn't eat pork.\n此处注意：一般现在时表示“她”当前具有的属性或特点，或简单理解为“介绍”，即“人物：她。简介：不吃猪肉”。所以这\n句话表示：她平时是不吃猪肉的。\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去时”都算正确，即doesn't 或didn't 都可以。\n3.我们没有木头。=We don't have wood.\n此处注意：have 这里是普通动词（实义动词），所以别把他误以为是助动词的have（完成时才会出现的助动词）。\n一般时态下，我们需要在主语后添加助动词do 的正确形式来表达。\n但原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去时”都算正确，即don't 或didn't 都可以。\n4.他们昨晚没在看电视。=They were not watching TV last night.\n题目已经提示：在=正在，所以写成进行时态。此处were not 或缩合形式weren't 都是正确的。\n5.小红没戴眼镜=Xiaohong doesn't wear glasses.\n注意单三does。\n6.你还没吃完米饭吗？=Haven't you eaten the rice?\n根据题目提示，“还没”标志着这句话用完成时态。\n注意：疑问句的否定句中，助动词要连带着not 一起提前，且必须写为缩合形式。\n7.小明不会去教堂的！=Xiaoming won't go to the church!\n会=will（表示意愿），缩合词will+not=won't。\n既然是将来时，自然也可以使用be going to, 即Xiaoming is not going to go to the church!（注意not 接在助动词is 的后面）\n当然也可以写为Xiaoming is not going to the church!\n8.我感觉不是很好！=I don't feel very good!\n这里可能有同学会写成I feel not very good! 这就错啦！认真看视频的同学就会知道，not 一定要加在助动词后面，而feel 是谓语动\n词（普通动词），并不是助动词哦！所以我们要加上do，再在后面加not 形成don't 才是正确的写法！\n9.我们不庆祝圣诞节=We don't celebrate Christmas.\n原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去时”都算正确，即don't 或didn't 都可以。\n10.他不会把这个秘密告诉你的！=He won't tell you this secret!\n又是经典的“把”字句，但不用理会！咱写自己的主谓宾就行，即“他不会告诉你这个秘密”。\n11.这片云朵不属于我=This cloud does not belong to me.\n原句没给出具体的时间到底是现在还是过去，故此处用“现在或过去时”都算正确，即does not 或did not 都可以。\n12.他们一点信心都没有。=They are not confident at all.\n题目给了形容词：confident，所以这里就没有具体动作啦！故选用be 动词are。at all 放句子结尾，对否定进行强调，也是题目中\n提到过的。\n当然如果你知道“信心”这个词的名词形式confidence，那可以把“有”翻译为“have”，就不需要借助be 动词了。写为：\nThey don't have any confidence at all!（补充知识：此处一般搭配any（任何），与后面的at all 形成逻辑上的关联）\n13.我不需要你的道歉！= I don't need your apology!\n原句虽然没给出具体的时间到底是现在还是过去，但这句话一定是当着你面说的，所以用现在时。\n14.小强为啥不给我袜子？=Why doesn't Xiaoqiang give me the sock?\n1. I don't like coffee.\n11. This cloud does not belong to me.\n2. She does not eat pork.\n12. They are not confident at all.\n3. We don't have wood.\n13. I don't need your apology!\n4. They were not watching TV last night.\n14. Why doesn't Xiaoqiang give me the sock?\n5. Xiaohong doesn't wear glasses.\n15. Didn't he pass the exam yesterday?\n6. Haven't you eaten the rice?\n16. Can't he break this rule?\n7. Xiaoming won't go to the church!\n17. What haven't these people finished?\n8. I don't feel very good!\n18. At 7 last night, they weren't swimming.\n9. We don't celebrate Christmas.\n19. I am not in the seafood market now.\n10. He won't tell you this secret!\n20. They don't understand anything at all.\nB站·温州浪叶轩原创\nWhy 开头自然不用多讲，这里谓语部分有具体动作“给”，所以助动词是do（这里是does）。然后既然是否定句的疑问句，那自\n然要用缩合形式doesn't，后面的话按照陈述句的正常语序写下来即可。\n15.他昨天没通过这次考试吗？=Didn't he pass the exam yesterday?\n“昨天”=过去时，所以助动词用did，记住要用缩合形式提问，即Didn't。\n16.他无法打破这个规则吗？=Can't he break this rule?\n此处包含情态助动词can't，疑问句自然要提前这个地位最高的助动词，所以Can't 放开头，下面按陈述句语序写即可。\n17.这些人还有什么没做完？=What haven't these people finished?\nWhat 开头，这个没啥好说的。“还....没”就能感受到这句话是完成时，所以助动词have 提前，并用缩合形式haven't 表示否定。\n接着按陈述句语序写下来即可，finish 改为过去分词形式finished。\n18.昨晚7 点，他们没在游泳。=At 7 last night, they weren't swimming.\n“在”相当于“正在”，选用进行时。助动词部分，否定可以写为were not 或weren't.\n他们啥也不明白。=They don't understand anything at all.\n转换成主谓宾格式：他们不明白任何东西。\n上述第12 题提到过，否定句中，any 和最后的状语at all 可以形成逻辑关联，对否定进行强调，\n而这里也存在组合词anything（即any（任何）+thing（东西）），可以看到里面包含一个any，也表示“任何”，故也能与最后\n的at all 形成逻辑关联，故at all 放在句子末尾。"
         }
       ],
@@ -1762,7 +1762,7 @@
           "zh": "修饰变从句：I bought which/that/省略",
           "en": "which/that/省略I bought yesterday",
           "enRaw": "which/that/省略I bought yesterday",
-          "hints": "丢=lose[lost/lost][vt.]，钥匙 =key",
+          "hints": "",
           "explanation": "4.合并：（将第3 步的整个从句贴到被修饰词“picture”之后）：\nThis is the picture which/that/省略I bought yesterday.\n他帮助了那个丢了钥匙的男孩。=He helped that boy who lost the key.\n1.先写主干：他帮助了那个男孩=He helped that boy. (即删除“丢了钥匙的”）"
         },
         {
@@ -1770,7 +1770,7 @@
           "zh": "她喜欢使其放松的古典音乐。",
           "en": "She likes classical music which relaxes her.",
           "enRaw": "She likes classical music which relaxes her.",
-          "hints": "",
+          "hints": "使...放松=relax，古典的 =classical[adj.]",
           "explanation": "1.先写主干：她喜欢古典音乐=She likes classical music. (即删除“使其放松的”）\n2.再写修饰：即修饰成分+被修饰词=“使其放松的”+“古典音乐”=古典音乐使其放松=The classical music relaxes her.\n3.修饰变从句：which/that relaxes her. 此处which/that 在从句中作“主语”，故无法省略。\n4.合并：（将第3 步的整个从句贴到被修饰词“music”之后）：\nShe likes classical music which/that relaxes her."
         },
         {
@@ -1778,7 +1778,7 @@
           "zh": "他昨晚提到的解决方案很有用。",
           "en": "The solution he mentioned last night is useful.",
           "enRaw": "The solution he mentioned last night is useful.",
-          "hints": "",
+          "hints": "提到=mention[vt.]，解决方 案=solution，有用的/有帮助的=useful/helpful[adj.]",
           "explanation": "1. This is the picture I bought yesterday.\n11. He lives in a mansion whose windows face south.\n2. We need a person who can speak German.\n12. Who is the girl that is talking?\n3. He helped that boy who lost the key.\n13. This bedroom is the place in which he takes photos.\n4. She likes classical music which relaxes her.\n14. This professor is the scientist who invented bulbs.\n5. The solution he mentioned last night is useful.\n15. I have downloaded an APP which can translate ten languages.\n6. He passed me a stamp that I like.\n16. This theory that explains the universe is wrong.\n7. That is the reason why Xiaoming refused treatment.\n17. Those kids who are shouting in the classroom are very angry.\n8. Xiaohong built a library that contains many old books.\n18. Those are not the concepts I believe.\n9. Hangzhou is the city where they live.\n19. I miss those months when we went to school.\n10. I know a cleaner who works in this stadium.\n20. The moment we first met has become my eternal memory.\n英语学习Q 群：278621321\nB站·温州浪叶轩原创\n1.先写主干：解决方案很有用=The solution is useful. (即删除“他昨晚提到的”）\n2.再写修饰：即修饰成分+被修饰词=“他昨晚提到的”+“解决方案”=\n他昨晚提到了这个解决方案=He mentioned the solution last night.\n3.修饰变从句：He mentioned which/that/省略last night. ===which/that/省略he mentioned last night.\n4.合并（将第3 步的整个从句贴到被修饰词“solution”之后）：\nThe solution which/that/省略he mentioned last night is useful."
         },
         {
@@ -1786,7 +1786,7 @@
           "zh": "他递给了我一张我喜欢的邮票。",
           "en": "He passed me a stamp that I like.",
           "enRaw": "He passed me a stamp that I like.",
-          "hints": "",
+          "hints": "传递、递给=pass，邮票=stamp",
           "explanation": "1.先写主干：他递给了我一张邮票=He passed me a stamp. (即删除“我喜欢的”）\n2.再写修饰：即修饰成分+被修饰词=“我喜欢的”+“邮票”=我喜欢这张邮票=I like this stamp.\n3.修饰变从句：I like which/that/省略=== which/that/省略I like\n4.合并：（将第3 步的整个从句贴到被修饰词“stamp”之后）：\nHe passed me a stamp which/that/省略I like."
         },
         {
@@ -1794,7 +1794,7 @@
           "zh": "那就是小明拒绝治疗的原因。",
           "en": "That is the reason why Xiaoming refused treatment.",
           "enRaw": "That is the reason why Xiaoming refused treatment.",
-          "hints": "",
+          "hints": "拒绝=refuse[vi.] ，治疗 =treatment[n.名词]，原因=reason",
           "explanation": "1.先写主干：那就是原因=That is the reason. (即删除“小明拒绝治疗的”）\n2.再写修饰：即修饰成分+被修饰词=“小明拒绝治疗的”+“原因”=小明由于这个原因拒绝治疗\n=Xiaoming refused treatment for that reason.\n3.修饰变从句：Xiaoming refused treatment for which === 以下列出所有变化形式：\n1.for which Xiaoming refused treatment\n2.why Xiaoming refused treatment\n3.which/that/省略Xiaoming refused treatment for\n4.合并：（将第3 步的整个从句贴到被修饰词“reason”之后）：\nThat is the reason why/for which Xiaoming refused treatment.\nThat is the reason which/that/省略Xiaoming refused treatment for."
         },
         {
@@ -1802,7 +1802,7 @@
           "zh": "小红建了一座包含很多旧书的图书馆。",
           "en": "Xiaohong built a library that contains many old books.",
           "enRaw": "Xiaohong built a library that contains many old books.",
-          "hints": "",
+          "hints": "建立 =build[built/built][vt.]，包含=contain[vt.]，旧的=old[adj.]，图书 馆=library",
           "explanation": "1.先写主干：小红建了一座图书馆=Xiaohong built a library. (即删除“包含很多旧书的”）\n2.再写修饰：即修饰成分+被修饰词=“包含很多旧书的”+“图书馆”=图书馆包含很多旧书=The library contains many old books.\n3.修饰变从句：which/that contains many old books. 此处which/that 在从句中作“主语”，故无法省略。\n4.合并：（将第3 步的整个从句贴到被修饰词“library”之后）：\nXiaohong built a library which/that contains many old books."
         },
         {
@@ -1818,7 +1818,7 @@
           "zh": "我认识一位在体育馆工作的清洁工。",
           "en": "I know a cleaner who works in this stadium.",
           "enRaw": "I know a cleaner who works in this stadium.",
-          "hints": "",
+          "hints": "认识=know，工作 =work[vi.]，体育馆=stadium，清洁工=cleaner",
           "explanation": "1.先写主干：我认识一位清洁工=I know a cleaner. (即删除“在体育馆工作的”）\n2.再写修饰：即修饰成分+被修饰词=“在体育馆工作的”+“清洁工”=清洁工在体育馆工作=The cleaner works in this stadium.\n3.修饰变从句：who/that works in this stadium. 此处who/that 在从句中作“主语”，故无法省略。\n4.合并：（将第3 步的整个从句贴到被修饰词“cleaner”之后）：\nI know a cleaner who/that works in this stadium."
         },
         {
@@ -1826,7 +1826,7 @@
           "zh": "他住在一栋窗户朝南的大厦里。",
           "en": "He lives in a mansion whose windows face south.",
           "enRaw": "He lives in a mansion whose windows face south.",
-          "hints": "",
+          "hints": "窗户=window， 朝向、面朝=face[vt.]，南面=south，大厦=mansion",
           "explanation": "1.先写主干：他住在一栋大厦里=He lives in a mansion. (即删除“窗户朝南的”）\n2.再写修饰：即修饰成分+被修饰词=“窗户朝南的”+“大厦”=大厦的窗户朝南=The mansion's windows face south.\n3.修饰变从句：whose windows face south.\nwhose 无法省略\n4.合并：（将第3 步的整个从句贴到被修饰词“mansion”之后）：\nHe lives in a mansion whose windows face south."
         },
         {
@@ -1842,7 +1842,7 @@
           "zh": "这间卧室就是他拍照的地方。",
           "en": "This bedroom is the place in which he takes photos.",
           "enRaw": "This bedroom is the place in which he takes photos.",
-          "hints": "",
+          "hints": "卧室=bedroom（组合词：bed= 床，room=房间），拍照=take photos（take 拍，photo 照片）， 地方=place",
           "explanation": "1.先写主干：这间卧室就是地方= This bedroom is the place. (即删除“他拍照的”）\n2.再写修饰：即修饰成分+被修饰词=“他拍照的”+“地方”=他在这个地方拍照=He takes photos in this place.\nB站·温州浪叶轩原创\n3.修饰变从句：He takes photos in which=== 以下列出所有变化形式：\n1.in which he takes photos\n2.where he takes photos (带介词（此处是in）且表示地点，所以变where）\n3.which/that/省略he takes photos in\n4.合并：（将第3 步的整个从句贴到被修饰词“place”之后）：\nThis bedroom is the place where/in which he takes photos.\nThis bedroom is the place which/that/省略he takes photos in."
         },
         {
@@ -1850,7 +1850,7 @@
           "zh": "这位教授就是发明灯泡的科学家。",
           "en": "This professor is the scientist who invented bulbs.",
           "enRaw": "This professor is the scientist who invented bulbs.",
-          "hints": "",
+          "hints": "教授=professor，发明 =invent[vt.]，灯泡=bulb，科学家=scientist",
           "explanation": "1.先写主干：这位教授就是科学家=This professor is the scientist. (即删除“发明灯泡的”）\n2.再写修饰：即修饰成分+被修饰词=“发明灯泡的”+“科学家”=科学家发明灯泡=The scientist invented bulbs.\n3.修饰变从句：who/that invented bulbs. 此处who/that 在从句中作“主语”，故无法省略。\n4.合并：（将第3 步的整个从句贴到被修饰词“scientist”之后）：\nThis professor is the scientist who/that invented bulbs."
         },
         {
@@ -1858,7 +1858,7 @@
           "zh": "我已经下载了一个能翻译十种语言的APP。",
           "en": "I have downloaded an APP which can translate ten languages.",
           "enRaw": "I have downloaded an APP which can translate ten languages.",
-          "hints": "",
+          "hints": "下载 =download[vt.]，翻译=translate[vt.]，语言=language",
           "explanation": "1.先写主干：我已经下载了一个APP=I have downloaded an APP. (即删除“能翻译十种语言的”）\n2.再写修饰：即修饰成分+被修饰词=“能翻译十种语言的”+“APP”=APP 能翻译十种语言= The APP can translate ten languages.\n3.修饰变从句：which/that can translate ten languages. 此处who/that 在从句中作“主语”，故无法省略。\n4.合并：（将第3 步的整个从句贴到被修饰词“APP”之后）：\nI have downloaded an APP which/that can translate ten languages."
         },
         {
@@ -1874,7 +1874,7 @@
           "zh": "那些正在教室里喊叫的孩子们非常生气。",
           "en": "Those kids who are shouting in the classroom are very angry.",
           "enRaw": "Those kids who are shouting in the classroom are very angry.",
-          "hints": "",
+          "hints": "教室=classroom， 喊叫=shout[vi.]，孩子=kid，生气=angry[adj.]",
           "explanation": "1.先写主干：那些孩子们非常生气=Those kids are very angry. (即删除“正在教室里喊叫的”）\n2.再写修饰：即修饰成分+被修饰词=“正在教室里喊叫的”+“孩子们”=孩子们正在教室里喊叫\n= The kids are shouting in the classroom.\n3.修饰变从句：who/that are shouting in the classroom. 此处who/that 在从句中作“主语”，故无法省略。\n4.合并：（将第3 步的整个从句贴到被修饰词“kids”之后）：\nThose kids who/that are shouting in the classroom are very angry."
         },
         {
@@ -1882,7 +1882,7 @@
           "zh": "那些并不是我所相信的概念。",
           "en": "Those are not the concepts I believe.",
           "enRaw": "Those are not the concepts I believe.",
-          "hints": "",
+          "hints": "相信=believe[vt.]，概念 =concept",
           "explanation": "1.先写主干：那些并不是概念=Those are not the concepts. (即删除“我所相信的”）\n2.再写修饰：即修饰成分+被修饰词=“我所相信的”+“概念”=我相信概念= I believe the concepts.\n3.修饰变从句：I believe which/that/省略=== which/that/省略I believe\n4.合并：（将第3 步的整个从句贴到被修饰词“concepts”之后）：\nThose are not the concepts which/that/省略I believe."
         },
         {
@@ -1890,7 +1890,7 @@
           "zh": "我怀念我们上学的那几个月。",
           "en": "I miss those months when we went to school.",
           "enRaw": "I miss those months when we went to school.",
-          "hints": "",
+          "hints": "怀念、想念=miss[vt.]， 日、月、年=day, month, year",
           "explanation": "1.先写主干：我怀念那几个月=I miss those months. (即删除“我们上学的”）\n2.再写修饰：即修饰成分+被修饰词=“我们上学的”+“那几个月”=我们在那几个月上学= we went to school in those months.\n3.修饰变从句：we went to school in which=== 以下列出所有变化形式：\n1.in which we went to school\n2.when/省略we went to school (带介词[此处是in]且表示时间，所以变when）\n3.which/that/省略we went to school in （虽然对，但表时间的定语从句很少这么写）\n4.合并：（将第3 步的整个从句贴到被修饰词“months”之后）：\nI miss those months 省略/when/in which we went to school.\nI miss those months which/that/省略we went to school in. （虽然对，但表时间的定语从句很少这么写）"
         },
         {
@@ -1898,7 +1898,7 @@
           "zh": "我们第一次见面的时刻已成为我永恒的记忆。",
           "en": "The moment we first met has become my eternal memory.",
           "enRaw": "The moment we first met has become my eternal memory.",
-          "hints": "",
+          "hints": "第一次 =first[adv.]，见面=meet[met/met][vt.]，时刻=moment，成为 =become[became/become]，永恒的=eternal，记忆=memory",
           "explanation": "1.先写主干：时刻已成为我永恒的记忆=The moment has become my eternal memory. (即删除“我们第一次见面的”）\n2.再写修饰：即修饰成分+被修饰词=“我们第一次见面的”+“时刻”=我们在那个时刻第一次见面\n= we first met at that moment.\n3.修饰变从句：we first met at which=== 以下列出所有变化形式：\n1.at which we first met\n2.when/省略we first met (带介词[此处是at]且表示时间，所以变when；when 可省略）\n3.which/that/省略we first met at（虽然对，但表时间的定语从句很少这么写）\n4.合并：（将第3 步的整个从句贴到被修饰词“place”之后）：\nThe moment 省略/when/at which we first met has become my eternal memory.\nThe moment which/that/省略we first met at has become my eternal memory.（虽然对，但表时间的定语从句很少这么写）"
         }
       ],
@@ -1943,7 +1943,7 @@
           "zh": "那座城堡，其屋顶是红色的，是我的。",
           "en": "That castle, whose roof is red, is mine.",
           "enRaw": "That castle, whose roof is red, is mine.",
-          "hints": "包括as",
+          "hints": "城堡=castle，屋顶=roof",
           "explanation": "例1（如答案所示）：\n主干1：那座城堡是我的=That castle is mine.\n修饰1：（那座城堡的）屋顶是红色的=That castle's roof is red.\n修饰1 变为从句=whose roof is red. 写完后加在主干被修饰词“castle”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==That castle, whose roof is red, is mine. 或者That castle is mine, whose roof is red.\n例2（此处行不通，因为which 无法直接指代castle，原因在于例2 主干的先行词是castle's 而不是castle，详见下述解析）：\n主干2：那座城堡的屋顶是红色的=That castle's roof is red.\n1. My sister, who is a doctor, works overtime every day.\n11. My hometown has a long history, where I have lived for nine\nyears.\n2. This book, which I bought last week, is very interesting.\n12. My aunt, who likes painting, has an art studio.\n3. Our cat, which has brown hair, always makes trouble.\n13. That cat, which I picked up on the street, is very friendly.\n4. That castle, whose roof is red, is mine.\n14. His job, which requires frequent travel, is so exciting.\n5. My neighbor is painting in the yard, who is a painter.\n15.That restaurant, which serves Italian dishes, is always\ncrowded.\n6. Xiaoming is my nephew, who got the first place in the exam.\n16. My laptop, which I often use, needs upgrade.\n7. This park, where we often chatted, has changed a lot.\n17. The song, which I heard from the radio, is lingering in my\nmind.\n8. This machine, whose price is high, runs fast.\n18. The hotel, which opens at 9 in the morning, is so quiet.\n9. My cousin is a musician, who created many songs.\n19. The athlete, who won the gold medal, became a hero.\n10. As everyone sees, that short video is thrilling.\n20. My uncle, who likes hiking, climbed Mount Everest last year.\nB站·温州浪叶轩原创\n修饰2：（那座城堡）是我的=That castle is mine.\n修饰2 变为从句=which is mine. 但此处which 无法直接指代主干的castle，因为主干的先行词是castle's 而非castle，故舍弃此写法"
         },
         {
@@ -1951,7 +1951,7 @@
           "zh": "我的邻居在院子里画画，是一位画家。",
           "en": "My neighbor is painting in the yard, who is a painter.",
           "enRaw": "My neighbor is painting in the yard, who is a painter.",
-          "hints": "提到=mention[vt.]，解决方 案=solution，有用的/有帮助的=useful/helpful[adj.]",
+          "hints": "邻居=neighbor，院子 =yard，画画=paint[vi.]，画家=painter",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：我的邻居在院子里画画=My neighbor is painting in the yard.\n修饰1：（我的邻居）是一位画家=My neighbor is a painter.\n修饰1 变为从句=who is a painter. 写完后加在主干被修饰词“neighbor”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==My neighbor is painting in the yard, who is a painter. 或者My neighbor, who is a painter, is painting in the yard.\n例2：\n主干2：我的邻居是一位画家=My neighbor is a painter.\n修饰2：（我的邻居）在院子里画画=My neighbor is painting in the yard.\n修饰2 变为从句=who is painting in the yard. 写完后加在主干被修饰词“neighbor”之后的常见位置（具体详见上述“部分要点总\n结”第4 点）==My neighbor, who is painting in the yard, is a painter. 或者My neighbor is a painter, who is painting in the yard."
         },
         {
@@ -1975,7 +1975,7 @@
           "zh": "这台机器，其价格很高，运行很快。",
           "en": "This machine, whose price is high, runs fast.",
           "enRaw": "This machine, whose price is high, runs fast.",
-          "hints": "建立 =build[built/built][vt.]，包含=contain[vt.]，旧的=old[adj.]，图书 馆=library",
+          "hints": "机器=machine，价格=price， 高的=high[adj.]，运行=run[vi.]，快=fast[adv.]",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：这台机器运行很快=This machine runs fast.\n修饰1：（这台机器的）价格很高=This machine's price is high.\n修饰1 变为从句=whose price is high. 写完后加在主干被修饰词“machine”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==This machine, whose price is high, runs fast.或者This machine runs fast, whose price is high.\n此处建议选前者，因为读得更通顺。\n例2：此处行不通，详见上述第4 题答案解析“例2”部分。"
         },
         {
@@ -1983,7 +1983,7 @@
           "zh": "我的表弟是一位音乐家，他创作了很多歌曲。",
           "en": "My cousin is a musician, who created many songs.",
           "enRaw": "My cousin is a musician, who created many songs.",
-          "hints": "住=live[vi.]，城市=city",
+          "hints": "表弟=cousin， 音乐家=musician，创作=create[vt.]，歌曲=song",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：我的表弟是一位音乐家=My cousin is a musician.\n修饰1：（我的表弟）创作了很多歌曲=My cousin created many songs.\n修饰1 变为从句=who created many songs. 写完后加在主干被修饰词“cousin”之后的常见位置（具体详见上述“部分要点总结”\n第4 点）\nB站·温州浪叶轩原创\n==My cousin is a musician, who created many songs. 或者My cousin, who created many songs, is a musician.\n例2：\n主干2：我的表弟创作了很多歌曲=My cousin created many songs.\n修饰2：（我的表弟）是一位音乐家=My cousin is a musician.\n修饰2 变为从句=who is a musician. 写完后加在主干被修饰词“cousin”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==My cousin, who is a musician, created many songs. 或者My cousin created many songs, who is a musician.\n此处建议选前者，因为读得更通顺。"
         },
         {
@@ -1991,7 +1991,7 @@
           "zh": "正如大家所看到的，那个短视频很刺激。",
           "en": "As everyone sees, that short video is thrilling.",
           "enRaw": "As everyone sees, that short video is thrilling.",
-          "hints": "认识=know，工作 =work[vi.]，体育馆=stadium，清洁工=cleaner",
+          "hints": "大家=everyone， 看到=see，短的=short[adj.]，视频=video，刺激的=thrilling[adj.]",
           "explanation": "此处有“正如”，那修饰成分（即非限定从）已经确定是“正如大家所看到的”，故只有一种写法。\n主干1：那个短视频很刺激=That short video is thrilling.\n修饰1（直接是从句，as 指代整个主干1）：正如大家所看到的=As everyone sees.\nas 作为非限定从的引导词，可以放在任意位置，如句首、句中和句尾。\n句首：As everyone sees, that short video is thrilling.\n句中：That short video, as everyone sees, is thrilling. 或者That short video is, as everyone sees, thrilling.\n此处前者的格式用得更多。\n句尾：That short video is thrilling, as everyone sees."
         },
         {
@@ -1999,7 +1999,7 @@
           "zh": "我的家乡有一段很长的历史，我在家乡住九年了。",
           "en": "My hometown has a long history, where I have lived for nine years.",
           "enRaw": "My hometown has a long history, where I have lived for nine years.",
-          "hints": "窗户=window， 朝向、面朝=face[vt.]，南面=south，大厦=mansion",
+          "hints": "家乡 =hometown，历史=history",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：我的家乡有一段很长的历史=My hometown has a long history.\n修饰1：我（在家乡）住九年了=I have lived in the hometown for nine years.\n修饰1 变为从句=where I have lived for nine years. 写完后加在主干被修饰词“hometown”之后的常见位置（具体详见上述“部分\n要点总结”第4 点）\n==My hometown has a long history, where I have lived for nine years.\n或者My hometown, where I have lived for nine years, has a long history.\n例2：\n主干2：我的表弟创作了很多歌曲=My cousin created many songs.\n修饰2：（我的表弟）是一位音乐家=My cousin is a musician.\n修饰2 变为从句=who is a musician. 写完后加在主干被修饰词“cousin”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==My cousin, who is a musician, created many songs. 或者My cousin created many songs, who is a musician.\n此处建议选前者，因为读得更通顺。"
         },
         {
@@ -2015,7 +2015,7 @@
           "zh": "那只猫（我在街上捡到的）非常友好。",
           "en": "That cat, which I picked up on the street, is very friendly.",
           "enRaw": "That cat, which I picked up on the street, is very friendly.",
-          "hints": "题目中的括号是为了 便于理解非限定从，句子正常翻译即可，不需要添加括号；街道 =street，捡到=pick up，友好的=friendly[adj.]",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：那只猫非常友好=That cat is very friendly.\n修饰1：我在街上捡到（一只猫）=I picked up a cat on the street.\n修饰1 变为从句=which I picked up on the street. 写完后加在主干被修饰词“cat”之后的常见位置（具体详见上述“部分要点总结”\n第4 点）\n==That cat, which I picked up on the street, is very friendly. 或者That cat is very friendly, which I picked up on the street.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：我在街上捡到一只猫=I picked up a cat on the street.\n修饰2：（那只猫）非常友好=That cat is very friendly.\n修饰2 变为从句=which is very friendly. 写完后加在主干被修饰词“cat”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n== I picked up a cat, which is very friendly, on the street. 或者I picked up a cat on the street, which is very friendly.\nB站·温州浪叶轩原创"
         },
         {
@@ -2023,7 +2023,7 @@
           "zh": "他的工作（要求频繁的出差）非常刺激。",
           "en": "His job, which requires frequent travel, is so exciting.",
           "enRaw": "His job, which requires frequent travel, is so exciting.",
-          "hints": "教授=professor，发明 =invent[vt.]，灯泡=bulb，科学家=scientist",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：他的工作非常刺激=His job is so exciting.\n修饰1：（他的工作）要求频繁的出差=His job requires frequent travel.\n修饰1 变为从句=which requires frequent travel. 写完后加在主干被修饰词“job”之后的常见位置（具体详见上述“部分要点总结”\n第4 点）\n==His job, which requires frequent travel, is so exciting.或者His job is so exciting, which requires frequent travel.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：他的工作要求频繁的出差=His job requires frequent travel.\n修饰2：（他的工作）非常刺激=His job is so exciting.\n修饰2 变为从句=which is so exciting. 写完后加在主干被修饰词“job”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==His job requires frequent travel, which is so exciting.或者His job, which is so exciting, requires frequent travel.\n此处建议选后者，因为读得更通顺。"
         },
         {
@@ -2031,7 +2031,7 @@
           "zh": "那家餐厅（供应意大利菜）总是很拥挤。",
           "en": "That restaurant, which serves Italian dishes, is always crowded.",
           "enRaw": "That restaurant, which serves Italian dishes, is always crowded.",
-          "hints": "餐厅=restaurant， 供应=provide/serve[vt.]，意大利的=Italian[adj.]，菜=dish，总是 =always[adv.]，拥挤的=crowded[adj.]",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：那家餐厅总是很拥挤=That restaurant is always crowded.\n修饰1：（那家餐厅）供应意大利菜=That restaurant serves Italian dishes.\n修饰1 变为从句=which serves Italian dishes. 写完后加在主干被修饰词“restaurant”之后的常见位置（具体详见上述“部分要点\n总结”第4 点）\n==That restaurant, which serves Italian dishes, is always crowded.\n或者That restaurant is always crowded, which serves Italian dishes.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：那家餐厅供应意大利菜=That restaurant serves Italian dishes.\n修饰2：（那家餐厅）总是很拥挤=That restaurant is always crowded.\n修饰2 变为从句=which is always crowded. 写完后加在主干被修饰词“restaurant”之后的常见位置（具体详见上述“部分要点总\n结”第4 点）\n==That restaurant serves Italian dishes, which is always crowded.\n或者That restaurant, which is always crowded, serves Italian dishes.\n此处建议选后者，因为读得更通顺。"
         },
         {
@@ -2039,7 +2039,7 @@
           "zh": "我的笔记本电脑（我经常使用的）需要升级。",
           "en": "My laptop, which I often use, needs upgrade.",
           "enRaw": "My laptop, which I often use, needs upgrade.",
-          "hints": "笔记本电脑 =laptop，使用=use[vt.]，升级=upgrade[n.名词]",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：我的笔记本电脑需要升级=My laptop needs upgrade.\n修饰1：我经常使用（我的笔记本电脑）=I often use my laptop.\n修饰1 变为从句=which I often use. 写完后加在主干被修饰词“laptop”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==My laptop, which I often use, needs upgrade.或者My laptop needs upgrade, which I often use.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：我经常使用我的笔记本电脑=I often use my laptop.\n修饰2：（我的笔记本电脑）需要升级=My laptop needs upgrade.\n修饰2 变为从句=which needs upgrade. 写完后加在主干被修饰词“my laptop”之后的常见位置（具体详见上述“部分要点总结”第4\n点）==I often use my laptop, which needs upgrade."
         },
         {
@@ -2047,7 +2047,7 @@
           "zh": "那首歌（我从收音机那儿听到的）正在我脑海里盘旋。",
           "en": "The song, which I heard from the radio, is lingering in my mind.",
           "enRaw": "The song, which I heard from the radio, is lingering in my mind.",
-          "hints": "收音 机=radio，听到=hear[heard/heard][vt.]，脑海=mind/head，盘旋、 萦绕=linger[vi.]",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：那首歌正在我脑海里盘旋=The song is lingering in my mind.\n修饰1：我从收音机那儿听到（那首歌）=I heard the song from the radio.\n修饰1 变为从句=which I heard from the radio. 写完后加在主干被修饰词“song”之后的常见位置（具体详见上述“部分要点总结”第\n4 点）\n==The song, which I heard from the radio, is lingering in my mind.\n或者The song is lingering in my mind, which I heard from the radio.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：我从收音机那儿听到那首歌=I heard the song from the radio.\n修饰2：（那首歌）正在我脑海里盘旋=The song is lingering in my mind.\n修饰2 变为从句=which is lingering in my mind. 写完后加在主干被修饰词“song”之后的常见位置（具体详见上述“部分要点总结”\n第4 点）\n==I heard the song from the radio, which is lingering in my mind.\n或者I heard the song, which is lingering in my mind, from the radio.\n此处建议选后者，因为读得更通顺。\nB站·温州浪叶轩原创"
         },
         {
@@ -2055,7 +2055,7 @@
           "zh": "这家酒店（早上9 点开放）非常安静。",
           "en": "The hotel, which opens at 9 in the morning, is so quiet.",
           "enRaw": "The hotel, which opens at 9 in the morning, is so quiet.",
-          "hints": "相信=believe[vt.]，概念 =concept",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：这家酒店非常安静=The hotel is so quiet.\n修饰1：（这家酒店）早上9 点开放=The hotel opens at 9 in the morning.\n修饰1 变为从句=which opens at 9 in the morning. 写完后加在主干被修饰词“hotel”之后的常见位置（具体详见上述“部分要点总结”\n第4 点）\n==The hotel, which opens at 9 in the morning, is so quiet.\n或者The hotel is so quiet, which opens at 9 in the morning.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：这家酒店早上9 点开放=The hotel opens at 9 in the morning.\n修饰2：（这家酒店）非常安静=The hotel is so quiet.\n修饰2 变为从句=which is so quiet. 写完后加在主干被修饰词“hotel”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==The hotel opens at 9 in the morning, which is so quiet.\n或者The hotel, which is so quiet, opens at 9 in the morning.\n此处建议选后者，因为读得更通顺。"
         },
         {
@@ -2063,7 +2063,7 @@
           "zh": "这个运动员（赢得了金牌）成了一位英雄。",
           "en": "The athlete, who won the gold medal, became a hero.",
           "enRaw": "The athlete, who won the gold medal, became a hero.",
-          "hints": "怀念、想念=miss[vt.]， 日、月、年=day, month, year",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：这个运动员成了一位英雄=The athlete became a hero.\n修饰1：（这个运动员）赢得了金牌=The athlete won the gold medal.\n修饰1 变为从句=who won the gold medal. 写完后加在主干被修饰词“athlete”之后的常见位置（具体详见上述“部分要点总结”\n第4 点）\n==The athlete, who won the gold medal, became a hero.或者The athlete became a hero, who won the gold medal.\n此处建议选前者，因为更符合原句的意思。\n例2：\n主干2：这个运动员赢得了金牌=The athlete won the gold medal.\n修饰2：（这个运动员）成了一位英雄=The athlete became a hero.\n修饰2 变为从句=who became a hero. 写完后加在主干被修饰词“athlete”之后的常见位置（具体详见上述“部分要点总结”第4\n点）\n==The athlete won the gold medal, who became a hero.或者The athlete, who became a hero, won the gold medal.\n此例两句读得都不太通顺，所以建议只看例1。"
         },
         {
@@ -2071,7 +2071,7 @@
           "zh": "我叔叔（喜欢徒步）去年去攀登珠穆朗玛峰。",
           "en": "My uncle, who likes hiking, climbed Mount Everest last year.",
           "enRaw": "My uncle, who likes hiking, climbed Mount Everest last year.",
-          "hints": "第一次 =first[adv.]，见面=meet[met/met][vt.]，时刻=moment，成为 =become[became/become]，永恒的=eternal，记忆=memory",
+          "hints": "",
           "explanation": "根据“一句一谓”的原则，这里可以选择2 种主干。\n例1（如答案所示）：\n主干1：我叔叔去年去攀登珠穆朗玛峰=My uncle climbed Mount Everest last year.\n修饰1：（我叔叔）喜欢徒步=My uncle likes hiking.\n修饰1 变为从句=who likes hiking. 写完后加在主干被修饰词“uncle”之后的常见位置（具体详见上述“部分要点总结”第4 点）\n==My uncle, who likes hiking, climbed Mount Everest last year.\n或者My uncle climbed Mount Everest last year, who likes hiking.\n此处建议选前者，因为读得更通顺。\n例2：\n主干2：我叔叔喜欢徒步=My uncle likes hiking.\n修饰2：（我叔叔）去年去攀登珠穆朗玛峰=My uncle climbed Mount Everest last year.\n修饰2 变为从句=which climbed Mount Everest last year. 写完后加在主干被修饰词“uncle”之后的常见位置（具体详见上述“部\n分要点总结”第4 点）\n==My uncle likes hiking, who climbed Mount Everest last year.\n或者My uncle, who climbed Mount Everest last year, likes hiking.\n此处建议选后者，因为读得更通顺。"
         }
       ],
@@ -2116,7 +2116,7 @@
           "zh": "参加会议的人们都很专注。",
           "en": "The people attending the conference are all focused.",
           "enRaw": "The people attending the conference are all focused.",
-          "hints": "包括as",
+          "hints": "",
           "explanation": "主干：人们都很专注。The people are all focused.\n修饰：参加会议的；被修饰词“人们people”与修饰成分里的动词“参加attend”属于主动关系，故用现在分词attending，\n所以修饰成分=attending the conference，并加在被修饰词“people”后面作后置修饰。\n合并：The people attending the conference are all focused."
         },
         {
@@ -2148,7 +2148,7 @@
           "zh": "这本被许多小学生读过的小说非常引人入胜。",
           "en": "This novel read by many primary school students is so fascinating.",
           "enRaw": "This novel read by many primary school students is so fascinating.",
-          "hints": "小学生 =primary school student",
+          "hints": "",
           "explanation": "主干：这本小说非常引人入胜。This novel is so fascinating.\n修饰：被许多小学生读过的；被修饰词“小说novel”与修饰成分里的动词“读read”属于被动关系，故用过去分词read，\n所以修饰成分=read by many primary school students，并加在被修饰词“novel”后面作后置修饰。\n合并：This novel read by many primary school students is so fascinating."
         },
         {
@@ -2164,7 +2164,7 @@
           "zh": "这些更喜欢画画的女士很迷人。",
           "en": "These ladies preferring drawing are charming.",
           "enRaw": "These ladies preferring drawing are charming.",
-          "hints": "大家=everyone， 看到=see，短的=short[adj.]，视频=video，刺激的=thrilling[adj.]",
+          "hints": "",
           "explanation": "主干：这些女士很迷人。These ladies are charming.\n修饰：被许多小学生读过的；被修饰词“女士ladies”与修饰成分里的动词“更喜欢prefer”属于主动关系，故用现在分词preferring，\n所以修饰成分=preferring drawing，并加在被修饰词“ladies”后面作后置修饰。\n合并：These ladies preferring drawing are charming."
         },
         {
@@ -2236,7 +2236,7 @@
           "zh": "真正懂化学的人不会骄傲。",
           "en": "The people truly understanding chemistry won't be proud.",
           "enRaw": "The people truly understanding chemistry won't be proud.",
-          "hints": "运动员=athlete, 赢得=win[won/won][vt.]，金的=gold[adj.]，奖牌=medal，成为 =become[became/become]，英雄=hero",
+          "hints": "",
           "explanation": "主干：人不会骄傲。The people won't be proud.\n修饰：真正懂化学的；被修饰词“人people ”与修饰成分里的动词“懂understand”属于主动关系，故用现在分词understanding，\n所以修饰成分=truly understanding chemistry，并加在被修饰词“people”后面作后置修饰。\n合并：The people truly understanding chemistry won't be proud."
         },
         {
@@ -2244,7 +2244,7 @@
           "zh": "这个被偷的花瓶由丝绸所装饰。",
           "en": "This vase stolen is decorated by silk.",
           "enRaw": "This vase stolen is decorated by silk.",
-          "hints": "叔叔=uncle， 徒步=hiking[n.名词",
+          "hints": "",
           "explanation": "主干：这个花瓶由丝绸所装饰。This vase is decorated by silk. （注意加be 动词，因为没be 的话，此句无谓语）\n修饰：被偷的；被修饰词“花瓶vase”与修饰成分里的动词“偷steal”属于被动关系，故用过去分词stolen，\n所以修饰成分=stolen，并加在被修饰词“vase”后面作后置修饰。\n合并：This vase stolen is decorated by silk.\n注意：过去分词done 本身也是形容词，故“单个过去分词”也可以直接放在vase 前面作为其前置修饰词（当普通形容词用），即：\nThis stolen vase is decorated by silk."
         }
       ],
@@ -2281,7 +2281,7 @@
           "zh": "她微笑着告诉我这个事实。",
           "en": "Smiling, she tells me the truth.",
           "enRaw": "Smiling, she tells me the truth.",
-          "hints": "避免=avoid[vt.]，犯错误=make mistakes[字 面：制造=make，错误=mistake[n.]",
+          "hints": "微笑=smile[vi.]，告诉=tell[vt.]， 事实=truth",
           "explanation": "根据“一句一谓”的原则，此句可选择2 个主干。\n例1：\n主干1：她告诉我这个事实。She tells me the truth.\n修饰1：（她）微笑着；被修饰词“她she”与修饰1 里的动词“微笑smile”属于主动关系，故用现在分词smiling，\n所以修饰1=smiling；修饰1 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：She tells me the truth, Smiling.\n句首：Smiling, she tells me the truth.\n句中：She, Smiling, tells me the truth.\n例2：\n主干2：（她）微笑着。He is smiling.\n修饰2：她告诉我这个事实；被修饰词“她she”与修饰2 里的动词“告诉tell”属于主动关系，故用现在分词telling，\n所以修饰2=telling me the truth；修饰2 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：She smiles, telling me the truth.\n5.He, driving on the highway, is making a phone call.\n15.He sits at the corner alone, ignored by everyone in the party.\n6.Deeply moved, she shed tears.\n16.Shocked by the loud noise from the explosion, this boy drops\nhis cup.\n7.He nods happily, encouraging her to share the thoughts.\n17.He stands on the mountaintop, overlooking the valley.\n8.She walks on the bridge, eating a biscuit.\n18.To support environmental protection, they made a decision.\n9.He sits before the screen to write a diary.\n19.They, deeply inspired, start to explore the unknown fields.\n10.She enters the room, her eyes sparkling.\n20.The problem solved, everyone feels relaxed.\nB站·温州浪叶轩原创\n句首：Telling me the truth, she smiles.\n句中：She, telling me the truth, smiles.\n此处3 句自行体会区别（建议选例1）"
         },
         {
@@ -2289,7 +2289,7 @@
           "zh": "这个老人坐在一块石头上喂鸽子。",
           "en": "This old man, sitting on the rock, feeds the pigeons.",
           "enRaw": "This old man, sitting on the rock, feeds the pigeons.",
-          "hints": "面对=face[vt.]，挑战=challenge[n.]，需 要=require/need[vt.][前者更正式]，勇气=courage",
+          "hints": "老人=old man，石头=rock， 喂养=feed[vt.]，鸽子=pigeon",
           "explanation": "根据“一句一谓”的原则，此句可选择2 个主干。\n例1：\n主干1：这个老人喂鸽子。This old man feeds the pigeons.\n修饰1：（这个老人）坐在一块石头上；被修饰词“老人old man”与修饰1 里的动词“坐sit”属于主动关系，故用现在分词sitting，\n所以修饰1=sitting on the rock；修饰1 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：This old man feeds the pigeons, sitting on the rock. （此句相较于其他句，不太合适）\n句首：Sitting on the rock, this old man feeds the pigeons.\n句中：This old man, sitting on the rock, feeds the pigeons.\n例2：\n主干2：这个老人坐在一块石头上。This old man sits on the rock.\n修饰2：（这个老人）喂鸽子；被修饰词“老人old man”与修饰2 里的动词“喂feed”属于主动关系，故用现在分词feeding，\n所以修饰2=feeding the pigeons；修饰2 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：This old man sits on the rock, feeding the pigeons.\n句首：Feeding the pigeons, this old man sits on the rock.\n句中：This old man, feeding the pigeons, sits on the rock."
         },
         {
@@ -2297,7 +2297,7 @@
           "zh": "他在公路上开车，打着电话。",
           "en": "He, driving on the highway, is making a phone call.",
           "enRaw": "He, driving on the highway, is making a phone call.",
-          "hints": "工作=job/work[前者表示“职位、职 责”，后者表示干活儿的“活儿”，请选择合适的词]，设计 =design[vt.]，广告=advertisement[可简写为ad，复数=ads]",
+          "hints": "开车=drive[vi.]，公路=highway， 打电话=make a phone call[字面：做一次“电话拨打”]",
           "explanation": "根据“一句一谓”的原则，此句可选择2 个主干。\n例1：\n主干1：他打着电话。He is making a phone call.\n修饰1：（他）在公路上开车；被修饰词“他he”与修饰1 里的动词“开车drive”属于主动关系，故用现在分词driving，\n所以修饰1=driving on the highway；修饰1 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：He is making a phone call, driving on the highway. （此句不太通顺）\n句首：Driving on the highway, he is making a phone call.\n句中：He, driving on the highway, is making a phone call.\n例2：\n主干2：他在公路上开车。He is driving on the highway.\n修饰2：（他）打着电话；被修饰词“他he”与修饰2 里的动词“打着make”属于主动关系，故用现在分词making，\n所以修饰2=making a phone call；修饰2 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：He is driving on the highway, making a phone call.\n句首：Making a phone call, he is driving on the highway.\n句中：He, making a phone call, is driving on the highway."
         },
         {
@@ -2353,7 +2353,7 @@
           "zh": "被小明拒绝后，小红感到很失望。",
           "en": "Xiaohong, rejected by Xiaoming, feels disappointed.",
           "enRaw": "Xiaohong, rejected by Xiaoming, feels disappointed.",
-          "hints": "责任=duty，研究 =research[vt.]，开发=develop[vt.]，创新的=innovative[adj.]，产 品=product",
+          "hints": "拒绝=reject[vt.]，感到=feel， 失望的=disappointed[adj.]",
           "explanation": "根据“一句一谓”的原则，此句可选择2 个主干。\n注意：此句“后”可以不翻，因为句子前后两个部分的先后顺序不是特别明显，可认为是同时或接近同时发生。\n比如：被小明拒绝的小红感到很失望。这句话也是通顺的，所以就能看出上述特点。下同不再赘述\n例1：\n主干1：小红感到很失望。Xiaohong feels disappointed.\n修饰1：（小红）被小明拒绝后；被修饰词“小红Xiaohong”与修饰1 里的动词“拒绝reject”属于被动关系，故用过去分词rejected，\n所以修饰1=rejected by Xiaoming；修饰1 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：Xiaohong feels disappointed, rejected by Xiaoming. （此句不通顺）\n句首：Rejected by Xiaoming, Xiaohong feels disappointed.\n句中：Xiaohong, rejected by Xiaoming, feels disappointed.\n例2：\n主干2：小红被小明拒绝后。Xiaohong was rejected by Xiaoming. （此处用过去时，因为从句子来看，小红早前就被小明拒绝了）\n修饰2：（小红）感到很失望；被修饰词“小红Xiaohong”与修饰2 里的动词“感到feel”属于主动关系，故用现在分词feeling，\n所以修饰2=feeling disappointed；修饰2 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：Xiaohong was rejected by Xiaoming, feeling disappointed. （此句尚可，但也没例1 通顺）\n句首：Feeling disappointed, Xiaohong was rejected by Xiaoming.\n句中：Xiaohong, feeling disappointed, was rejected by Xiaoming.\n后2 句不通顺，给人感觉就像是：无比失望的小红被小明拒绝了。"
         },
         {
@@ -2369,7 +2369,7 @@
           "zh": "这个厨师做着饭，与她奶奶说话。",
           "en": "The chef, cooking, talks with her grandma.",
           "enRaw": "The chef, cooking, talks with her grandma.",
-          "hints": "大家=everyone[天生单数]， 同意=agree[vt.]，不断地=constantly[adv.]，尝试=try[vt.]，方法 =method",
+          "hints": "",
           "explanation": "主干1：这个厨师与她奶奶说话。The chef talks with her grandma.\nB站·温州浪叶轩原创\n修饰1：（这个厨师）做着饭；被修饰词“厨师chef”与修饰1 里的动词“做着饭cook”属于主动关系，故用现在分词cooking，\n所以修饰1=cooking；修饰1 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：The chef talks with her grandma, cooking.\n句首：Cooking, the chef talks with her grandma.\n句中：The chef, cooking, talks with her grandma.\n例2：\n主干2：这个厨师做着饭。The chef is cooking.\n修饰2：（这个厨师）与她奶奶说话；被修饰词“厨师chef”与修饰2 里的动词“说话talk”属于主动关系，故用现在分词talking，\n所以修饰2=talking with her grandma；修饰2 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：The chef is cooking, talking with her grandma.\n句首：Talking with her grandma, the chef is cooking.\n句中：The chef, talking with her grandma, is cooking."
         },
         {
@@ -2385,7 +2385,7 @@
           "zh": "这个男孩被来自爆炸的巨响吓到，把杯子掉了。",
           "en": "Shocked by the loud noise from the explosion, this boy drops his cup.",
           "enRaw": "Shocked by the loud noise from the explosion, this boy drops his cup.",
-          "hints": "批评=criticize[vt.]，别人 =others ，质疑=question[vt.]，某人自己=oneself，不可取的 =inadvisable[adj.]，不明智的=unwise[adj.]",
+          "hints": "爆炸 =explosion，巨响=loud noise[响亮的=loud[adj.]，噪音=noise]， 吓=shock[vt.]，杯子=cup，掉=drop[vt.]",
           "explanation": "主干1：这个男孩把杯子掉了。This boy drops his cup.\n修饰1：（这个男孩）被来自爆炸的巨响吓到；被修饰词“男孩boy”与修饰1 里的动词“吓到shock”属于被动关系，\n故用过去分词shocked，所以修饰1=Shocked by the loud noise from the explosion；修饰1 作为状语，可放在句首、句中或句末，\n只要读得通就行。\n注意：此处介词短语from the explosion 也是修饰成分（后置修饰），这里放在loud noise 的后面作为其定语，\n所以loud noise from the explosion=来自爆炸的巨响\n合并：\n句末：This boy drops his cup, shocked by the loud noise from the explosion. （此句不太通顺）\n句首：Shocked by the loud noise from the explosion, this boy drops his cup.\n句中：This boy, shocked by the loud noise from the explosion, drops his cup.\n例2：\n主干2：这个男孩被来自爆炸的巨响吓到。This boy is shocked by the loud noise from the explosion.\n修饰2：（这个男孩）把杯子掉了；被修饰词“男孩boy”与修饰2 里的动词“掉drop”属于主动关系，故用现在分词dropping，\n所以修饰2=dropping his cup；修饰2 作为状语，可放在句首、句中或句末，只要读得通就行。\n合并：\n句末：This boy is shocked by the loud noise from the explosion, dropping his cup. （此句更符合原句的动作顺序，先吓到再掉杯）\n句首：Dropping his cup, this boy is shocked by the loud noise from the explosion.\n句中：This boy, dropping his cup, is shocked by the loud noise from the explosion."
         },
         {
@@ -2417,7 +2417,7 @@
           "zh": "这个问题解决了，大家都感到很放松。",
           "en": "The problem solved, everyone feels relaxed.",
           "enRaw": "The problem solved, everyone feels relaxed.",
-          "hints": "",
+          "hints": "问题=problem, 解决 =solve ，大家=everyone[ 天生单数] ，感到=feel ，放松的 =relaxed[adj.]；此句为独立主格",
           "explanation": "此句本身是2 句话，且前后主语不同，所以考虑用“独立主格”。\n1.先写成2 句话，用and 连接=The problem is solved and everyone feels relaxed.\n2.删除中间的and，用逗号代替=The problem is solved, everyone feels relaxed. 但这样一句话2 个谓语，所以考虑将其中一个谓语\n变成非谓语。\n例1：句子前半部分变为非谓语：\n观察前半部分=The problem is solved，此处工具人be 动词（即is）已经无用，因为整个句子多了一个谓语，而此处要变成修饰成\n分，则直接删除工具人is 即可成立，即The problem solved.\n理论依据：be 动词本身就是在句子缺少谓语的情况下补充的，而因为后面的主句“everyone feels relaxed”已经包含谓语feels，所\n以前半部分已经不缺谓语了，故直接删除工具人is 即可。\n合并：\n句末：Everyone feels relaxed, the problem solved.\n句首：The problem solved, everyone feels relaxed. （建议选此句，与原句动作顺序最匹配）\n句中：Everyone, the problem solved, feels relaxed.\n例2：句子后半部分变为非谓语：\n观察后半部分=everyone feels relaxed；此处主语everyone 与谓语feel 属于主动关系，故feel 用现在分词feeling，所以最终结果是\neveryone feeling relaxed.\n合并：\n句末：Everyone feeling relaxed, the problem is solved.\n句首：The problem is solved, everyone feeling relaxed. （建议选此句，与原句动作顺序最匹配）\n句中：The problem, everyone feeling relaxed, is solved."
         }
       ],
@@ -2454,7 +2454,7 @@
           "zh": "他避免了犯错。",
           "en": "He avoided making mistakes.",
           "enRaw": "He avoided making mistakes.",
-          "hints": "",
+          "hints": "避免=avoid[vt.]，犯错误=make mistakes[字 面：制造=make，错误=mistake[n.]",
           "explanation": "主语=他=He，谓语=避免了=avoided，宾语=犯错（名词性成分）=making mistakes。\n合并：He avoided making mistakes.\n注意：avoid 后的非谓语常接doing，表示避免这个动作本身。"
         },
         {
@@ -2462,7 +2462,7 @@
           "zh": "面对挑战需要勇气。",
           "en": "Facing challenges requires courage.",
           "enRaw": "Facing challenges requires courage.",
-          "hints": "",
+          "hints": "面对=face[vt.]，挑战=challenge[n.]，需 要=require/need[vt.][前者更正式]，勇气=courage",
           "explanation": "主语=面对挑战（名词性成分）=Facing/To face challenges，谓语=需要=requires，宾语=勇气=courage。\n合并：Facing/To face challenges requires courage.\n注意：\n1.此处的谓语用单三形式requires，具体看上述“部分要点总结”第3 点。\n2.此句主语（名词性成分）属于普通描述，无特别需区分to do 和doing 的需求，故Facing, To face 均可。可参见上述“部分要点\n总结”第1 点。"
         },
         {
@@ -2470,7 +2470,7 @@
           "zh": "他的工作是设计广告。",
           "en": "His job is designing ads.",
           "enRaw": "His job is designing ads.",
-          "hints": "",
+          "hints": "工作=job/work[前者表示“职位、职 责”，后者表示干活儿的“活儿”，请选择合适的词]，设计 =design[vt.]，广告=advertisement[可简写为ad，复数=ads]",
           "explanation": "主语=他的工作=His job，谓语（系动词）=是=is，表语=设计广告（名词性成分）=designing/to design ads。\n合并：His job is designing/to design ads.\n注意：\n1.此句表语（名词性成分）属于普通描述，无特别需区分to do 和doing 的需求，故designing/to design 均可。\n可参见上述“部分要点总结”第1 点。"
         },
         {
@@ -2486,7 +2486,7 @@
           "zh": "要一直保持乐观是不容易的。",
           "en": "To always stay optimistic is not easy.",
           "enRaw": "To always stay optimistic is not easy.",
-          "hints": "",
+          "hints": "一直=always[adv.]，保持=stay， 乐观的=optimistic[adj.]，容易=easy[adj.]",
           "explanation": "主语=要一直保持乐观（名词性成分）=To always stay optimistic，谓语（系动词）=是=is，表语=不容易的=not easy。\n合并：To always stay optimistic is not easy.\n注意：\n1.此处宾语写明是“要”一直保持乐观，明确表示“目的”并顺带“将来”的意思，故选择to do 更加合适。\n2.此处的谓语用单三形式is，具体看上述“部分要点总结”第3 点。"
         },
         {
@@ -2494,7 +2494,7 @@
           "zh": "小明建议早点睡觉。",
           "en": "Xiaoming suggests sleeping earlier.",
           "enRaw": "Xiaoming suggests sleeping earlier.",
-          "hints": "",
+          "hints": "建议=suggest[vt.]，早点=earlier[adv.]，睡 觉=sleep[vi.]",
           "explanation": "主语=小明=Xiaoming，谓语=建议=suggests，宾语=早点睡觉（名词性成分）=sleeping earlier。\n合并：Xiaoming suggests sleeping earlier.\n注意：\n1.suggest 后的非谓语常接doing，表示提出某个建议本身。"
         },
         {
@@ -2502,7 +2502,7 @@
           "zh": "偶尔遭受失败并不会毁掉一个人。",
           "en": "Suffering from failure at times does not destroy a person.",
           "enRaw": "Suffering from failure at times does not destroy a person.",
-          "hints": "",
+          "hints": "偶尔=at times，遭受 =suffer[vi][后常接介词from 表示遭受来自某处的苦难",
           "explanation": "主语=偶尔遭受失败（名词性成分）=Suffering from failure at times，谓语部分（包括助动词）=并不会毁掉=does not destroy，\n宾语=一个人=a person。\n合并：Suffering from failure at times does not destroy a person.\n注意：\n1.此处助动词用单三形式does，具体看上述“部分要点总结”第3 点。\n2.此处主语用to suffer 的话，会让人感觉你的“目的”就是主动想去承受失败，而这样的表达显然不符合原句的意思，故舍弃。\n5.His job is designing ads.\n15.I don't like watching sunrise by the seaside.\n6.Her advice is to seize the opportunity.\n16.Criticizing others and questioning oneself are inadvisable.\n7.To always stay optimistic is not easy.\n17.Fulfilling promise is my responsibility.\n8.Xiaoming suggests sleeping earlier.\n18.His hobby is analyzing the market trend.\n9.Suffering from failure at times does not destroy a person.\n19.Maintaining curiosity can bring benefit.\n10.Exercising every day is crucial.\n20.Practising a musical instrument weekly can significantly\nimprove your finger dexterity and music expression.\nB站·温州浪叶轩原创"
         },
         {
@@ -2510,7 +2510,7 @@
           "zh": "每天锻炼至关重要。",
           "en": "Exercising every day is crucial.",
           "enRaw": "Exercising every day is crucial.",
-          "hints": "",
+          "hints": "锻炼=exercise[vi.]，至关重要的 =crucial[adj.]",
           "explanation": "主语=每天锻炼（名词性成分）=Exercising/To exercise every day，谓语（系动词）=is，表语=至关重要=crucial。\n合并：Exercising/To exercise every day is crucial.\n注意：\n1.此处谓语用单三形式is，具体看上述“部分要点总结”第3 点。\n2.此句主语（名词性成分）属于普通描述，无特别需区分to do 和doing 的需求，故Exercising/To exercise 均可。可参见上述“部\n分要点总结”第1 点。"
         },
         {
@@ -2526,7 +2526,7 @@
           "zh": "他的责任是研究和开发创新产品。",
           "en": "His duty is researching and developing innovative product.",
           "enRaw": "His duty is researching and developing innovative product.",
-          "hints": "",
+          "hints": "责任=duty，研究 =research[vt.]，开发=develop[vt.]，创新的=innovative[adj.]，产 品=product",
           "explanation": "主语=他的责任=His duty，谓语（系动词）=是=is，\n表语=研究和开发创新产品（名词性成分）=researching and developing innovative product 或to research and to develop innovative\nproduct\n合并：His duty is researching and developing innovative product.\n或His duty is to research and to develop innovative product.\n注意：\n1.此句表语（名词性成分）属于普通描述，无特别需区分to do 和doing 的需求，\n故researching and developing/to research and to develop 均可。可参见上述“部分要点总结”第1 点。\n并且注意：在to research and to develop 中，后面的to 也可以省略（与前面的to 重复，英语忌重复嘛），写为to research and develop。"
         },
         {
@@ -2542,7 +2542,7 @@
           "zh": "大家都同意去不断尝试新方法。",
           "en": "Everyone agrees to constantly try new methods.",
           "enRaw": "Everyone agrees to constantly try new methods.",
-          "hints": "",
+          "hints": "大家=everyone[天生单数]， 同意=agree[vt.]，不断地=constantly[adv.]，尝试=try[vt.]，方法 =method",
           "explanation": "主语=大家=Everyone（“都”不需要翻译，因为“大家”已经包含“都”的意思了），谓语=同意=agrees，\n宾语=去不断尝试新方法（名词性成分）=to constantly try new methods。\n备选：宾语=to keep trying new methods.\n而这里keep 的宾语sth.是“尝试新方法”，所以再次用名词性成分，这里sth 替换为doing sth.，即trying new methods，所以变\n成了to keep “trying new methods”\n列出变化过程：Everyone agrees sth. === Everyone agrees to keep sth.===Everyone agrees to keep trying new methods.\n第1 次变名词性成分\n第2 次变名词性成分\n合并：Everyone agrees to constantly try new methods.\n备选答案：Everyone agrees to keep trying new methods.\n注意：\n1.此处宾语写明是“去”不断尝试新方法，明确表示“目的”并顺带“将来”的意思，故选择to do 更加合适。"
         },
         {
@@ -2558,7 +2558,7 @@
           "zh": "批评别人与质疑自己是不可取的。",
           "en": "Criticizing others and questioning oneself are inadvisable.",
           "enRaw": "Criticizing others and questioning oneself are inadvisable.",
-          "hints": "",
+          "hints": "批评=criticize[vt.]，别人 =others ，质疑=question[vt.]，某人自己=oneself，不可取的 =inadvisable[adj.]，不明智的=unwise[adj.]",
           "explanation": "主语=批评别人与质疑自己（名词性成分）=Criticizing others and questioning oneself 或To criticize others and to question oneself，\n谓语（系动词）=是=are，表语=不可取的=inadvisable。\n合并：Criticizing others and questioning oneself are inadvisable. 或To criticize others and to question oneself are inadvisable.\n并且注意：在To criticize others and to question oneself 中，后面的to 也可以省略（与前面的to 重复，英语忌重复嘛），\n写为To criticize others and question oneself。\n注意：\n1.此处谓语用are，因为主语包含2 个名词性成分，即A and B，所以算作复数。\n进一步解释：虽然1 个名词性成分算作“单三”，即单数，但2 个名词性成分用连词and 接在一起，相当于进行了捆绑，那就是\n算2 个东西，合起来属于复数。\n2.此句主语（名词性成分）属于普通描述，无特别需区分to do 和doing 的需求，\n故To criticize others and to question oneself 或Criticizing others and questioning oneself 均可。\nB站·温州浪叶轩原创\n可参见上述“部分要点总结”第1 点。"
         },
         {
@@ -2574,7 +2574,7 @@
           "zh": "他的爱好是分析市场趋势。",
           "en": "His hobby is analyzing the market trend.",
           "enRaw": "His hobby is analyzing the market trend.",
-          "hints": "",
+          "hints": "爱好=hobby，分析=analyze[vt.]， 市场=market，趋势=trend",
           "explanation": "主语=他的爱好=His hobby，谓语（系动词）=是=is，表语=分析市场趋势（名词性成分）=analyzing/to analyze the market trend。\n合并：His hobby is analyzing the market trend.\n注意：\n1.此处表语用to analyze the market trend 的话，会让人感觉“分析市场趋势”是一次性的动作，非常短暂；而原句说的是“爱好”，\n所以后面表语的内容应该是一种长期的行为，是一个持续的状态，所以用doing（即analyzing）更加符合原句的表意。"
         },
         {
@@ -2582,7 +2582,7 @@
           "zh": "保持好奇心能带来好处。",
           "en": "Maintaining curiosity can bring benefit.",
           "enRaw": "Maintaining curiosity can bring benefit.",
-          "hints": "",
+          "hints": "保持=maintain[vt.], 好奇心 =curiosity，带来=bring[vt.]，好处=benefit",
           "explanation": "主语=保持好奇心（名词性成分）=Maintaining curiosity，谓语（包含助动词）=能带来=can bring，宾语=benefit。\n合并：Maintaining curiosity can bring benefit.\n注意：\n1.此处主语用to maintain curiosity 的话，会让人感觉“保持好奇心”是一次性的动作，非常短暂；而原句准确来说\n是表示“长期保持好奇心”，是一个持续的状态，所以用doing（即maintaining）更加符合原句的表意。\n20.每周练习乐器能明显提高手指灵活性和音乐表达能力。\n=Practising a musical instrument weekly can significantly improve your finger dexterity and music expression.\n主语=每周练习乐器（名词性成分）=Practising a musical instrument weekly，谓语部分（包含助动词与夹杂的副词）\n=能明显提高=can significantly improve，宾语=手指灵活性和音乐表达能力=your finger dexterity and music expression。\n合并：Practising a musical instrument weekly can significantly improve your finger dexterity and music expression.\n注意：\n1.此句主语（名词性成分）建议使用doing 来表示一种长期练习的状态。"
         }
       ],
@@ -2659,7 +2659,7 @@
           "zh": "John 对Mary 的行为感到十分惊讶。",
           "en": "John is very surprised at Mary's action.",
           "enRaw": "John is very surprised at Mary's action.",
-          "hints": "建议=suggest[vt.]，早点=earlier[adv.]，睡 觉=sleep[vi.]",
+          "hints": "行为=action，使..惊讶 =surprise[vt.][如被动，则介词用at",
           "explanation": "感到十分惊讶=被动=very surprised；因为是“被动”，所以接at 介词短语，即surprised at Mary's action\n合并：John is very surprised at Mary's action."
         },
         {
@@ -2768,7 +2768,7 @@
           "zh": "他相信我们能赢得比赛",
           "en": "He believes we can win this match.",
           "enRaw": "He believes we can win this match.",
-          "hints": "",
+          "hints": "相信=believe[vt.]，赢得=win[vt.]， 比赛/竞赛=match/competition。",
           "explanation": "主语=He，谓语=believes，宾语=宾语从句=(that) we can win this match.\n宾语从句是陈述句的话，that 可以省略。"
         },
         {
@@ -2776,7 +2776,7 @@
           "zh": "她说她那时候正在做面条。",
           "en": "She said she was making noodles then.",
           "enRaw": "She said she was making noodles then.",
-          "hints": "",
+          "hints": "说=say[said/said][vt.]，那时候 =then[adv.]，做（制作）=make[made/made][vt.]，面条=noodles",
           "explanation": "then 是时间副词，通常放句子末尾。noodles 是概念上的提及（基础语法的基本概念），所以前面不加任何限定词。"
         },
         {
@@ -2808,7 +2808,7 @@
           "zh": "没人意识到他已经死了。",
           "en": "Nobody realized that he had died.",
           "enRaw": "Nobody realized that he had died.",
-          "hints": "",
+          "hints": "没人=Nobody/No one[天生单数], 意 识=realize[vt.]，死=die[vi.]",
           "explanation": "如果前面用过去时realized，则后面要用过去完成时had died（以前那时候意识到，那自然表示“他以前那时候已经死了”，就是\n过去完成时，下同。）\n如果前面用现在时realizes，则后面要用现在完成时has died，理由同上。\n注意前后时态要保持一致。"
         },
         {
@@ -2816,7 +2816,7 @@
           "zh": "我听说他生病了。",
           "en": "I heard he was ill.",
           "enRaw": "I heard he was ill.",
-          "hints": "",
+          "hints": "听说=hear[heard/heard][vt.]，生病=ill[adj.]",
           "explanation": "此句建议用过去时，因为“听说”通常指的都是“之前在哪儿哪儿听说过某个事情”，当然你硬要用一般现在时也没问题。\n他生病了也基本肯定是过去就生病了，自然也得用过去时。\n宾语从句是陈述句，故引导词that 可省略。I heard (that) he was ill."
         },
         {
@@ -2824,7 +2824,7 @@
           "zh": "他认为努力工作会带来成功。",
           "en": "He thinks hard work will lead to success.",
           "enRaw": "He thinks hard work will lead to success.",
-          "hints": "",
+          "hints": "认为=think[vt.]，努力的、努 力地=hard[adj./adv.]，工作=work[vi.]/[n.]，带来=bring[vt.]/lead to[vi.][字面：导向某处，即“导致某种结果”]，成功=success",
           "explanation": "此句用现在或过去时都是对的。以及宾语从句是陈述句，故引导词that 可省略。He thinks (that) hard work will lead to success.\n如果用过去时，记得后面的will 也要改成过去式would。\n此处的主语可以写hard work（努力的工作，hard 形容词修饰名词work），也可以写working hard (努力地工作，hard 副词修饰\nworking（动词work 的ing 形式））"
         },
         {
@@ -2832,7 +2832,7 @@
           "zh": "我怀疑他是否在说实话。",
           "en": "I doubt if he is telling the truth.",
           "enRaw": "I doubt if he is telling the truth.",
-          "hints": "",
+          "hints": "怀疑=doubt[vt.]，说实话=tell the truth",
           "explanation": "注意此处的if 表示“是否”，可与“whether”互换。\n后面的“说实话”可以用一般过去时，也可以用一般现在时。这里使用“现在进行时”强调他当前正在做这个动作，即“说实话”，\n更加有画面感，因为“正在进行”嘛。"
         },
         {
@@ -2840,7 +2840,7 @@
           "zh": "他们确认小明会按时到达。",
           "en": "They confirmed that Xiaoming would arrive on time.",
           "enRaw": "They confirmed that Xiaoming would arrive on time.",
-          "hints": "",
+          "hints": "确认=confirm[vt.]，按时=on time， 到达=arrive[vi.]（present=到场[adj.]=有水平的同学可以选这个 词）",
           "explanation": "此句不难，也是注意前后时态一致就行。\n如果用present（形容词）表示到场，则应该写为would be present，即They confirmed that Xiaoming would be present on time.\n此处宾从是陈述句，故引导词that 可省略。"
         },
         {
@@ -2856,7 +2856,7 @@
           "zh": "小明想知道他是否会接受邀请。",
           "en": "Xiaoming wonders whether he will accept the invitation.",
           "enRaw": "Xiaoming wonders whether he will accept the invitation.",
-          "hints": "",
+          "hints": "接受=accept[vt.]，邀请 =invitation[n.][邀请=invite[vt.]]",
           "explanation": "后面的“邀请”是从句的宾语，宾语是名词，所以这里的“邀请”应该选用题目给的名词形式invitation。\nwhether 和if 可以互换。"
         },
         {
@@ -2864,7 +2864,7 @@
           "zh": "我不相信他要去国外留学。",
           "en": "I don't believe that he will study abroad.",
           "enRaw": "I don't believe that he will study abroad.",
-          "hints": "",
+          "hints": "相信=believe[vt.] ，学习 =study[vt.]，在国外=abroad[adv.]",
           "explanation": "此处abroad 是副词（一个词做状语），所以可以随便放，但也是通常放在被修饰词后面，这里修饰study，所以放在其之后。\n此处宾从是陈述句，故引导词that 可省略。"
         },
         {
@@ -2872,7 +2872,7 @@
           "zh": "所有人都声称小红会克服这个困难。",
           "en": "Everyone claims Xiaohong will overcome the difficulty.",
           "enRaw": "Everyone claims Xiaohong will overcome the difficulty.",
-          "hints": "",
+          "hints": "所有人=everyone[天生 单数]，声称=claim[vt.]，克服=overcome[vt.]，困难/麻烦/问题 =difficulty/problem/issue",
           "explanation": "Everyone 属于天生单数，故一般现在时的话，claim 要注意单三形式，变成claims\n此处宾从是陈述句，故引导词that 可省略。"
         },
         {
@@ -2888,7 +2888,7 @@
           "zh": "他们问我们喜欢哪些户外活动。",
           "en": "They asked us which outdoor activities we like.",
           "enRaw": "They asked us which outdoor activities we like.",
-          "hints": "",
+          "hints": "户外的=outdoor[adj.]，活 动=activity",
           "explanation": "“哪些”与“户外活动”紧密联系，所以要先说which outdoor activities，然后再写主谓宾，即we like（宾语就是which...，所以\n不用重复写了，主谓we like 就足够了）"
         },
         {
@@ -2904,7 +2904,7 @@
           "zh": "他们确认经理会提供必要的资源去建立研究机构。",
           "en": "They confirmed that the manager will provide necessary resources to",
           "enRaw": "They confirmed that the manager will provide necessary resources to",
-          "hints": "",
+          "hints": "确认 =confirm[vt.] ，经理=manager ，提供=provide[vt.] ，必要的 =necessary[adj.]，资源=resources，建立=found/establish[vt.]， 研究=research，机构/组织=institution/organization",
           "explanation": "establish the research institution.\n此处宾从是陈述句，故引导词that 可省略。\n此句看似很长，实则没啥难度！后面的“去建立”用非谓语to do 即可（此处为to establish）。"
         }
       ],
@@ -2933,7 +2933,7 @@
           "zh": "它是否会呼吸仍然是个问题。",
           "en": "Whether it can breathe is still a question.",
           "enRaw": "Whether it can breathe is still a question.",
-          "hints": "相信=believe[vt.]，赢得=win[vt.]， 比赛/竞赛=match/competition。",
+          "hints": "呼吸=breathe[vi.]，仍然 =still[adv.]，问题=question",
           "explanation": "主语=Whether it can breathe，谓语（系动词）=is，表语=still a question。\n此句也可写为形式主语，即把主语直接扔到句子末尾，然后用it（形式主语）放置在原先的主语位置：（下同不再赘述）\nIt is still a question whether it can breathe."
         },
         {
@@ -2941,7 +2941,7 @@
           "zh": "是否要拒绝这个提议取决于你。",
           "en": "It depends on you whether to refuse this proposal.",
           "enRaw": "It depends on you whether to refuse this proposal.",
-          "hints": "说=say[said/said][vt.]，那时候 =then[adv.]，做（制作）=make[made/made][vt.]，面条=noodles",
+          "hints": "拒绝=refuse[vt.]，提议 =proposal[n.]，取决于=depend on[vi.]",
           "explanation": "此句用了形式主语，实则真正的主语是whether to refuse this proposal。也可将形式主语It 删除，然后把真正主语放回开头，即：\nWhether to refuse this proposal depends on you.\n注意：此处的主语使用了简化形式：疑问词+to do，详见上述“部分要点总结”第2 点。"
         },
         {
@@ -2965,7 +2965,7 @@
           "zh": "这位神秘男子的身份已成为聚焦点。",
           "en": "Who this mysterious man is has become a focal point.",
           "enRaw": "Who this mysterious man is has become a focal point.",
-          "hints": "神秘的=mysterious[adj.]， 男子=man，成为=become[became/become]，聚焦点=focal point。 注意：此处的“...的身份”应转化为疑问句，详见下述“部分要 点总结”或认真看视频",
+          "hints": "",
           "explanation": "....的身份=who，故who 引导，然后直接加普通陈述句即可，理解为“这位神秘男子是谁”（详见上述“部分要点总结”第1 点）。"
         },
         {
@@ -2981,7 +2981,7 @@
           "zh": "他为什么被开除仍然是个谜。",
           "en": "It remains a mystery why he was fired.",
           "enRaw": "It remains a mystery why he was fired.",
-          "hints": "没人=Nobody/No one[天生单数], 意 识=realize[vt.]，死=die[vi.]",
+          "hints": "开除=fire[vt.]，仍然是=remain （也可用is still），谜=mystery",
           "explanation": "此句用了形式主语，实则真正的主语是why he was fired。也可将形式主语It 删除，然后把真正主语放回开头，\n即：Why he was fired remains a mystery."
         },
         {
@@ -2989,7 +2989,7 @@
           "zh": "“他不喜欢这个计划”是很明显的。",
           "en": "It is obvious that he doesn't like this scheme.",
           "enRaw": "It is obvious that he doesn't like this scheme.",
-          "hints": "听说=hear[heard/heard][vt.]，生病=ill[adj.]",
+          "hints": "计划=plan/scheme，明 显的=obvious[adj.]",
           "explanation": "此句用了形式主语，实则真正的主语是that he doesn't like this scheme。也可将形式主语It 删除，然后把真正主语放回开头，\n即：That he doesn't like this scheme is obvious.\n注意：此处的That 不能省略！（详见上述“部分要点总结”第5 点，下同不再赘述）"
         },
         {
@@ -2997,7 +2997,7 @@
           "zh": "在训练中保持热情很重要。",
           "en": "It is important to maintain the enthusiasm in the training.",
           "enRaw": "It is important to maintain the enthusiasm in the training.",
-          "hints": "认为=think[vt.]，努力的、努 力地=hard[adj./adv.]，工作=work[vi.]/[n.]，带来=bring[vt.]/lead to[vi.][字面：导向某处，即“导致某种结果”]，成功=success",
+          "hints": "保持=maintain[vt.]，热情 =enthusiasm，训练=training[n.]，重要的=important[adj.]",
           "explanation": "此句用了形式主语，实则真正的主语是to maintain the enthusiasm in the training。也可将形式主语It 删除，然后把真正主语放回\n开头，即：To maintain the enthusiasm in the training is important.\n注意：此处的主语并非主语从句，而是非谓语to do 作为名词性成分当主语，但同样也能利用形式主语it 来对其进行替换。"
         },
         {
@@ -3005,7 +3005,7 @@
           "zh": "小明在教堂里做的事情把我吓到了。",
           "en": "What Xiaoming did in the church scared me.",
           "enRaw": "What Xiaoming did in the church scared me.",
-          "hints": "怀疑=doubt[vt.]，说实话=tell the truth",
+          "hints": "教堂=church, 吓 =scare[vt.]",
           "explanation": "....的事情=what，故what 引导，然后直接加普通陈述句即可（详见上述“部分要点总结”第1 点）。"
         },
         {
@@ -3061,7 +3061,7 @@
           "zh": "这些材料的归属已经被确认。",
           "en": "Whose materials these are has been confirmed.",
           "enRaw": "Whose materials these are has been confirmed.",
-          "hints": "材料=material ，确认 =confirm[vt.]注意：此处的“...的归属”应转化为疑问句，详见 下述“部分要点总结”或认真看视频。此句有一定难度，考验你 的转化能力",
+          "hints": "",
           "explanation": "....的归属=whose，故whose 引导，然后直接加普通陈述句即可，理解为“这些是谁的材料”（详见上述“部分要点总结”第1 点）。\n此句难点在于转化为上述“这些是谁的材料”=“Whose materials are these”==变陈述语序“Whose materials these are”\n此句“已经被确认”=完成时+被动=have been done（详见上述“部分要点总结”第3 点）=has been confirmed.\n再次提醒：主语是一个句子=Whose materials these are，而我们知道，一个句子作名词性成分（此处为主语），则其永远是单三！"
         },
         {
@@ -3077,7 +3077,7 @@
           "zh": "他在哪儿收集这些硬币并不是我所关心的事情。",
           "en": "Where he collected these coins is not what I care about.",
           "enRaw": "Where he collected these coins is not what I care about.",
-          "hints": "确认 =confirm[vt.] ，经理=manager ，提供=provide[vt.] ，必要的 =necessary[adj.]，资源=resources，建立=found/establish[vt.]， 研究=research，机构/组织=institution/organization",
+          "hints": "收集 =collect[vt.]，硬币=coin，关心=care about[vi.][about 是介词，表 示“关于”]",
           "explanation": "主语部分：在哪儿=where，故where 引导，然后直接加普通陈述句即可（详见上述“部分要点总结”第1 点）。\n表语部分：....的事情=what，故what 引导，然后直接加普通陈述句即可（详见上述“部分要点总结”第1 点）。\n此句同样在主语和表语部分使用了“名词性从句”，压轴题嘛，就考一些综合知识。\n挑战部分：此句也可写为Where he collected these coins is not my concern.\n此处concern 如题所示，表示“关心的事情”，所以“我所关心的事情”=“我的需要关心的事情”=my concern\n再说浅显点，中文的“我”实则指的是“我的”，所以要写成my；需要关心的事情=concern，合起来就是my concern.\n这部分其实不难理解，多读读英语原句就能体会出来。（不要纠结上述“需要”2 字，中译英重在意思的理解上，而非逐字逐句）"
         }
       ],
@@ -3106,7 +3106,7 @@
           "zh": "旅游能开阔我的眼界。",
           "en": "Traveling can broaden my horizon.",
           "enRaw": "Traveling can broaden my horizon.",
-          "hints": "",
+          "hints": "环绕=around[介词]，世界=world，旅 游=travel[vi.]，开阔=broaden[vt.]，眼界、地平线=horizon",
           "explanation": "Traveling=doing 做主语\ncan=情态助动词\nbroaden=谓语\nmy horizon=名词短语作宾语"
         },
         {
@@ -3114,7 +3114,7 @@
           "zh": "我们不关心这个小偷所偷的东西。",
           "en": "We don't care about what this thief stole.",
           "enRaw": "We don't care about what this thief stole.",
-          "hints": "",
+          "hints": "关心=care about[vi.]，小 偷=thief，偷=steal[stole/stolen][vt.]",
           "explanation": "We=主语\n1. Getting up early is a good habit.\n11. Whether to receive this invitation depends on whether he has\nmade arrangement.\n2. Traveling can broaden my horizon.\n12. I am very interested in where he bought those raw materials.\n3. We don't care about what this thief stole.\n13. Nobody knows what caused this disaster.\n4. This trail leads to where Xiaoming lives.\n14. Why he changed his career direction causes public concern.\n5. Helping others is saving ourselves.\n15. Getting a prize in the match can prove the player's strength.\n6. The key point lies in why he killed Xiaohong.\n16. How to improve performance skills is what these actors need\nto learn.\n7. These people are laughing at who they disdain.\n17. We are thinking about which system this theory belongs to.\n8. Where he received education does not concern me.\n18. Increasing work efficiency is what the employees must do.\n9. How to solve this social problem is our common responsibility.\n19. It surprises everyone that she failed in the fight.\n10. When to achieve the goal depends on our cooperation level.\n20. It is a rumor that this bank will face an open condemnation.\nB站·温州浪叶轩原创\ndon't care=谓语（不及物动词）care 的否定形式\nabout ....... = 不及物动词care 后接的介词短语（介宾短语）\nwhat this thief stole=由what 引导的名词性从句（宾语从句，作为介词about 的宾语）。\n原文写了“...的东西”，故使用what 引导（详见上述“部分要点总结”第1 点）"
         },
         {
@@ -3122,7 +3122,7 @@
           "zh": "这条小径通向小明所住的地方。",
           "en": "This trail leads to where Xiaoming lives.",
           "enRaw": "This trail leads to where Xiaoming lives.",
-          "hints": "",
+          "hints": "小径、小路=trail， 通向=lead to[vi.]，住=live[vi.]",
           "explanation": "This trail=主语\nleads=谓语（不及物动词）lead 的否定形式\nto ....... = 不及物动词lead 后接的介词短语（介宾短语）\nwhere Xiaoming live=由where 引导的名词性从句（宾语从句，作为介词to 的宾语）。\n原文写了“...的地方”，故使用where 引导（详见上述“部分要点总结”第1 点）"
         },
         {
@@ -3130,7 +3130,7 @@
           "zh": "帮助别人就是拯救我们自己。",
           "en": "Helping others is saving ourselves.",
           "enRaw": "Helping others is saving ourselves.",
-          "hints": "",
+          "hints": "别人=others[复数]，拯救 =save[vt.]，我们自己= ourselves",
           "explanation": "Helping others=doing sth.做主语\nis=系动词作谓语\nsaving ourselves=doing sth.做宾语\n此句也可以写成To help others is to save ourselves.\n名词性成分中，除非可能造成严重歧义，否则doing 和to do 一般不会区分这么细，所以常常可互换。（下同不再赘述）"
         },
         {
@@ -3138,7 +3138,7 @@
           "zh": "关键点在于他为啥杀死了小红。",
           "en": "The key point lies in why he killed Xiaohong.",
           "enRaw": "The key point lies in why he killed Xiaohong.",
-          "hints": "",
+          "hints": "关键的=critical/key[adj.]， 点=point，在于=lie in[vi.]，杀死=kill[vt.]",
           "explanation": "The key point=主语\nlies=谓语（不及物动词）lie 的否定形式\nin ....... = 不及物动词lie 后接的介词短语（介宾短语）\nwhy he killed Xiaohong=由why 引导的名词性从句（宾语从句，作为介词to 的宾语）。\n原文写了“为啥”，故使用why 引导"
         },
         {
@@ -3146,7 +3146,7 @@
           "zh": "这些人正在嘲笑他们所鄙视的人。",
           "en": "These people are laughing at who they disdain.",
           "enRaw": "These people are laughing at who they disdain.",
-          "hints": "",
+          "hints": "嘲笑=laugh at[vi.]，鄙视 =disdain[vt.]",
           "explanation": "These people=主语\nare=系动词作谓语\nlaughing=doing 做表语（名词性成分），直接理解为be doing=现在进行时也可以。\nat...=不及物动词laugh 后接的介词短语（介宾短语）\nwho they disdain=由who 引导的名词性从句（宾语从句，作为介词to 的宾语）。\n原文写了“...的人”，故使用who 引导（详见上述“部分要点总结”第1 点）"
         },
         {
@@ -3154,7 +3154,7 @@
           "zh": "他在哪里接受的教育与我无关。",
           "en": "Where he received education does not concern me.",
           "enRaw": "Where he received education does not concern me.",
-          "hints": "",
+          "hints": "接受=receive[vt.]，教育 =educate[vt.]/education[n.]，与...有关=concern[vt.]",
           "explanation": "Where he received education=主语=由where 引导的名词性从句；原文写了“在哪里”，故使用where 引导。\ndoes not concern =谓语concern 的否定形式\nme=宾语"
         },
         {
@@ -3162,7 +3162,7 @@
           "zh": "怎样解决这个社会问题是我们共同的责任。",
           "en": "How to solve this social problem is our common responsibility.",
           "enRaw": "How to solve this social problem is our common responsibility.",
-          "hints": "",
+          "hints": "解决=solve，社 会的=social[adj.]（社会=society[n.]），问题=problem，共同的 =common[adj.]，责任=responsibility",
           "explanation": "How to solve this social problem=主语=由How 引导的名词性从句；原文写了“怎样”，故使用How 引导。\n疑问词+to do 是名词性从句疑问句的简略写法，详见上述“部分要点总结”第2 点。\nis=系动词作谓语\nour common responsibility=名词短语作宾语"
         },
         {
@@ -3170,7 +3170,7 @@
           "zh": "什么时候实现目标取决于我们的合作程度。",
           "en": "When to achieve the goal depends on our cooperation level.",
           "enRaw": "When to achieve the goal depends on our cooperation level.",
-          "hints": "",
+          "hints": "实现 =achieve[vt.] ，目标=goal ，取决于=depend on[vi.] ，合作 =cooperation[n.]，程度、水平=level",
           "explanation": "When to achieve the goal=主语=由When 引导的名词性从句；原文写了“什么时候”，故使用When 引导。\n疑问词+to do 是名词性从句疑问句的简略写法，详见上述“部分要点总结”第2 点。\ndepends=不及物动词depend 作谓语\non...=不及物动词depend 后接的介词短语（介宾短语）\nour cooperation level=名词短语作介词on 后面的宾语。"
         },
         {
@@ -3178,7 +3178,7 @@
           "zh": "是否接受这个邀请取决于他是否已经做出安排",
           "en": "Whether to receive this invitation depends on whether he has made arrangement.",
           "enRaw": "Whether to receive this invitation depends on whether he has made arrangement.",
-          "hints": "",
+          "hints": "接受 =accept[vt.]，邀请=invitation[n.]/invite[vt.]， 做安排=make preparations[做（某个动作）=make[vt.]， 安排=arrangement[n.]/arrange[vt.]]",
           "explanation": "Whether to receive this invitation=主语=由Whether 引导的名词性从句；原文写了“是否”，故使用Whether 引导。\n疑问词+to do 是名词性从句疑问句的简略写法，详见上述“部分要点总结”第2 点。\ndepends=不及物动词depend 作谓语\non ....... = 不及物动词depend 后接的介词短语（介宾短语）\nwhether he has made arrangement=由whether 引导的名词性从句作介词on 后的宾语；原文写了“是否”，故使用Whether 引导。"
         },
         {
@@ -3186,7 +3186,7 @@
           "zh": "我对“他在哪里购买那些原材料”很感兴趣。",
           "en": "I am very interested in where he bought those raw materials.",
           "enRaw": "I am very interested in where he bought those raw materials.",
-          "hints": "",
+          "hints": "对..感兴趣=be interested in....，购买=buy/purchase[vt.][后者更正式]， 原材料=raw material[原始的=raw[adj.]]",
           "explanation": "I=主语；am=系动词作谓语；very interested=形容词作表语（此处very 是副词，修饰形容词interested）\nin ....... = 修饰形容词interested 的介词短语（介宾短语，此处作状语）\nwhere he bought those raw materials=由where 引导的名词性从句作介词in 后的宾语；原文写了“在哪里”，故使用where 引导。"
         },
         {
@@ -3194,7 +3194,7 @@
           "zh": "没人知道是什么东西导致了这场灾难。",
           "en": "Nobody knows what caused this disaster.",
           "enRaw": "Nobody knows what caused this disaster.",
-          "hints": "",
+          "hints": "没人=nobody/no one[天生单数]，导致=cause[vt.]，灾难=disaster",
           "explanation": "Nobody=主语；knows=谓语\nB站·温州浪叶轩原创\nwhat caused this disaster=由what 引导的名词性从句作谓语knows 后的宾语；原文写了“什么东西”，故使用what 引导。"
         },
         {
@@ -3202,7 +3202,7 @@
           "zh": "他改变职业方向的原因引起了普遍的关注。",
           "en": "Why he changed his career direction causes public concern.",
           "enRaw": "Why he changed his career direction causes public concern.",
-          "hints": "",
+          "hints": "改变 =change[vt.]，职业=career，方向=direction，引起=cause[vt.]， 普遍的、大众的=public[adj.]，关注=concern[n.]",
           "explanation": "Why he changed his career direction=主语=由Why 引导的名词性从句；原文写了“...的原因”，故使用Why 引导。\ncauses =谓语\npublic concern=宾语"
         },
         {
@@ -3210,7 +3210,7 @@
           "zh": "在比赛中获得奖品可以证明选手的实力。",
           "en": "Getting a prize in the match can prove the player's strength.",
           "enRaw": "Getting a prize in the match can prove the player's strength.",
-          "hints": "",
+          "hints": "比赛/竞赛=match/competition，获得=get/obtain[vt.][后者更正 式]，证明=prove，选手=player，力量、实力=strength",
           "explanation": "Getting a prize in the match=doing sth.做主语；in the match 介词短语修饰getting，作状语。\ncan=情态助动词\nprove=谓语\nthe player's strength=名词短语作宾语"
         },
         {
@@ -3218,7 +3218,7 @@
           "zh": "如何提高表演技巧是这些演员需要去学习的东西。",
           "en": "How to improve performance skills is what these actors need to learn.",
           "enRaw": "How to improve performance skills is what these actors need to learn.",
-          "hints": "",
+          "hints": "提高 =improve[vt.]，表演=performance[n.]/perform[vt.]，技巧=skill， 演员=actor，需要=need[vt.]，学习=learn/study[vt.]",
           "explanation": "How to improve performance skills=主语=由How 引导的名词性从句；原文写了“如何”，故使用How 引导。\n疑问词+to do 是名词性从句疑问句的简略写法，详见上述“部分要点总结”第2 点。\nis=系动词作谓语\nwhat these actors need to learn=由what 引导的名词性从句作表语（名词）；原文写了“...的东西”，故使用what 引导。\n注意：to learn 即to do（表目的），作名词性成分，作为及物动词need 的宾语。"
         },
         {
@@ -3226,7 +3226,7 @@
           "zh": "我们正在思考这个理论属于哪个体系。",
           "en": "We are thinking about which system this theory belongs to.",
           "enRaw": "We are thinking about which system this theory belongs to.",
-          "hints": "",
+          "hints": "思考=think about[vi.]，理论=theory，属于=belong to[vi.]，体系、系统=system",
           "explanation": "We=主语\nare=系动词作谓语\nthinking=doing 做表语（名词性成分），直接理解为be doing=现在进行时也可以。\nabout ....... = 修饰thinking 的介词短语（介宾短语，此处作状语）\nwhich system this theory belongs to=由which 引导的名词性从句作介词about 后的宾语；原文写了“哪个”，故使用which 引导。\n注意：此处“哪个体系”，即“which 和system”是紧密联系的，故从句句首要合在一起写成which system，这算基础知识了。"
         },
         {
@@ -3234,7 +3234,7 @@
           "zh": "提升工作效率是员工们必须做的事情。",
           "en": "Increasing work efficiency is what the employees must do.",
           "enRaw": "Increasing work efficiency is what the employees must do.",
-          "hints": "",
+          "hints": "提升/ 改善 =increase/improve[vt.]，工作=work[n.]，效率=efficiency，员工 =employee，必须=must[情态助动词]，做=do[vt.]",
           "explanation": "Increasing work efficiency=doing sth.做主语。\nis=系动词作谓语\nwhat the employees must do=由what 引导的名词性从句作表语（名词）；原文写了“...的事情”，故使用what 引导。"
         },
         {
@@ -3242,7 +3242,7 @@
           "zh": "“她在这场战斗中失败”让每个人都惊讶了。",
           "en": "It surprises everyone that she failed in the fight.",
           "enRaw": "It surprises everyone that she failed in the fight.",
-          "hints": "",
+          "hints": "战斗=fight[n.][vt.]，失败=fail[vi.]，使...惊讶=surprise[vt.]，每个 人=everyone[天生单数]",
           "explanation": "此句主语是主语从句（陈述句）=that she failed in the fight，故用that 引导，且不能省略。\n（只有主谓宾结构中的宾语写成宾从的时候，如引导陈述句，that 才可省略）\n此句用了形式主语，实则真正的主语是that she failed in the fight。也可将形式主语It 删除，然后把真正主语放回开头，即：\nThat she failed in the fight surprises everyone."
         },
         {
@@ -3250,7 +3250,7 @@
           "zh": "“这家银行将要面临一次公开指责”是一个谣言。",
           "en": "It is a rumor that this bank will face an open condemnation.",
           "enRaw": "It is a rumor that this bank will face an open condemnation.",
-          "hints": "",
+          "hints": "银行=bank， 面临=face[vt.][n.]，公开的=open/public[adj.]，谣言=rumor， 指责=condemn[vt.]/condemnation[n.]",
           "explanation": "此句主语是主语从句（陈述句）=that this bank will face an open condemnation，故用that 引导，且不能省略。\n（只有主谓宾结构中的宾语写成宾从的时候，如引导陈述句，that 才可省略）\n此句用了形式主语，实则真正的主语是that this bank will face an open condemnation.。也可将形式主语It 删除，然后把真正主语\n放回开头，即：That this bank will face an open condemnation is a rumor."
         }
       ],
@@ -3279,7 +3279,7 @@
           "zh": "问题是他为啥保持沉默。",
           "en": "The question is why he remains silent.",
           "enRaw": "The question is why he remains silent.",
-          "hints": "环绕=around[介词]，世界=world，旅 游=travel[vi.]，开阔=broaden[vt.]，眼界、地平线=horizon",
+          "hints": "问题=question，保持=remain[系]， 沉默=silent[adj]/silence[n.]",
           "explanation": "此处包含表语从句，且包含“为啥”，故用why 引导；从句中包含系动词remain，后面可直接接形容词silent。"
         },
         {
@@ -3287,7 +3287,7 @@
           "zh": "这条毯子摸起来很柔软",
           "en": "This blanket feels so soft.",
           "enRaw": "This blanket feels so soft.",
-          "hints": "关心=care about[vi.]，小 偷=thief，偷=steal[stole/stolen][vt.]",
+          "hints": "毯子=blanket，摸起来=feel[系]，柔 软的=soft[adj.]",
           "explanation": "1. This member has proved very excellent.\n11. The stream looks very long in my eyes.\n2. The question is why he remains silent.\n12. That music sounds so peaceful and wonderful.\n3. This blanket feels so soft.\n13. This ditch smells like a pair of smelly socks.\n4. The food looks very appetizing.\n14. Those songs feel like they can heal the soul.\n5. His suggestion is that we should seek professional help.\n15. Xiaohong proves a talented artist.\n6. My feeling is that we seem lost.\n16. The weather feels like autumn.\n7. The scholar turns out to be a silly person.\n17. These cowardly mice seem to be lovely pets.\n8. Her hope is that she can learn to play the piano.\n18. My idea is that we should balance income and expense.\n9. His belief is that honesty is the best policy.\n19. The fact is that this secret has been leaked.\n10. My wish is that I can become an astronaut.\n20. This new evidence appears very convincing.\nB站·温州浪叶轩原创\n注意此处的系动词feels 只用主动形式即可！"
         },
         {
@@ -3295,7 +3295,7 @@
           "zh": "这食物看起来很有食欲",
           "en": "The food looks very appetizing.",
           "enRaw": "The food looks very appetizing.",
-          "hints": "食物=food，看起来=look[系]，引 发食欲的=appetizing[adj.]",
+          "hints": "",
           "explanation": "注意此处的系动词looks 只用主动形式即可！"
         },
         {
@@ -3311,7 +3311,7 @@
           "zh": "我的感觉是，我们好像迷路了。",
           "en": "My feeling is that we seem lost.",
           "enRaw": "My feeling is that we seem lost.",
-          "hints": "关键的=critical/key[adj.]， 点=point，在于=lie in[vi.]，杀死=kill[vt.]",
+          "hints": "感觉=feeling[n.]，好像、似 乎=seem[系]，迷路的=lost[adj.]",
           "explanation": "此处包含表语从句，因为是陈述句，故用that 引导，且不能省略！\n表语从句包含系动词seem，后面直接跟形容词lost 即可。"
         },
         {
@@ -3327,7 +3327,7 @@
           "zh": "这条溪流在我眼里看起来很长",
           "en": "The stream looks very long in my eyes.",
           "enRaw": "The stream looks very long in my eyes.",
-          "hints": "接受 =accept[vt.]，邀请=invitation[n.]/invite[vt.]， 做安排=make preparations[做（某个动作）=make[vt.]， 安排=arrangement[n.]/arrange[vt.]]",
+          "hints": "溪流=stream，看起来 =look[系]，长的=long[adj.]，在我眼里=in my eyes",
           "explanation": "在我眼里=in my eyes=介词短语修饰looks，习惯放在句子后面。"
         },
         {
@@ -3335,7 +3335,7 @@
           "zh": "那首音乐听起来非常宁静且美妙",
           "en": "That music sounds so peaceful and wonderful.",
           "enRaw": "That music sounds so peaceful and wonderful.",
-          "hints": "对..感兴趣=be interested in....，购买=buy/purchase[vt.][后者更正式]， 原材料=raw material[原始的=raw[adj.]]",
+          "hints": "听起来=sound[系]，宁静 的=peaceful[adj.]，美妙的=wonderful[adj.]",
           "explanation": "宁静且美妙=peaceful and wonderful，同类型同维度的单词一般都可以用连词来连接，如这里的and（顺接无转折）"
         },
         {
@@ -3351,7 +3351,7 @@
           "zh": "那些歌曲感觉好像能治愈心灵。",
           "en": "Those songs feel like they can heal the soul.",
           "enRaw": "Those songs feel like they can heal the soul.",
-          "hints": "改变 =change[vt.]，职业=career，方向=direction，引起=cause[vt.]， 普遍的、大众的=public[adj.]，关注=concern[n.]",
+          "hints": "歌曲=song，感觉=feel[系]， 好像=like[连][like 也能做“连词”，即后面可接一句话]，治愈 =heal[vt.]，心灵、灵魂=soul",
           "explanation": "此处like 是连词（类似and 或but），后面接完整的句子，故主谓宾要齐全。所以这里的名词性从句要补上主语they。"
         },
         {
@@ -3359,7 +3359,7 @@
           "zh": "小红被证明是个有才华的艺术家。",
           "en": "Xiaohong proves a talented artist.",
           "enRaw": "Xiaohong proves a talented artist.",
-          "hints": "比赛/竞赛=match/competition，获得=get/obtain[vt.][后者更正 式]，证明=prove，选手=player，力量、实力=strength",
+          "hints": "证明=prove[系]，有才华 的、有天赋的=talented[adj.]，艺术家=artist[艺术=art]",
           "explanation": "此处注意prove 只用主动形式，以及后面可接名词就行。（表语可以是名词）"
         },
         {
@@ -3375,7 +3375,7 @@
           "zh": "事实是，这个秘密已经泄露了。",
           "en": "The fact is that this secret has been leaked.",
           "enRaw": "The fact is that this secret has been leaked.",
-          "hints": "战斗=fight[n.][vt.]，失败=fail[vi.]，使...惊讶=surprise[vt.]，每个 人=everyone[天生单数]",
+          "hints": "事实=fact，秘密=secret， 泄露=leak[vt.]",
           "explanation": "注意表语从句是陈述句，一律用that 引导且不可省略。并且这里的表语从句写得是“已经被泄露”，注意是被动形式的完成时！\n根据上一期的解析，完成时+被动=have been done，所以是has been leaked. 注意别忘了中间的been。"
         },
         {
@@ -3383,7 +3383,7 @@
           "zh": "这份新证据显得非常有说服力。",
           "en": "This new evidence appears very convincing.",
           "enRaw": "This new evidence appears very convincing.",
-          "hints": "银行=bank， 面临=face[vt.][n.]，公开的=open/public[adj.]，谣言=rumor， 指责=condemn[vt.]/condemnation[n.]",
+          "hints": "证据=evidence，显得 =appear[系][后面可选择接to be]， 有说服力的=convincing/persuadable[adj.]",
           "explanation": "appear 系动词，后面直接跟形容词convincing 即可，非常简单。"
         }
       ],
@@ -3532,7 +3532,7 @@
           "zh": "自从我养了猫，我就发现生活变得很有趣。",
           "en": "Since I kept a cat, I have found that my life has become so interesting.",
           "enRaw": "Since I kept a cat, I have found that my life has become so interesting.",
-          "hints": "",
+          "hints": "养（宠物、孩子） =raise/keep[vt.]，发现=find[found/found][vt.]，生活=life，变得 =become[became/become][系]，有趣的=interesting[adj.]",
           "explanation": "注意：since 表示“自从”来引导状从的时候，通常从句用一般时，主句用完成时。"
         },
         {
@@ -3585,7 +3585,7 @@
           "zh": "他关掉了手机，这样他就能专心学习",
           "en": "He turned off his phone so that he could focus on studying.",
           "enRaw": "He turned off his phone so that he could focus on studying.",
-          "hints": "",
+          "hints": "关掉=turn off[vt.]， 手机=cellphone，专注于=focus on[vi.]，学习=study/studying[n.]",
           "explanation": "前面主句是一般过去时（有一个“了”字；当然你理解成强调“关掉”这个动作，那也可以是完成时，因为完成时对动作有强调），\nso that=以至于、以便，后接状语从句部分"
         },
         {
@@ -3593,7 +3593,7 @@
           "zh": "你把说明书写得简单些，以便用户能理解。",
           "en": "You write the instructions simply so that the users can understand them.",
           "enRaw": "You write the instructions simply so that the users can understand them.",
-          "hints": "",
+          "hints": "说明书 =instructions，写=write，简单地=simply[adv.]，用户=user，理 解=understand[vt.]",
           "explanation": "simply 放主句最后，understand 后面补充宾语them（当然不写也行，understand 也有不及物动词的词性）"
         },
         {
@@ -3601,7 +3601,7 @@
           "zh": "她带了一把伞，这样她就不会淋湿",
           "en": "She brought an umbrella so that she wouldn't get wet.",
           "enRaw": "She brought an umbrella so that she wouldn't get wet.",
-          "hints": "",
+          "hints": "雨伞=umbrella， 带=bring[brought/brought][vt.]，淋湿（变湿）=get wet[此处get 是系动词，表示“变得”]，wet=湿的[adj.]",
           "explanation": "前面主句是一般过去时（有一个“了”字；当然你理解成强调“带”这个动作，那也可以是完成时，因为完成时对动作有强调），\nso that=以至于、以便，后接状语从句部分"
         },
         {
@@ -3609,7 +3609,7 @@
           "zh": "他反复练习演讲，这样他就能克服怯场",
           "en": "He practiced the speech repeatedly so that he could overcome his stage fright.",
           "enRaw": "He practiced the speech repeatedly so that he could overcome his stage fright.",
-          "hints": "",
+          "hints": "反复地=repeatedly[adv.]，练习=practise[vt.]，演讲=speech[n.]， 克服=overcome[vt.]，怯场=stage fright[stage=舞台，fright=害怕 [n.]",
           "explanation": "前面主句可以用过去或现在时，也可以用完成时（没提到具体时间），so that=以至于、以便，后接状语从句部分"
         },
         {
@@ -3633,7 +3633,7 @@
           "zh": "他们提前完成了项目，这样就有时间检查错误。",
           "en": "They finished the project in advance so that they had time to review the errors.",
           "enRaw": "They finished the project in advance so that they had time to review the errors.",
-          "hints": "",
+          "hints": "完成 =finish[vt.]，项目=project，提前=in advance[介词短语，加句子 末尾做状语]，时间=time，检查=check/review[review 一般表示“复 查、复核]，错误=error",
           "explanation": "“有时间”的“有”是谓语had，所以后面的“检查”就得用非谓语to review，表示目的。"
         },
         {
@@ -3641,7 +3641,7 @@
           "zh": "科学家们设计了实验，以便能验证它的准确性",
           "en": "The scientists designed the experiment so that they could verify the accuracy.",
           "enRaw": "The scientists designed the experiment so that they could verify the accuracy.",
-          "hints": "",
+          "hints": "设计=design[vt.]，实验=experiment，验证=verify[vt.]，准确性 =accuracy",
           "explanation": "前面主句可以用过去时，也可以用完成时，so that=以至于、以便，后接状语从句部分"
         },
         {
@@ -3649,7 +3649,7 @@
           "zh": "他学习了哲学，以便能更深刻地理解人性",
           "en": "He studied philosophy so that he could understand the human nature profoundly.",
           "enRaw": "He studied philosophy so that he could understand the human nature profoundly.",
-          "hints": "",
+          "hints": "哲学=philosophy， 深刻地=profoundly/deeply[adv.]，理解=understand[vt.]，人性 =human nature[human=人类，nature=性质、特性]",
           "explanation": "前面主句可以用过去时，也可以用完成时，so that=以至于、以便，后接状语从句部分"
         },
         {
@@ -3657,7 +3657,7 @@
           "zh": "公司重组了部门，以提高效率和创新能力",
           "en": "The company restructured its departments so that it could enhance efficiency and",
           "enRaw": "The company restructured its departments so that it could enhance efficiency and",
-          "hints": "",
+          "hints": "公司=company， 重组=reconstruct[vt.][construct=组建、建立，而此处加了re-前 缀表示“重新”，即重新组建=重组]，部门=department，提高 =improve/enhance[vt.]，效率=efficiency，能力=ability，创新的 =innovative[adj.]",
           "explanation": "1. She exercises every morning so that she can maintain her\nhealth.\n11.He studied philosophy so that he could understand the human\nnature profoundly.\n2. We need to book the album in advance so that the price doesn't\nincrease.\n12.The company restructured its departments so that it could\nenhance efficiency and innovative abilities.\n3. He turned off his phone so that he could focus on studying.\n13.The music was so loud that it disturbed the neighbors.\n4. You write the instructions simply so that the users can\nunderstand them.\n14.His argument was so persuasive that even his opponents were\nconvinced.\n5. She brought an umbrella so that she wouldn't get wet.\n15.She showed such enthusiasm that everyone was inspired.\n6. He practiced the speech repeatedly so that he could overcome\nhis stage fright.\n16.His thinking was so complex that it surpassed that of human\nexperts.\n7.The government formulated strict laws so that the environment\nwouldn't deteriorate further.\n17.He made such a serious mistake that he lost his job.\n8. She enrolled in a\nlanguage course so\nthat she could\ncommunicate with foreign clients\n18.He made a deep analysis so that it revealed the hidden truth.\n9. They finished the project in advance so that they had time to\nreview the errors.\n19.The company developed a new technology so that it could\nmaintain a competitive edge.\n10. The scientists designed the experiment so that they could\nverify the accuracy.\n20.The athlete's endurance was so remarkable that she finished\nthe marathon.\nB站·温州浪叶轩原创\ninnovative abilities.\n前面主句可以用过去时，也可以用完成时，so that=以至于、以便，后接状语从句部分；从句中，用and 连接“效率”和“创新能\n力”两个并列部分。"
         },
         {
@@ -3665,7 +3665,7 @@
           "zh": "音乐如此响亮，以至于打扰了邻居",
           "en": "The music was so loud that it disturbed the neighbors.",
           "enRaw": "The music was so loud that it disturbed the neighbors.",
-          "hints": "",
+          "hints": "响亮=loud[adj.]，打扰 =disturb[vt.]，邻居=neighbor",
           "explanation": "前面主句可以用过去时或现在时；loud 是形容词，所以利用so loud that 接从句来表示“太响亮了，以至于.....”。"
         },
         {
@@ -3673,7 +3673,7 @@
           "zh": "他的论点如此有说服力，以至于连对手都被说服了",
           "en": "His argument was so persuasive that even his opponents were convinced.",
           "enRaw": "His argument was so persuasive that even his opponents were convinced.",
-          "hints": "",
+          "hints": "论点 =argument，有说服力的=persuasive[adj.]，连、甚至=even[adv.]， 对手=opponent，说服=convince/persuade[vt.]",
           "explanation": "前面主句可以用过去时或现在时；persuasive 是形容词，所以利用so persuasive that 接从句来表示“太有说服力了，以至于.....”。"
         },
         {
@@ -3681,7 +3681,7 @@
           "zh": "她表现出如此热情，以至于每个人都受到了鼓舞",
           "en": "She showed such enthusiasm that everyone was inspired.",
           "enRaw": "She showed such enthusiasm that everyone was inspired.",
-          "hints": "",
+          "hints": "表现、展 现=show[vt.]，热情=enthusiasm[n.]，每个人=everyone[天生单 数]，鼓舞=inspire[vt.]",
           "explanation": "前面主句可以用过去时或现在时；enthusiasm 是名词，所以利用such enthusiasm that 接从句来表示“如此的热情，以至于.....”。\n注意：此处enthusiasm 是不可数名词（抽象名词一般都是不可数），故用单数。"
         },
         {
@@ -3689,7 +3689,7 @@
           "zh": "他的思路如此复杂，以至于超越了人类专家。",
           "en": "His thinking was so complex that it surpassed that of human experts.",
           "enRaw": "His thinking was so complex that it surpassed that of human experts.",
-          "hints": "",
+          "hints": "思路=thinking， 复杂的=complex[adj.]，超越=surpass[vt.]，人类=human，专家 =expert",
           "explanation": "此处that = the thinking。一句话之中，如果出现重复的单词，则为了避免重复而选择代词that 来指代前面出现过的单词。\nof XX=可暂时理解为“XX 的”，即that of human experts（也就是the thinking of human experts）=人类专家的思维\n具体of 介词的用法，后面“介词短语”章节的视频会详细讲解，往下看就行了。"
         },
         {
@@ -3697,7 +3697,7 @@
           "zh": "他犯了如此严重的错误，以至于丢了工作。",
           "en": "He made such a serious mistake that he lost his job.",
           "enRaw": "He made such a serious mistake that he lost his job.",
-          "hints": "",
+          "hints": "犯错误=make a mistake，严重的=serious[adj.]，丢掉=lose[lost/lost][vt.]，工作 =job",
           "explanation": "“如此严重的错误”主干词是“错误”=mistake，所以是强调名词，则用such，然后定语serious 写在mistake 的前面，\n形成such a serious mistake。"
         },
         {
@@ -3705,7 +3705,7 @@
           "zh": "他做了一次深入的分析，以揭示隐藏的真相。",
           "en": "He made a deep analysis so that it revealed the hidden truth.",
           "enRaw": "He made a deep analysis so that it revealed the hidden truth.",
-          "hints": "",
+          "hints": "做（某个动作） =make/do[vt.]，深入的=deep[adj.]，分析=analysis[n.]，分析 =analyze[vt.]，揭示=reveal[vt.]，隐藏=hide[hid/hidden][vt.][此处 思考下“隐藏的”这个形容词如何书写]，真相=truth",
           "explanation": "make，conduct 和do 这种词可称之为“驱动词”，本身无含义，只是驱动后面表示动作的名词（此处为名词analysis），体现的\n其实是这个名词所表达的动作含义（即“分析”），类似的有：make a decision（做个决定），do calculation（进行计算）等等。\nhidden 是形容词“被隐藏的”，实则是动词hide 变成过去分词hidden 而来。我们知道非谓语done 表示“被动含义的形容词”，\n故原文“隐藏的”其实是“被隐藏的”，所以是hide 的done 形式，即hidden 来作为此含义的形容词。"
         },
         {
@@ -3713,7 +3713,7 @@
           "zh": "公司开发了新技术，以便能保持竞争的优势",
           "en": "The company developed a new technology so that it could maintain a competitive",
           "enRaw": "The company developed a new technology so that it could maintain a competitive",
-          "hints": "",
+          "hints": "开发、发展 =develop[vt.]，技术=technology，保持=maintain[vt.]，竞争的 =competitive[adj.]，优势=edge/strength[edge 本意为“边缘”， 此处引申为“优势”，可将“边缘”联想为“尖端”，尖端即优 势",
           "explanation": "edge.\n前面主句可以用过去时或完成时；so that=以至于、以便，后接状语从句部分"
         },
         {
@@ -3750,7 +3750,7 @@
           "zh": "努力优于天赋的观点支撑他度过了那段艰难的时光。",
           "en": "The view that hardworking beats talent supports him to go through that",
           "enRaw": "The view that hardworking beats talent supports him to go through that",
-          "hints": "[虽然是“以免”， 但也可理解为：做前面“预订”这个动作，其目的就是为了在未 来价格上涨之前可以入手这张专辑，所以翻译重在理解而非字对 字！]，提前=in advance[介词短语，加句子末尾做状语]，专辑 =album，预订=book[vt.]，价格=price，上涨=increase[vi.]",
+          "hints": "努力 =efforts/hardworking[n.]，优于=beat[vt.][本意是“打败”，引申 为“胜过、优于”]，天赋=talent，观点=view，支撑=support[vt.]， 度过=go through[本意是“穿过”]，艰难的=tough，时光、时间 =time。",
           "explanation": "tough time.\n此处注意主句的supports him to go through....，因为supports 是谓语，所以后面要写非谓语to go，表目的。"
         },
         {
@@ -3782,7 +3782,7 @@
           "zh": "那本介绍动物保护的书教育了很多人。",
           "en": "That book which introduces animal protection educates many.",
           "enRaw": "That book which introduces animal protection educates many.",
-          "hints": "反复地=repeatedly[adv.]，练习=practise[vt.]，演讲=speech[n.]， 克服=overcome[vt.]，怯场=stage fright[stage=舞台，fright=害怕 [n.]",
+          "hints": "",
           "explanation": "同样，此处“介绍动物保护”是“定语从句”，还原定语从句得到：That book introduces animal protection. 这本书介绍了动物保护。\n注意：“很多人”可以直接写为many，而不需要写成更加麻烦的形式many people."
         },
         {
@@ -3790,7 +3790,7 @@
           "zh": "明年将增加绿化面积的提议受到市民的欢迎。",
           "en": "The proposal that the green areas will be increased next year is welcomed by",
           "enRaw": "The proposal that the green areas will be increased next year is welcomed by",
-          "hints": "",
+          "hints": "明年=next year， 增加=increase[vt.]，绿化面积=green areas[green=绿色的、绿化 的[adj.] ，area= 区域、面积] ，提议=proposal[n.] ，欢迎 =welcome[vt.]，市民=citizen",
           "explanation": "citizens.\n此处的从句与主句均包含被动语态。从句的“绿化面积”是主语，增加其实是“被增加”，所以是will be increased. 注意这里要\n补充be，你不能写will increased，因为这样缺少谓语，will 情态动词后面必须写动词原形（谓语），所以补充be，而increased 是\n过去分词done 形式，表示被动，即“被增加”\n主句“受到市民的欢迎”其实是“被市民欢迎”，所以是被欢迎welcomed，然后前面补充be 动词is，接着“被市民”=by citizens\n补在后面."
         },
         {
@@ -3798,7 +3798,7 @@
           "zh": "经过小明修改的计划最终被采纳了。",
           "en": "The plan that is revised by Xiaoming is finally adopted.",
           "enRaw": "The plan that is revised by Xiaoming is finally adopted.",
-          "hints": "",
+          "hints": "修改=revise[vt.]，计划 =plan，最终=finally[adv.]，采纳=adopt[vt.]",
           "explanation": "同样，从句与主句均包含被动语态，详细分析思路同上述第7 题解析。"
         },
         {
@@ -3806,7 +3806,7 @@
           "zh": "那座曾发生过重要战役的古城受到很好的保护。",
           "en": "The ancient city where important battles happened is well protected.",
           "enRaw": "The ancient city where important battles happened is well protected.",
-          "hints": "完成 =finish[vt.]，项目=project，提前=in advance[介词短语，加句子 末尾做状语]，时间=time，检查=check/review[review 一般表示“复 查、复核]，错误=error",
+          "hints": "重要的 =important[adj.]，战役、战斗=battle，发生=happen[vi.]，古代 的=ancient[adj.] ，城市=city ，保护=protect[vt.] ，很好地 =well[adv.]",
           "explanation": "此处的从句“曾发生过重要战役的”是定语从句，注意“重要战役”翻译成主语，谓语是“发生happened”，引导词用where，\n因为这里包含介词in，即Important battles happened in the ancient city. 有介词且表示地点，所以in the ancient city 替换为where\n并提前。"
         },
         {
@@ -3814,7 +3814,7 @@
           "zh": "大家必须遵守“我们不能在课上吵闹”的规定",
           "en": "Everyone should obey the rule that we cannot make noises in class.",
           "enRaw": "Everyone should obey the rule that we cannot make noises in class.",
-          "hints": "设计=design[vt.]，实验=experiment，验证=verify[vt.]，准确性 =accuracy",
+          "hints": "必须=must[情 态]，遵守=obey/follow[vt.]，课=class，在课上=in class，吵闹=make noises[make=制造，noise=噪音]",
           "explanation": "“我们不能在课上吵闹”是“规定”的所有展开内容，是陈述句，故用that 引导同位语从句。"
         },
         {
@@ -3822,7 +3822,7 @@
           "zh": "我们已经解决如何获取利润的问题。",
           "en": "We have solved the question how to gain profits.",
           "enRaw": "We have solved the question how to gain profits.",
-          "hints": "哲学=philosophy， 深刻地=profoundly/deeply[adv.]，理解=understand[vt.]，人性 =human nature[human=人类，nature=性质、特性]",
+          "hints": "解决=solve[vt.]，获取 =gain[vt.]，利润=profit，问题=question",
           "explanation": "此处使用了疑问词+to do（即how to gain）的简略写法，只要是名词性从句都可以用此种写法，同位语从句就是名词性从句。"
         },
         {
@@ -3830,7 +3830,7 @@
           "zh": "青少年不爱学习的现象需要重视",
           "en": "The phenomenon that teenagers don't love studying requires attention.",
           "enRaw": "The phenomenon that teenagers don't love studying requires attention.",
-          "hints": "公司=company， 重组=reconstruct[vt.][construct=组建、建立，而此处加了re-前 缀表示“重新”，即重新组建=重组]，部门=department，提高 =improve/enhance[vt.]，效率=efficiency，能力=ability，创新的 =innovative[adj.]",
+          "hints": "青少年=teenager，现象 =phenomenon ，需要=need/require[vt.] ，重视、关注、注意 =attention[n.]",
           "explanation": "“青少年不爱学习”是“现象”的所有展开内容，是陈述句，故用that 引导同位语从句。"
         },
         {
@@ -3846,7 +3846,7 @@
           "zh": "经常送我饼干的老女人是她的姐姐",
           "en": "The old lady who often sends me cookies is her sister.",
           "enRaw": "The old lady who often sends me cookies is her sister.",
-          "hints": "论点 =argument，有说服力的=persuasive[adj.]，连、甚至=even[adv.]， 对手=opponent，说服=convince/persuade[vt.]",
+          "hints": "老的=old[adj.]，女人/ 女士=woman/lady，经常=often[adv.]，送=send[vt.]，饼干=cookie， 姐姐/妹妹=sister",
           "explanation": "“经常送我饼干”是对“老女人”的修饰，并非对“老女人”的内容的展开（老女人是人，也不是像新闻、故事等抽象名词一样\n可以展开内容来说的，所以跟同位语从句完全不搭边），所以是定语从句。"
         },
         {
@@ -3854,7 +3854,7 @@
           "zh": "教我们数学的老师非常耐心",
           "en": "The teacher who teaches us maths is so patient.",
           "enRaw": "The teacher who teaches us maths is so patient.",
-          "hints": "表现、展 现=show[vt.]，热情=enthusiasm[n.]，每个人=everyone[天生单 数]，鼓舞=inspire[vt.]",
+          "hints": "数学=maths/mathematics，教 =teach[vt.]，耐心的=patient[adj.]",
           "explanation": "同上述第14 题，被修饰词“老师”并非像新闻、故事等抽象名词一样可以展开内容来说的，所以跟同位语从句完全不搭边，故前\n面的“教我们数学的”为定语从句。"
         },
         {
@@ -3862,7 +3862,7 @@
           "zh": "我明天不需要早起的梦想终于实现了。",
           "en": "The dream that I don't need to get up early tomorrow is finally fulfilled.",
           "enRaw": "The dream that I don't need to get up early tomorrow is finally fulfilled.",
-          "hints": "思路=thinking， 复杂的=complex[adj.]，超越=surpass[vt.]，人类=human，专家 =expert",
+          "hints": "",
           "explanation": "此句不难，但从句部分一定要写对，细节问题不要粗心。比如否定是I don't need（当然need 也有情态动词的词性，也可写成I needn't）\n然后理解“早起”=“早早地起床”=get up early，时间副词early 要放后面"
         },
         {
@@ -3870,7 +3870,7 @@
           "zh": "国际会议将在下个月举行的消息已经传开。",
           "en": "The news that the international conference will be held next month has been spread",
           "enRaw": "The news that the international conference will be held next month has been spread",
-          "hints": "犯错误=make a mistake，严重的=serious[adj.]，丢掉=lose[lost/lost][vt.]，工作 =job",
+          "hints": "",
           "explanation": "out.\n注意从句的被动写为will be held，主句是“完成时+被动”=have been done= has been spread out。这个知识点在前面的章节讲过，\n忘了的同学可以往前翻翻笔记。"
         },
         {
@@ -3878,7 +3878,7 @@
           "zh": "我支持“大家都应该投票”的想法",
           "en": "I support the opinion that everyone should vote.",
           "enRaw": "I support the opinion that everyone should vote.",
-          "hints": "",
+          "hints": "支持=support[vt.]，大 家=everyone[天生单数]，应该=should[情态]，投票=vote[vi.]，想 法、意见=opinion",
           "explanation": "“大家都应该投票”是“想法”的所有展开内容，是陈述句，故用that 引导同位语从句。"
         },
         {
@@ -3886,7 +3886,7 @@
           "zh": "应采用新的营销策略的建议被管理层通过了。",
           "en": "The suggestion that a new marketing strategy should be adopted is passed by",
           "enRaw": "The suggestion that a new marketing strategy should be adopted is passed by",
-          "hints": "开发、发展 =develop[vt.]，技术=technology，保持=maintain[vt.]，竞争的 =competitive[adj.]，优势=edge/strength[edge 本意为“边缘”， 此处引申为“优势”，可将“边缘”联想为“尖端”，尖端即优 势",
+          "hints": "应该 =should[ 情态] ，采用=adopt[vt.] ，营销=marketing ，策略 =strategy ，建议=suggestion[n.] ，通过=pass[vt.] ，管理层 =management；提示：此处“应采用新的营销策略”可使用被动 语态，即“策略应被采用”",
           "explanation": "management.\n同样注意主从句的被动的写法，与上面解析同理，就不再此处赘述。"
         },
         {
@@ -3894,7 +3894,7 @@
           "zh": "“人工智能可能会取代大量工作岗位”的担心是不合理的。",
           "en": "The concern that AI may replace a large number of jobs is",
           "enRaw": "The concern that AI may replace a large number of jobs is",
-          "hints": "运动员=athlete，耐力=endurance，马拉松=marathon，惊人的、 显著的[褒义词]=remarkable/impressive[adj.]，完成=finish[此处 “跑完”可理解为“完成”]",
+          "hints": "",
           "explanation": "unreasonable.\n此处a large number of 或a lot of 都是组合形容词，是不能分开的，要合在一起作为一个大型形容词，来修饰后面的名词jobs\nB站·温州浪叶轩原创\n拆开看的话，这么去记忆：large=大的[adj.]，number=数字、数量，就是说“大数量的.....”，即“大量的...”。"
         }
       ],
@@ -3963,7 +3963,7 @@
           "zh": "一只鸟在一条河上盘旋着",
           "en": "A bird is hovering above a river.",
           "enRaw": "A bird is hovering above a river.",
-          "hints": "明年=next year， 增加=increase[vt.]，绿化面积=green areas[green=绿色的、绿化 的[adj.] ，area= 区域、面积] ，提议=proposal[n.] ，欢迎 =welcome[vt.]，市民=citizen",
+          "hints": "鸟=bird，盘旋=hover[vi.]，河=river",
           "explanation": "鸟与河是不接触的，所以不能用on，而要用above（详见上面的介词表格）。\n按照常识，一只鸟的体积远远不足以覆盖或跨越一条河，所以用over 就不太合适（虽然over 也表示在上方且不接触）"
         },
         {
@@ -3971,7 +3971,7 @@
           "zh": "小明站在一堵墙的前面",
           "en": "Xiaoming stands before a wall.",
           "enRaw": "Xiaoming stands before a wall.",
-          "hints": "修改=revise[vt.]，计划 =plan，最终=finally[adv.]，采纳=adopt[vt.]",
+          "hints": "站=stand[vi.]，墙=wall",
           "explanation": "此处before 也可换成组合介词in front of，形成in front of a wall."
         },
         {
@@ -3979,7 +3979,7 @@
           "zh": "她说她早上八点会在图书馆门口等我",
           "en": "She said she would wait for me at the library door at eight in the morning.",
           "enRaw": "She said she would wait for me at the library door at eight in the morning.",
-          "hints": "重要的 =important[adj.]，战役、战斗=battle，发生=happen[vi.]，古代 的=ancient[adj.] ，城市=city ，保护=protect[vt.] ，很好地 =well[adv.]",
+          "hints": "说=say[said/said][vt.]， 等=wait for[vi.]，门口=door/gate，图书馆=library",
           "explanation": "said 是过去式，那后面will 也得变成过去时would，时态要保持一致。\n此处用at，因为“门口”是一个较为精确的“点”，所以一般用at the door 表示“在门口”这个点位。"
         },
         {
@@ -3987,7 +3987,7 @@
           "zh": "小红在两张课桌之间放了一把椅子",
           "en": "Xiaohong puts a chair between two desks.",
           "enRaw": "Xiaohong puts a chair between two desks.",
-          "hints": "必须=must[情 态]，遵守=obey/follow[vt.]，课=class，在课上=in class，吵闹=make noises[make=制造，noise=噪音]",
+          "hints": "课桌=desk，椅子=chair， 放=put[vt.]",
           "explanation": "在两张课桌之间=between two desks，依然是地点状语，放句子末尾（如有时间状语，则继续加时间）。"
         },
         {
@@ -4027,7 +4027,7 @@
           "zh": "这份证据对他不利",
           "en": "This evidence is against him.",
           "enRaw": "This evidence is against him.",
-          "hints": "",
+          "hints": "证据=evidence，与..对抗：against[prep.]",
           "explanation": "此处利用against 表示“对抗”之意，即against him 表示“与他对抗”，也就是跟他反着来，自然就是“对他不利”的意思。\n1. I have lunch with my sister.\n11. A lot of eagles fly around the post.\n2. He finished the speech with a confident smile.\n12. I push a rock into a cave.\n3. My mother is baking cakes in the kitchen.\n13. I found a jewel from the garden.\n4. We will play outside the house next week.\n14. The sun has sunk below the horizon.\n5. She is reading newspapers beside the post office.\n15. This evidence is against him.\n6. She wrapped the gift box with a blue ribbon.\n16. I study hard for success.\n7. A bird is hovering above a river.\n17. This book is about dinosaurs.\n8. Xiaoming stands before a wall.\n18. I can accept anything except a punishment.\n9. She said she would wait for me at the library door at eight in\nthe morning.\n19. Xiaohong combines the strawberry with the cream.\n10. Xiaohong puts a chair between two desks.\n20.With a big dog barking at me angrily, I really want to find a\nstick as a weapon to beat it.\nB站·温州浪叶轩原创\n但你不能直接写This evidence against him. 因为against 是介词，这句话意思完整但缺少谓语，所以补充be 动词作为谓语"
         },
         {
@@ -4043,7 +4043,7 @@
           "zh": "这本书是关于恐龙的",
           "en": "This book is about dinosaurs.",
           "enRaw": "This book is about dinosaurs.",
-          "hints": "",
+          "hints": "恐龙=dinosaur",
           "explanation": "关于恐龙=about dinosaurs，此处作为表语。注意一定要补工具人be 动词（此处是is）作谓语，不然这句话就没有谓语了！"
         },
         {
@@ -4059,7 +4059,7 @@
           "zh": "小红将草莓与奶油混合在一起",
           "en": "Xiaohong combines the strawberry with the cream.",
           "enRaw": "Xiaohong combines the strawberry with the cream.",
-          "hints": "应该 =should[ 情态] ，采用=adopt[vt.] ，营销=marketing ，策略 =strategy ，建议=suggestion[n.] ，通过=pass[vt.] ，管理层 =management；提示：此处“应采用新的营销策略”可使用被动 语态，即“策略应被采用”",
+          "hints": "混合=mix/combine[vt.]，草莓 =strawberry，奶油=cream",
           "explanation": "combine A with B= 将A 与B 合在一起。这里只要注意最简单的“主谓宾结构”就能写对！主语Xiaohong，谓语combines，宾语\nthe strawberry，后接介词短语with the cream 一气呵成。"
         },
         {
@@ -4796,7 +4796,7 @@
           "zh": "他们经常在周末去看电影",
           "en": "They often go to cinema on weekends.",
           "enRaw": "They often go to cinema on weekends.",
-          "hints": "",
+          "hints": "经常=often[adv.]，在周末=on weekends，去看电影=go to cinema[cinema=电影院]",
           "explanation": "此处副词often 修饰动词go，表示经常去...\n1. He always arrives very early.\n11. We would hide inside.\n2. She finished her novel recently.\n12. She walked down the street.\n3. They often go to cinema on weekends.\n13. She speaks English fluently.\n4. I never eat meat for breakfast.\n14. She writes carefully to avoid making mistakes.\n5. We sometimes drink coffee together after work.\n15. He danced gracefully on the stage.\n6. He usually studies in the library here.\n16. She cooked the meal perfectly.\n7. She seldom complains about her job.\n17. Xiaohong talked loudly with Xiaoming.\n8. They occasionally travel abroad.\n18. I was extremely tired after a long day.\n9. I frequently forget my key.\n19. Xiaoqiang was slightly late for the meeting.\n10. He eventually found the solution.\n20. This movie is quite boring.\n“主语法”第40-50 期视频\n英语学习Q 群：278621321\n如觉得不错，请帮忙在\n购买页面给习题留个\n好评，这对我很重要，\n感谢感谢！\nB站·温州浪叶轩原创"
         },
         {
@@ -4804,7 +4804,7 @@
           "zh": "我早餐从不吃肉。",
           "en": "I never eat meat for breakfast.",
           "enRaw": "I never eat meat for breakfast.",
-          "hints": "",
+          "hints": "从不=never[adv.]，肉=meat[不可数]，此 处“早餐”用合适的介词短语连接，自己思考下",
           "explanation": "这里介词用for、at 或as 均可；for 表示meat 是breakfast 的一部分，at 表示在早餐时，as 表示作为早餐，逻辑都是通的。"
         },
         {
@@ -4812,7 +4812,7 @@
           "zh": "我们有时下班后一起喝咖啡",
           "en": "We sometimes drink coffee together after work.",
           "enRaw": "We sometimes drink coffee together after work.",
-          "hints": "",
+          "hints": "有时=sometimes[adv.]，下班后 =after work[ 介词短语，在工作之后即下班后] ，一起 =together[adv.]，喝=drink/have，咖啡=coffee",
           "explanation": "此处副词sometimes 修饰动词drink，表示有时喝..."
         },
         {
@@ -4828,7 +4828,7 @@
           "zh": "她很少抱怨她的工作",
           "en": "She seldom complains about her job.",
           "enRaw": "She seldom complains about her job.",
-          "hints": "",
+          "hints": "很少=seldom[adv.]，抱怨=complain about[vi.]，工作=job",
           "explanation": "此处副词seldom 修饰动词complains，表示很少抱怨..."
         },
         {
@@ -4836,7 +4836,7 @@
           "zh": "他们偶尔出国旅行",
           "en": "They occasionally travel abroad.",
           "enRaw": "They occasionally travel abroad.",
-          "hints": "",
+          "hints": "偶尔=occasionally[adv.]，旅行=travel[vi.]， 出国=abroad[adv.]",
           "explanation": "此处副词abroad 修饰动词travel，表示出国旅行"
         },
         {
@@ -4844,7 +4844,7 @@
           "zh": "我经常忘记带钥匙。",
           "en": "I frequently forget my key.",
           "enRaw": "I frequently forget my key.",
-          "hints": "",
+          "hints": "经常地、频繁地=frequently[adv.]，忘记 =forget[vt.]，钥匙=key",
           "explanation": "此处可直接将my key 作为forget 的宾语，而不需要翻译“带”，因为表意相同。"
         },
         {
@@ -4852,7 +4852,7 @@
           "zh": "他最终找到了解决办法",
           "en": "He eventually found the solution.",
           "enRaw": "He eventually found the solution.",
-          "hints": "",
+          "hints": "最终=finally/eventually[adv.]，找 到=find[vt.]，解决办法=solution",
           "explanation": "此处副词eventually 修饰动词found，表示最终找到了...."
         },
         {
@@ -4868,7 +4868,7 @@
           "zh": "她沿着街道走",
           "en": "She walked down the street.",
           "enRaw": "She walked down the street.",
-          "hints": "",
+          "hints": "走=walk[vi.] ，街道=street ，沿着 =down[adv.][本意是“向下”，相当于中文的“在街道上走下去”",
           "explanation": "此处down the street 是介词短语，表示“沿着街道”，做状语修饰walked，表示“沿着街道走”"
         },
         {
@@ -4876,7 +4876,7 @@
           "zh": "她英语说得很流利",
           "en": "She speaks English fluently.",
           "enRaw": "She speaks English fluently.",
-          "hints": "",
+          "hints": "说英语=speak English ，流利地 =fluently[adv.]",
           "explanation": "此处副词fluently 修饰动词speaks，表示说得很流利、流利地说...."
         },
         {
@@ -4884,7 +4884,7 @@
           "zh": "她写得很仔细，以避免犯错。",
           "en": "She writes carefully to avoid making mistakes.",
           "enRaw": "She writes carefully to avoid making mistakes.",
-          "hints": "",
+          "hints": "写=write[vi.] ，仔细地 =carefully[adv.]，避免=avoid[vt.]，犯错=make mistakes",
           "explanation": "此处avoid 后面直接写mistakes（避免错误）也是对的。"
         },
         {
@@ -4892,7 +4892,7 @@
           "zh": "他在舞台上优雅地跳舞",
           "en": "He danced gracefully on the stage.",
           "enRaw": "He danced gracefully on the stage.",
-          "hints": "",
+          "hints": "舞台=stage，优雅地=gracefully[adv.]，跳舞=dance[vi.]",
           "explanation": "此处副词gracefully 修饰动词danced，表示优雅地跳舞"
         },
         {
@@ -4900,7 +4900,7 @@
           "zh": "她把饭做得完美。",
           "en": "She cooked the meal perfectly.",
           "enRaw": "She cooked the meal perfectly.",
-          "hints": "",
+          "hints": "做饭=cook the meal[meal 指的是一餐]， 完美地=perfectly[adv.]",
           "explanation": "经典的“把”字句，但英语要翻译出核心意思而非字对字翻译，所以说的就是“她做饭很完美”，转化成简单的主谓宾即可。"
         },
         {
@@ -4908,7 +4908,7 @@
           "zh": "小红与小明大声地交谈着。",
           "en": "Xiaohong talked loudly with Xiaoming.",
           "enRaw": "Xiaohong talked loudly with Xiaoming.",
-          "hints": "",
+          "hints": "交谈=talk[vi.][一般接with 或to]， 大声地=loudly[adv.]",
           "explanation": "此处“与小明”用with 介词短语连接在不及物动词talked 后面。当然介词用to 也可以，只不过没with 合适，因为to 是单向找人\n说话，而with 是一起说话，互相交谈（双向）。"
         },
         {
@@ -4916,7 +4916,7 @@
           "zh": "漫长的一天后，我累极了",
           "en": "I was extremely tired after a long day.",
           "enRaw": "I was extremely tired after a long day.",
-          "hints": "",
+          "hints": "漫长的=long[adj.]，一天=day， 累的=tired[adj.]，极度地=extremely[adv.]",
           "explanation": "此处副词extremely 修饰形容词tired，表示极度得累、累极了。"
         },
         {
@@ -4924,7 +4924,7 @@
           "zh": "小强开会稍微迟到了一点。",
           "en": "Xiaoqiang was slightly late for the meeting.",
           "enRaw": "Xiaoqiang was slightly late for the meeting.",
-          "hints": "",
+          "hints": "XX 迟到=late for XX[此处late 是形容词]，会议=meeting，稍微、一点点=slightly[adv.]",
           "explanation": "此处slightly 副词修饰形容词late。副词作状语，状语修饰名词以外的所有词，所以其修饰形容词是完全没问题的。"
         },
         {
@@ -4932,7 +4932,7 @@
           "zh": "这部电影相当无聊",
           "en": "This movie is quite boring.",
           "enRaw": "This movie is quite boring.",
-          "hints": "",
+          "hints": "电影=movie/film，相当地=quite[adv.]， 令人无聊的=boring[adj.]",
           "explanation": "此处副词quite 修饰形容词boring，表示挺无聊、相当无聊"
         }
       ],
@@ -4969,7 +4969,7 @@
           "zh": "现在轮到你了。",
           "en": "Now comes your turn.",
           "enRaw": "Now comes your turn.",
-          "hints": "经常=often[adv.]，在周末=on weekends，去看电影=go to cinema[cinema=电影院]",
+          "hints": "现在=now[adv.]，轮次=turn，此处可翻为： 现在来到了你的轮次",
           "explanation": "正常语序=Your turn comes now=你的轮次现在来了。此处状语是副词now，提前后全部倒装，即状谓主的顺序。"
         },
         {
@@ -4985,7 +4985,7 @@
           "zh": "房子前面矗立着一棵老橡树。",
           "en": "There stood an old oak tree in front of the house.",
           "enRaw": "There stood an old oak tree in front of the house.",
-          "hints": "有时=sometimes[adv.]，下班后 =after work[ 介词短语，在工作之后即下班后] ，一起 =together[adv.]，喝=drink/have，咖啡=coffee",
+          "hints": "在..前面=in front of/before[prep.]，矗立、站立=stand，老的 =old[adj.]，橡树=oak tree",
           "explanation": "正常语序=An old oak tree stood there in front of the house. =一棵老橡树矗立在房子前面。\n此处状语可以是副词there，提前后全部倒装，即状谓主的顺序。也可同时提前介词短语in front of the house 所充当的状语，则变\n为：There in front of the house stood an old oak tree.\n其实这里的there 也可以不加，意思同样表达清晰，即In front of the house stood an old oak tree."
         },
         {
@@ -5001,7 +5001,7 @@
           "zh": "房间的角落里坐着一个小女孩",
           "en": "In the corner of the room sat a little girl",
           "enRaw": "In the corner of the room sat a little girl",
-          "hints": "偶尔=occasionally[adv.]，旅行=travel[vi.]， 出国=abroad[adv.]",
+          "hints": "角落=corner",
           "explanation": "正常语序=A little girl sat in the corner of the room.=一个小女孩坐在房间的角落里\n此处状语是介词短语组合in the corner of the room，提前后全部倒装，即状谓主的顺序。"
         },
         {
@@ -5009,7 +5009,7 @@
           "zh": "树下站着一匹漂亮的马",
           "en": "Under the tree stood a beautiful horse.",
           "enRaw": "Under the tree stood a beautiful horse.",
-          "hints": "经常地、频繁地=frequently[adv.]，忘记 =forget[vt.]，钥匙=key",
+          "hints": "树=tree，马=horse",
           "explanation": "正常语序=A beautiful horse stood under the tree=一匹漂亮的马站在树下。此处状语是介词短语under the tree，提前后全部倒装，\n即状谓主的顺序。"
         },
         {
@@ -5033,7 +5033,7 @@
           "zh": "两座建筑物之间有一个小花园",
           "en": "Between the two buildings is a small garden.",
           "enRaw": "Between the two buildings is a small garden.",
-          "hints": "走=walk[vi.] ，街道=street ，沿着 =down[adv.][本意是“向下”，相当于中文的“在街道上走下去”",
+          "hints": "建筑物=building，花园 =garden",
           "explanation": "正常语序是=A small garden is between the two buildings. 此处状语是介词短语between the two buildings，提前后全部倒装，即状\n谓主的顺序。"
         },
         {
@@ -5057,7 +5057,7 @@
           "zh": "直到午夜他才完成工作。",
           "en": "Not until midnight did he finish his work.",
           "enRaw": "Not until midnight did he finish his work.",
-          "hints": "舞台=stage，优雅地=gracefully[adv.]，跳舞=dance[vi.]",
+          "hints": "直到...才...=not until[prep.]，午夜 =midnight",
           "explanation": "正常语序=He did not finish his work until midnight.=他直到午夜才完成工作。\n此处状语是介词短语until midnight，但这里是否定句，所以连同not 一起提前，即not until midnight 提前，然后补充合适的助动\n词（此处已有助动词，即did），然后照抄剩余部分即可。"
         },
         {
@@ -5081,7 +5081,7 @@
           "zh": "只有通过努力工作，我们才能实现我们的目标。",
           "en": "Only by working hard can we achieve our goals.",
           "enRaw": "Only by working hard can we achieve our goals.",
-          "hints": "XX 迟到=late for XX[此处late 是形容词]，会议=meeting，稍微、一点点=slightly[adv.]",
+          "hints": "只有 =only[adv.]，通过....=by...[prep.]，实现、达成=achieve[vt.]，目 标=goal",
           "explanation": "正常语序=We achieve our goals only by working hard. 此处状语是副词+介词短语组合=only by working hard，提前后全部倒装，\n即状谓主的顺序。此处注意：因为包含助动词can，所以介词短语之后一定要紧跟助动词，然后再照抄剩余部分，即Only by working\nhard + can + 剩余部分。"
         },
         {
@@ -5089,7 +5089,7 @@
           "zh": "那儿已经有10 位参赛者了。",
           "en": "There have been 10 contestants.",
           "enRaw": "There have been 10 contestants.",
-          "hints": "电影=movie/film，相当地=quite[adv.]， 令人无聊的=boring[adj.]",
+          "hints": "",
           "explanation": "正常语序=10 contestants have been there. 此处状语是副词there，提前后全部倒装，即状谓主的顺序。此处注意：状语写完写谓语\n的时候（这里谓语是have，同时也是助动词），been 要紧跟在后面，have done 是完成时密不可分的结构，所以先写状语There，\n再写谓语have（been 要紧跟，即have been），然后写剩余的主语10 contestants. 即There + have been + 10 contestants."
         }
       ],
@@ -5126,7 +5126,7 @@
           "zh": "快点，否则你就会迟到了！",
           "en": "Hurry up, or you will be late!",
           "enRaw": "Hurry up, or you will be late!",
-          "hints": "",
+          "hints": "赶快=Hurry up[vi.]，祈使句，然 后加连词or 表示“否则”，加and 则表示“然后就....”，迟到 的=late[adj.]",
           "explanation": "此句用动词原形Hurry 开头表达祈使句，后面用连词or 表示“否则”，再加句子。"
         },
         {
@@ -5134,7 +5134,7 @@
           "zh": "关掉电视！",
           "en": "Turn off the TV!",
           "enRaw": "Turn off the TV!",
-          "hints": "",
+          "hints": "关掉（电器）=turn off[vt.]",
           "explanation": "此句用动词原形Turn 开头表达祈使句。"
         },
         {
@@ -5142,7 +5142,7 @@
           "zh": "别在图书馆里大声喧哗",
           "en": "Don't make noises in the library.",
           "enRaw": "Don't make noises in the library.",
-          "hints": "",
+          "hints": "大声喧哗=make noises[制造噪音]， 图书馆=library",
           "explanation": "否定祈使句以Don't 开头，后面直接加动词原形make。"
         },
         {
@@ -5182,7 +5182,7 @@
           "zh": "正是这位老师把课讲得很清楚",
           "en": "It is this teacher who explains the lessons clearly.",
           "enRaw": "It is this teacher who explains the lessons clearly.",
-          "hints": "",
+          "hints": "讲、解释=explain，课=lesson， 清楚地=clearly[adv.]",
           "explanation": "原句是=This teacher explains the lessons clearly. 此处强调“这位老师this teacher”，所以用It was + “this teacher” + who 把this\nteacher 包在中间，后面原句照抄剩余部分即可。\nthis teacher 后面用who，因为this teacher 是人。"
         },
         {
@@ -5190,7 +5190,7 @@
           "zh": "事故发生时，正是她报了警。",
           "en": "It was she who called the police when the accident occurred.",
           "enRaw": "It was she who called the police when the accident occurred.",
-          "hints": "",
+          "hints": "事故=accident ，发生 =happen/occur[vi.]，报警=call the police",
           "explanation": "原句是=She called the police when the accident occurred. 此处强调“她she”，所以用It was + “she” + who 把she 包在中间，\n后面原句照抄剩余部分即可。she 后面用who，因为she 是人。"
         },
         {
@@ -5198,7 +5198,7 @@
           "zh": "正是这美丽的风景吸引了这么多游客",
           "en": "It is the beautiful scenery that attracts so many tourists.",
           "enRaw": "It is the beautiful scenery that attracts so many tourists.",
-          "hints": "",
+          "hints": "风景=scenery，吸引 =attract[vt.]，游客=tourist",
           "explanation": "原句是=The beautiful scenery attracts so many tourists. 此处强调“the beautiful scenery”，所以用It was + “the beautiful scenery”\n1.Open the door, now!\n11.It was she who called the police when the accident occurred.\n2.Be quiet!\n12.It is the beautiful scenery that attracts so many tourists.\n3.Hurry up, or you will be late!\n13.It is her kindness that I will remember forever.\n4.Turn off the TV!\n14.What a wonderful performance this is!\n5.Don't make noises in the library.\n15.How magnificent this city is!\n6.Don't forget to bring your notebook.\n16.How well you dance!\n7.It was yesterday that I met him in the park.\n17.How terrifying this movie is!\n8.It was he who solved this problem.\n18.What a lovely kitten!\n9.It was I who saw that thief on the street.\n19.What an unforgettable sunset!\n10. It is this teacher who explains the lessons clearly.\n20.Listen to me, and you will open this treasure chest.\nB站·温州浪叶轩原创\n+ that 把the beautiful scenery 包在中间，后面原句照抄剩余部分即可。\nthe beautiful scenery 非人，故后面引导词that。"
         },
         {
@@ -5206,7 +5206,7 @@
           "zh": "我永远会记得的正是她的善良。",
           "en": "It is her kindness that I will remember forever.",
           "enRaw": "It is her kindness that I will remember forever.",
-          "hints": "",
+          "hints": "善良=kindness，永远 =forever[adv.]，记得=remember[vt.]",
           "explanation": "原句是=I will remember her kindness forever. 此处强调“她的善良”，所以用It is + “her kindness” + that 把her kindness 包\n在中间，后面原句照抄剩余部分即可。"
         },
         {
@@ -5214,7 +5214,7 @@
           "zh": "这是多么精彩的表演啊！",
           "en": "What a wonderful performance this is!",
           "enRaw": "What a wonderful performance this is!",
-          "hints": "",
+          "hints": "精彩的=wonderful[adj.]，表演 =performance[n.]",
           "explanation": "原句是=This is a wonderful performance. 强调“精彩的表演”，即强调名词“表演”，故把定语“精彩的”一同提前，再在最前\n面加上感叹词What，组成What a wonderful performance，随后照抄其余部分this is 即成立（this is 可删）。"
         },
         {
@@ -5254,7 +5254,7 @@
           "zh": "多么令人难以忘怀的日落啊！",
           "en": "What an unforgettable sunset!",
           "enRaw": "What an unforgettable sunset!",
-          "hints": "",
+          "hints": "令人难以忘怀的=unforgettable[adj.]，日落=sunset",
           "explanation": "直接感叹“令人难以忘怀的日落”，即带定语的名词，所以用感叹名词的感叹词what 加上“一次令人难以忘怀的日落”即可。"
         },
         {
@@ -5262,7 +5262,7 @@
           "zh": "听我的，你就能打开这个宝箱。",
           "en": "Listen to me, and you will open this treasure chest.",
           "enRaw": "Listen to me, and you will open this treasure chest.",
-          "hints": "",
+          "hints": "听=listen[vi.][常跟介词to]， 打开=open[vt.]，宝箱=treasure chest，此处注意用正确的句型以 及正确的连词",
           "explanation": "“听我的”祈使句，直接动词原形开头，然后写完=Listen to me, 接着原句写的是“你就能。。”，所以用and 连接（这部分知识\n点详见上面“部分要点总结”），接着写完剩下的句子即可。"
         }
       ],
@@ -5299,7 +5299,7 @@
           "zh": "这只猫正在被小红喂着。",
           "en": "This cat is being fed by Xiaohong.",
           "enRaw": "This cat is being fed by Xiaohong.",
-          "hints": "赶快=Hurry up[vi.]，祈使句，然 后加连词or 表示“否则”，加and 则表示“然后就....”，迟到 的=late[adj.]",
+          "hints": "",
           "explanation": "正在被=进行时的被动语态=be being done= is being fed."
         },
         {
@@ -5315,7 +5315,7 @@
           "zh": "要想成功，你需要努力工作。",
           "en": "To be successful, you need to work hard.",
           "enRaw": "To be successful, you need to work hard.",
-          "hints": "大声喧哗=make noises[制造噪音]， 图书馆=library",
+          "hints": "成功的=successful[adj.][此句强 制使用该单词]",
           "explanation": "前面状语部分“要想成功”属于表目的，所以选择非谓语to do 做状语，但本题强制使用形容词successful，所以你不能直接写to\nsuccessful，因为to do 是非谓语的写法，这个to 后面必须跟动词原形do，故考虑使用工具人be 来代替do 的位置，并且be 后面\n可直接接修饰成分（此处为形容词），故写为to be adj.=to be successful 来充当状语部分。\n1.This vase has been broken.\n11.This rock is there on the beach.\n2.This book has been on the book shelf for several months.\n12.He has been studying German.\n3.This cat is being fed by Xiaohong.\n13.I am not available for comment.\n4.You should be more careful next time.\n14.She is angry with her brother.\n5.To be successful, you need to work hard.\n15.I am delighted for my friend.\n6.Being honest is an essential factor to live a good life.\n16.We are proud of our team.\n7.We have been friends since childhood.\n17.She is fond of playing LOL.\n8.Why was he at home yesterday?\n18.This dress is suitable for attending parties.\n9.My job is to clean the room.\n19.Water will be cold in winter.\n10.He is to interview that member.\n20.She is being taken care of by her sister.\nB站·温州浪叶轩原创"
         },
         {
@@ -5347,7 +5347,7 @@
           "zh": "我的工作就是去打扫房间",
           "en": "My job is to clean the room.",
           "enRaw": "My job is to clean the room.",
-          "hints": "小偷=thief",
+          "hints": "",
           "explanation": "此句表语是非谓语to do sth.，注意补充工具人be 动词作为谓语，不然句子缺少谓语哦~"
         },
         {
@@ -5363,7 +5363,7 @@
           "zh": "这块石头就在那边的海滩上",
           "en": "This rock is there on the beach.",
           "enRaw": "This rock is there on the beach.",
-          "hints": "事故=accident ，发生 =happen/occur[vi.]，报警=call the police",
+          "hints": "石头=rock，海滩=beach",
           "explanation": "此句表语是副词there 以及介词短语on the beach，注意补充工具人be 动词作为谓语，不然句子缺少谓语哦~"
         },
         {
@@ -5371,7 +5371,7 @@
           "zh": "他一直以来都在学习德语",
           "en": "He has been studying German.",
           "enRaw": "He has been studying German.",
-          "hints": "风景=scenery，吸引 =attract[vt.]，游客=tourist",
+          "hints": "此句用现在完成进行时，不清楚的 去看视频，德语=German",
           "explanation": "“一直以来”表明使用现在完成进行时，即have been doing."
         },
         {
@@ -5427,7 +5427,7 @@
           "zh": "水在冬天会很冷",
           "en": "Water will be cold in winter.",
           "enRaw": "Water will be cold in winter.",
-          "hints": "令人难以忘怀的=unforgettable[adj.]，日落=sunset",
+          "hints": "冬天=winter，冷的=cold[adj.]",
           "explanation": "此处表语是形容词cold 以及介词短语in winter，注意补充工具人be 动词作为谓语，不然句子缺少谓语哦~"
         },
         {
@@ -5435,7 +5435,7 @@
           "zh": "她正在被她姐姐照顾着",
           "en": "She is being taken care of by her sister.",
           "enRaw": "She is being taken care of by her sister.",
-          "hints": "听=listen[vi.][常跟介词to]， 打开=open[vt.]，宝箱=treasure chest，此处注意用正确的句型以 及正确的连词",
+          "hints": "",
           "explanation": "此题也能写成She is being looked after by her sister.\n注意：take care of 是组合词，其实是take care=动宾结构=采取take“照顾care”这个动作=照顾\nof 介词短语修饰名词“care”表示照顾的对象，所以连起来是take care of sb.=照顾某人。但不管怎么说，谓语是take，所以被动\n形式则将take 变为过去分词taken，但后面的care of 位置不变，类似不及物动词的被动形式，具体参见上述“部分要点总结”最\n后一点的讲解。\n然后此题又是“正在被”，所以是现在进行时的被动语态be being done，结合起来就是is being taken care of"
         }
       ],
@@ -5637,7 +5637,7 @@
           "zh": "我们见到你们",
           "en": "We meet you.",
           "enRaw": "We meet you.",
-          "hints": "特殊情况加es 等",
+          "hints": "见到=meet",
           "explanation": "主语=我们=We=第一人称复数，非单三，故谓语meet 不需要加s。"
         },
         {
@@ -5757,7 +5757,7 @@
           "zh": "这个机器人发送许多邮件",
           "en": "This robot sends the emails.",
           "enRaw": "This robot sends the emails.",
-          "hints": "",
+          "hints": "机器人=robot，发送=send，邮 件=email",
           "explanation": "主语=这个机器人=This/The robot=第三人称单数，非单三，故谓语send 需加s。\n此处“许多”表明：email 应使用复数形式emails。"
         },
         {
@@ -5834,7 +5834,7 @@
           "zh": "我接受他们的态度",
           "en": "I accept their attitude.",
           "enRaw": "I accept their attitude.",
-          "hints": "机器人=robot，发送=send，邮 件=email",
+          "hints": "接受=accept，态度=attitude",
           "explanation": "此处“态度”是单数，因为这是我们“共同”的态度，而不是多个不同的态度。"
         },
         {
@@ -5842,7 +5842,7 @@
           "zh": "我剪你的指甲",
           "en": "I cut your nails.",
           "enRaw": "I cut your nails.",
-          "hints": "借入=borrow，瓶子=bottle",
+          "hints": "剪=cut，指甲=nail",
           "explanation": "此处“指甲”建议用复数nails，因为剪指甲大概率是剪所有手指头的10 个指甲。"
         }
       ],
@@ -5863,7 +5863,7 @@
           "zh": "我很空闲",
           "en": "I am free.",
           "enRaw": "I am free.",
-          "hints": "可理解为特殊名词，类似I, you, he, them, him 等",
+          "hints": "空闲的、有空的=free[adj.]",
           "explanation": "主语=我=I=am。\n这里注意（只提醒一次，下同）：中文的“很”只是为了中文通顺而自然加进去的，所以翻成英语的时候可以不加副词very（很）\n当然，你加了very 也是正确的，即I am very free."
         },
         {
@@ -5935,7 +5935,7 @@
           "zh": "那些草很特别",
           "en": "Those grasses are special.",
           "enRaw": "Those grasses are special.",
-          "hints": "",
+          "hints": "草=grass[复数grasses]，特别的=special[adj.]",
           "explanation": "主语=那些草=Those grasses=第三人称复数，非单三=其他=are\n限定词Those 也可换成万能限定词The"
         },
         {
@@ -6044,7 +6044,7 @@
           "zh": "这是她的围巾，但那是你的",
           "en": "This is her scarf, but that is yours.",
           "enRaw": "This is her scarf, but that is yours.",
-          "hints": "空气=air，新鲜的=fresh[adj.]",
+          "hints": "围巾=scarf",
           "explanation": "同样是“主系表”结构，但依然暂且作为“主谓宾”来理解。"
         },
         {
@@ -6060,7 +6060,7 @@
           "zh": "这些是她的戒指，但那些是我的。",
           "en": "These are her rings, but those are mine.",
           "enRaw": "These are her rings, but those are mine.",
-          "hints": "蚂蚁=ant，勇敢的=brave[adj.]",
+          "hints": "戒指=ring",
           "explanation": "与第4 题同理，“这些”表明后面的“戒指”rings 要写成复数形式。后面的those 同样接are。"
         },
         {
@@ -6076,7 +6076,7 @@
           "zh": "我们的计划很全面，但他们的很草率。",
           "en": "Our plan is complete, but theirs is hasty.",
           "enRaw": "Our plan is complete, but theirs is hasty.",
-          "hints": "牙医=dentist",
+          "hints": "",
           "explanation": "注意：此题虽然是“我们的”，但plan 用单数，因为这是我们“共同的计划”，是一个计划而不是多个。\n20. 这是她的墨镜，但那是你的。These are her sunglasses, but those are yours.\n虽然“墨镜”在中文里是单数，但题目已经说了sunglasses 是“天生复数”，所以“这”要翻译成“these 这些”，谓语用are\n后面的“那”翻译为“those 那些”，谓语依然用are。\nglass=玻璃，glasses=眼镜（因为一副眼镜是2 个玻璃块，所以才导致“眼镜glasses”天生是复数）"
         }
       ],
@@ -6121,7 +6121,7 @@
           "zh": "那些药丸很苦吗？",
           "en": "Are those pills bitter?",
           "enRaw": "Are those pills bitter?",
-          "hints": "",
+          "hints": "药丸=pill，苦的=bitter[adj.]，温馨提醒： 此题注意“一句一谓”",
           "explanation": "此处注意，助动词用be 动词（此题为are）放开头进行提问，因为主语是those pills=第三人称复数; 以及如果不补充be 动词，则\n此句缺少谓语动词，故be 作为工具人来补充此句的谓语，以遵循“一句一谓”的原则。下同且不再赘述\n句子变化：\n陈述句：Those pills are bitter=那些药丸很苦。\n疑问句：Are those pills bitter?=那些药丸很苦吗？"
         },
         {
@@ -6129,7 +6129,7 @@
           "zh": "你老婆在车库里吗？",
           "en": "Is your wife in the garage?",
           "enRaw": "Is your wife in the garage?",
-          "hints": "",
+          "hints": "老婆=wife，在车库里=in the garage 此处in 是介词，在XXX 里面=in the XXX",
           "explanation": "此处注意，“你老婆”实则指的是“你的老婆”，所以应该翻译成your wife，属于单三。千万别看到your 就以为是第二人称，这只是\n一个形容词而已，主语的主体部分（即名词部分）是“老婆wife”，所以仍然属于单三，那么be 就要使用is 形式。\n同样，此处如果不写be 动词，则此句无谓语，不符合一句一谓，故必须补充be 动词。\n句子变化：\n陈述句：Your wife is in the garage=你老婆在车库里。\n疑问句：Is your wife in the garage?=你老婆在车库里吗？"
         },
         {
@@ -6137,7 +6137,7 @@
           "zh": "你们明天有一节英语课吗？",
           "en": "Do you have an English class tomorrow?",
           "enRaw": "Do you have an English class tomorrow?",
-          "hints": "",
+          "hints": "明天=tomorrow, 英语课=English class",
           "explanation": "此处仍然注意，tomorrow 是时间状语，习惯性放在句子末尾即可。"
         },
         {
@@ -6153,7 +6153,7 @@
           "zh": "这些学生听摇滚乐吗？",
           "en": "Do these students listen to rock music?",
           "enRaw": "Do these students listen to rock music?",
-          "hints": "",
+          "hints": "学生=student，听=listen to，摇滚 乐=rock music;此处rock=摇滚，music=音乐（不可数）",
           "explanation": "注意这里的“摇滚乐”同样是概念上的提及，所以前面不用任何限定词，直接rock music 即可；此处music 是不可数名词，只有\n单数形式，所以用music。\n句子变化：\n陈述句：These students listen to rock music=这些学生听摇滚乐。\n疑问句：Do these students listen to rock music?=这些学生听摇滚乐吗？"
         },
         {
@@ -6169,7 +6169,7 @@
           "zh": "他们在树下吃零食吗？",
           "en": "Do they eat snacks under the tree?",
           "enRaw": "Do they eat snacks under the tree?",
-          "hints": "",
+          "hints": "在树下=under the tree 此处in 是 介词，在XXX 下面=under the XXX”，零食=snack",
           "explanation": "同样注意，此处的“零食”只是概念提及，所以前面不用任何限定词，直接snacks 即可，用复数形式。\n3. Does she play golf?\n13. Do these students listen to rock music?\n4. Do you speak Spanish?\n14. Does she write letters every day?\n5. Are those pills bitter?\n15. Do you take a shower every night?\n6. Do they like broadcast?\n16. Do these clerks work in the office?\n7. Is your wife in the garage?\n17. Do you take a boat?\n8. Does this building have a basement?\n18. Is this summer hot?\n9. Do you have an English class tomorrow?\n19. Do they eat snacks under the tree?\n10. Do we hold a party in the backyard?\n20. Do I donate my salary?\nB站·温州浪叶轩原创"
         }
       ],
@@ -6198,7 +6198,7 @@
           "zh": "今天你心情如何？",
           "en": "How is your mood today?",
           "enRaw": "How is your mood today?",
-          "hints": "仅适用于当前只接触do 和be 两类助动词的前提下",
+          "hints": "心情=mood，今天=today",
           "explanation": "先锁定疑问词“如何”=How，接着发现句中无具体动作，故助动词选be；主语=你(的)心情=your mood=单三，故助动词选is；\n最后写剩下的陈述句=今天你心情=your mood today.（你心情=你的心情=your mood；时间状语today 放最后，这个说过好几次了，\n此处之后的答案解析不再提“时间名词作状语”的知识点）"
         },
         {
@@ -6238,7 +6238,7 @@
           "zh": "你期盼什么节日？",
           "en": "What festival do you expect?",
           "enRaw": "What festival do you expect?",
-          "hints": "老婆=wife，在车库里=in the garage 此处in 是介词，在XXX 里面=in the XXX",
+          "hints": "期盼=expect，节日=festival",
           "explanation": "先锁定疑问词“什么”=What，注意：此处“什么”和“节日”紧密相连，故要在其后直接跟festival，形成What festival；\n接着发现句中的谓语包含具体动作“期盼”，故助动词选do；主语=你=you=非单三，故助动词do 保持不变，最后写剩下的\n陈述句=你期盼=you expect"
         },
         {
@@ -6246,7 +6246,7 @@
           "zh": "那些是谁的棒子？",
           "en": "Whose sticks are those?",
           "enRaw": "Whose sticks are those?",
-          "hints": "楼=building，地下室=basement",
+          "hints": "棒子=stick",
           "explanation": "先锁定疑问词“谁的”=Whose，注意：此处“谁的”和“棒子”紧密相连，故要在其后直接跟sticks，形成Whose sticks；\n接着发现句中的谓语无具体动作，故助动词选be；主语=那些=those=非单三，故助动词选are 保持不变，最后写剩下的\n陈述句=那些=those"
         },
         {
@@ -6262,7 +6262,7 @@
           "zh": "他们何时认识那位忠诚的伙伴？",
           "en": "When do they know that loyal companion?",
           "enRaw": "When do they know that loyal companion?",
-          "hints": "在后院里=in the backyard[back=后面的[adj.]，yard=院子]，举办=hold，派对 =party",
+          "hints": "认识、知道=know，忠诚 的=loyal，伙伴=companion",
           "explanation": "先锁定疑问词“何时”=when，接着发现句中的谓语包含具体动作“认识”，故助动词选do；主语=他们=they=非单三，故助动词do\n保持不变，最后写剩下的陈述句=他们认识那位忠诚的伙伴=they know that loyal companion"
         },
         {
@@ -6278,7 +6278,7 @@
           "zh": "这座山谷在哪里？",
           "en": "Where is this valley?",
           "enRaw": "Where is this valley?",
-          "hints": "孙子=grandson，吃=eat，肉=meat",
+          "hints": "山谷=valley",
           "explanation": "先锁定疑问词“在哪里”=where，接着发现句中无具体动作，故助动词选be；主语=这座山谷=this valley=单三，故助动词选is；\n最后写剩下的陈述句=这座山谷=this valley."
         },
         {
@@ -6286,7 +6286,7 @@
           "zh": "我们为何喜欢明智的人？",
           "en": "Why do we like the wise people?",
           "enRaw": "Why do we like the wise people?",
-          "hints": "学生=student，听=listen to，摇滚 乐=rock music;此处rock=摇滚，music=音乐（不可数）",
+          "hints": "明智的、聪明的=wise，人 =person[复数=people]",
           "explanation": "1. When does he awaken from the dream?\n11. Why do you miss the distant homeland?\n2. How is your mood today?\n12. Where is this valley?\n3. Where is the best resort?\n13. Why do we like the wise people?\n4. Why does Xiaohong exhibit her intellect?\n14. Which thing does he doubt?\n5. How does she reveal that cunning thief?\n15. Why do you pursue peace?\n6. Which emotion do I lack?\n16. What do the green plants include?\n7. What festival do you expect?\n17. Who builds this rugged path?\n8. Whose sticks are those?\n18. When does he sleep in the wonderful music?\n9. Who touches my precious painting?\n19. Why is your spirit high today?\n10. When do they know that loyal companion?\n20. Where do we dig these treasures?\nB站·温州浪叶轩原创\n先锁定疑问词“为何”=why，接着发现句中的谓语包含具体动作“喜欢”，故助动词选do；主语=我们=we=非单三，故助动词do 保\n持不变，最后写剩下的陈述句=我们喜欢明智的人=we like the wise people"
         },
         {
@@ -6294,7 +6294,7 @@
           "zh": "他怀疑哪件事情？",
           "en": "Which thing does he doubt?",
           "enRaw": "Which thing does he doubt?",
-          "hints": "写=write，信=letter",
+          "hints": "怀疑=doubt，事情=thing",
           "explanation": "先锁定疑问词“哪件”=Which，注意：此处“哪件”和“事情”紧密相连，故要在其后直接跟thing，形成Which thing；\n接着发现句中的谓语包含具体动作“怀疑”，故助动词选do；主语=他=he=单三，故助动词do 变单三does，最后写剩下的陈述句=\n他怀疑=he doubt"
         },
         {
@@ -6302,7 +6302,7 @@
           "zh": "你们为何追求和平？",
           "en": "Why do you pursue peace?",
           "enRaw": "Why do you pursue peace?",
-          "hints": "每晚=every night[每一个=every，夜晚 =night]，洗澡=take a shower[take 是动词，表示做某个动作， shower=澡，连起来=做一次“洗澡”这个动作，即“洗个澡”",
+          "hints": "追求=pursue，和平=peace",
           "explanation": "先锁定疑问词“为何”=why，接着发现句中的谓语包含具体动作“追求”，故助动词选do；主语=你们=you=非单三，故助动词do 保\n持不变，最后写剩下的陈述句=你们追求和平=you pursue peace"
         },
         {
@@ -6310,7 +6310,7 @@
           "zh": "那些绿色植物包括什么？",
           "en": "What do the green plants include?",
           "enRaw": "What do the green plants include?",
-          "hints": "职员=clerk，工作=work， 在办公室里=in the office",
+          "hints": "绿色的=green[adj.]，植物=plant， 包括=include",
           "explanation": "先锁定疑问词“什么”=What，接着发现句中的谓语包含具体动作“包括”，故助动词选do；主语=那些绿色植物=the green plants=非\n单三，故助动词do 保持不变，最后写剩下的陈述句=那些绿色植物包括=the green plants include"
         },
         {
@@ -6334,7 +6334,7 @@
           "zh": "你今日的精神为何高涨？",
           "en": "Why is your spirit high today?",
           "enRaw": "Why is your spirit high today?",
-          "hints": "在树下=under the tree 此处in 是 介词，在XXX 下面=under the XXX”，零食=snack",
+          "hints": "精神=spirit，高涨的、高昂的 =high[这词也可以单纯表示“高的”，low 表示“低的”]",
           "explanation": "先锁定疑问词“为何”=why，接着发现句中的谓语无具体动作，故助动词选be；主语=你的精神=your spirit=单三，故助动词选is，\n最后写剩下的陈述句=你今日的精神高涨=your spirit high today.（注意：此处的“高涨”是形容词，我题目已经给出了，所以别误\n认为是动词）"
         },
         {
@@ -6342,7 +6342,7 @@
           "zh": "我们哪里挖这些宝藏？",
           "en": "Where do we dig these treasures?",
           "enRaw": "Where do we dig these treasures?",
-          "hints": "捐献、捐出=donate ，工资 =salary/wage[工资/工钱，正式/临时]",
+          "hints": "挖=dig，宝藏=treasure",
           "explanation": "先锁定疑问词“哪里”=Where，接着发现句中的谓语包含具体动作“挖”，故助动词选do；主语=我们=we=非单三，故助动词do 保\n持不变，最后写剩下的陈述句=我们挖这些宝藏=we dig these treasures"
         }
       ],
@@ -6440,7 +6440,7 @@
           "zh": "他会在生日里收到很多礼物吗？",
           "en": "Will you receive many presents on your birthday?",
           "enRaw": "Will you receive many presents on your birthday?",
-          "hints": "在生日=on birthday[birth=出生[n.]，day=日、天][介词on 一 般接具体的“一天”]，收到=receive[vt.]，礼物=present/gift",
+          "hints": "",
           "explanation": "句子变化：\n陈述句：He will receive many presents on your birthday=他会在生日里收到很多礼物。\n疑问句：Will you receive many presents on your birthday?=他会在生日里收到很多礼物吗？\n注意：will=情态助动词，地位比任何动词都高，所以在疑问句中，不仅要提前进行提问，同时会抢走谓语的所有变化形式\n此处抢走谓语receives 的单三形式，但其本身仍然是will；而receives 被抢走单三后，即变回原形receive，这点一定要记住！\n详见上述“部分要点总结”第2 点，下同不再赘述。"
         },
         {
@@ -6464,7 +6464,7 @@
           "zh": "小红准备签署这份高级课程合同。",
           "en": "Xiaohong will sign this advanced course contract.",
           "enRaw": "Xiaohong will sign this advanced course contract.",
-          "hints": "",
+          "hints": "签署=sign，高级的 =advanced[adj.]，课程=course，合同=contract",
           "explanation": "此处包含“准备”，则表示可用将来时。"
         },
         {
@@ -6472,7 +6472,7 @@
           "zh": "小蓝会泄露那个秘密计划吗？",
           "en": "Will Xiaolan disclose the secret scheme?",
           "enRaw": "Will Xiaolan disclose the secret scheme?",
-          "hints": "",
+          "hints": "泄露=disclose[vt.]，秘密 =secret，计划=scheme",
           "explanation": "“会”体现了“意愿”，某种程度上也可理解为“将来时”，故能使用will 来造句。\n注意disclose 保持原形，因为其单三被will 抢走了。详见第2 题解析，后续不再赘述。"
         },
         {
@@ -6480,7 +6480,7 @@
           "zh": "我们迟些会探索那片未知的区域。",
           "en": "We will explore that unknown area later..",
           "enRaw": "We will explore that unknown area later..",
-          "hints": "",
+          "hints": "迟些=later[副词，作时间 状语]，探索=explore[vt.]，未知的=unknown[adj.]，区域=area",
           "explanation": "later 是副词，是时间状语，故放句子最后。"
         },
         {
@@ -6488,7 +6488,7 @@
           "zh": "小红准备修理这个东西",
           "en": "Xiaohong will fix this thing.",
           "enRaw": "Xiaohong will fix this thing.",
-          "hints": "",
+          "hints": "修理=fix/repair，东西=thing",
           "explanation": "此句有“准备”字样，表示“意愿”，故可理解为将来时。"
         },
         {
@@ -6496,7 +6496,7 @@
           "zh": "小红会同意那场慈善售卖。",
           "en": "Xiaohong will agree to that charity sale.",
           "enRaw": "Xiaohong will agree to that charity sale.",
-          "hints": "",
+          "hints": "同意=agree to[vi.]，慈善 =charity，售卖=sale[n.]",
           "explanation": "同意某事=agree to sth.题目已经给出。此处的sale“售卖”是名词，题目也已标注n.；而其及物动词vt.形式为sell。"
         },
         {
@@ -6504,7 +6504,7 @@
           "zh": "小蓝会推荐一些有名的地点。",
           "en": "Xiaolan will recommend some famous locations.",
           "enRaw": "Xiaolan will recommend some famous locations.",
-          "hints": "",
+          "hints": "推荐=recommend，一些 =some[adj.][限定词]，有名的=famous[adj.]，地点=location",
           "explanation": "注意location 要用复数形式locations，因为前面写了“一些some”。\n1. Xiaoming will participate in a nationwide mathematics\ncompetition.\n11. They will release that creative product next month.\n2. Will you receive many presents on your birthday?\n12. Will you participate in the religious activity on Monday?\n3. These fruits will be our lunch.\n13. Xiaoming will start his army career.\n4. The huge waves will destroy that ancient dam.\n14. Xiaohong will agree to that charity sale.\n5. Will they win this intense football match?\n15. He will survive in the wilds.\n6. He will fill in that important report tomorrow evening.\n16. Xiaolan will recommend some famous locations.\n7. Xiaohong will sign this advanced course contract.\n17. Outdoor hiking will strengthen my body.\n8. Will Xiaolan disclose the secret scheme?\n18. Why will he investigate that remote region next week?\n9. We will explore that unknown area later.\n19. They will experience that extreme sport two weeks later.\n10. Outdoor camping will improve our teamwork ability.\n20. Those huge challenges will stimulate our potentials.\nB站·温州浪叶轩原创"
         },
         {
@@ -6512,7 +6512,7 @@
           "zh": "他为何下周准备调查那个偏远地区？",
           "en": "Why will he investigate that remote region next week?",
           "enRaw": "Why will he investigate that remote region next week?",
-          "hints": "",
+          "hints": "下周=next week，调 查=investigate[vt.] ，偏远的=remote[adj.] ，区域/ 地区 =area/region",
           "explanation": "特殊疑问句，有“为何”故选why 开头。接着写助动词，此句只有一个情态助动词will，故写为Why will，后面陈述句按照主谓\n宾的写法正常书写即可。"
         },
         {
@@ -6520,7 +6520,7 @@
           "zh": "他们将在两周后体验那种极限运动。",
           "en": "They will experience that extreme sport two weeks later.",
           "enRaw": "They will experience that extreme sport two weeks later.",
-          "hints": "",
+          "hints": "两周后=two weeks later，体验=experience[vt.]，极限的、极端的=extreme[adj.]， 运动=sport",
           "explanation": "later 表示“迟一些”，而“时间+later”=“多久以后”，故two week later=两周之后。整体是时间状语，所以放句子末尾。"
         }
       ],
@@ -6557,7 +6557,7 @@
           "zh": "一群记者正在大厅里休息",
           "en": "A group of journalists are resting in the hall.",
           "enRaw": "A group of journalists are resting in the hall.",
-          "hints": "泄露=disclose[vt.]，秘密 =secret，计划=scheme",
+          "hints": "",
           "explanation": "此处A group of 是组合形容词，所以主语的主干词是journalists，是复数，故be 动词用are。"
         },
         {
@@ -6565,7 +6565,7 @@
           "zh": "他们正在享受那部经典的游戏吗？",
           "en": "Are they enjoying that classic game?",
           "enRaw": "Are they enjoying that classic game?",
-          "hints": "下个月=next month， 发布、发行=release[vt.]，创新的、有创意的=creative[adj.]，产 品=product",
+          "hints": "享受=enjoy[vt.]，经典的 =classic[adj.]，游戏=game",
           "explanation": "陈述句=他们正在享受那部经典的游戏=They are enjoying that classic game.\n一般疑问句=助动词提前==助动词are 提前==Are they enjoying that classic game?"
         },
         {
@@ -6573,7 +6573,7 @@
           "zh": "这些客户正在打扫哪块地板？",
           "en": "Which floor are these clients sweeping?",
           "enRaw": "Which floor are these clients sweeping?",
-          "hints": "在周一=on Monday[介 词on 一般接具体的“一天”]，参加=participate in[vi.]，宗教的 =religious[adj.]，活动=activity",
+          "hints": "客户=client，打扫、清扫 =sweep[vt.][注意：也可用clean 表示“清洁、清理”]，地板=floor",
           "explanation": "锁定疑问词“哪块”=which，以及“哪块”和“地板”紧密相连，所以Which floor 开头。\n接着写助动词。因为是“正在”，所以是现在进行时，助动词一定是be；主语是“这些客户”=复数，所以be=are，那么就是Which\nfloor are...\n然后补齐剩下的陈述句部分== 这些客户正在打扫==these clients sweeping.\n合起来就是Which floor are + these clients sweeping? = Which floor are these clients sweeping?"
         },
         {
@@ -6597,7 +6597,7 @@
           "zh": "你那时正在听那场动人的演讲吗？",
           "en": "Were you listening to that touching literature at that time?",
           "enRaw": "Were you listening to that touching literature at that time?",
-          "hints": "巨大的 =huge/great[adj.]，挑战=challenge，激发、刺激=stimulate[vt.]， 潜能=potential",
+          "hints": "听=listen to[vi.]，动人的、 令人感动的=touching/moving[adj.]，演讲=lecture",
           "explanation": "此处助动词是were，所以将其提前即可。\n陈述句=你那时正在听那场动人的演讲=You were listening to that touching literature at that time.\n一般疑问句=助动词提前==助动词were 提前==Were you listening to that touching literature at that time?"
         }
       ],
@@ -6626,7 +6626,7 @@
           "zh": "你已经在这家公司里待了五年了。",
           "en": "You have stayed in this corporation for five years.",
           "enRaw": "You have stayed in this corporation for five years.",
-          "hints": "公司=company/corporation[普通公司/大公司]，待、停留 =stay[vi.]，句子结尾加上介词短语for five years（for+时间段） 表示前面的动作（这题是stayed）已经花了五年了。下同",
+          "hints": "",
           "explanation": "最后的介词短语for five years 表示前面出现过的动作“stay 待”已经持续了五年。"
         },
         {
@@ -6642,7 +6642,7 @@
           "zh": "这个军队已经恢复了他们的秩序",
           "en": "This army has restored its order.",
           "enRaw": "This army has restored its order.",
-          "hints": "书房=study[n.] ，整理 =organize[vt.]，文件=file/document",
+          "hints": "军队=army，恢复=restore[vt.]， 秩序=order",
           "explanation": "注意：此处的“军队army”是当成一个所谓的“机构”看待的，所以用“它的its”。"
         },
         {
@@ -6650,7 +6650,7 @@
           "zh": "她昨天就已经实现了她的梦想",
           "en": "She had realized her dream yesterday.",
           "enRaw": "She had realized her dream yesterday.",
-          "hints": "今早=this morning， 工程师=engineer，修理=repair[vt.]，机器=machine",
+          "hints": "梦想=dream ，实现 =realize[vt.]",
           "explanation": "注意这里的完成时间是“昨天”，所以用过去完成时，助动词兼谓语的have 变成过去式had，即had done=过去完成时"
         },
         {
@@ -6690,7 +6690,7 @@
           "zh": "你已经把你的手机关掉了吗？",
           "en": "Have you turned off your cellphone?",
           "enRaw": "Have you turned off your cellphone?",
-          "hints": "听=listen to[vi.]，动人的、 令人感动的=touching/moving[adj.]，演讲=lecture",
+          "hints": "手机=cellphone，关掉（电 器）=turn off[vt.]",
           "explanation": "陈述句=你已经把你的手机关掉了= You turned off your cellphone.\n一般疑问句=助动词提前（此处助动词是“完成时的have”）=Have you turned off your cellphone?"
         }
       ],

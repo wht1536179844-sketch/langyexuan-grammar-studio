@@ -932,6 +932,126 @@ mark.hl {
   white-space: pre-wrap;
 }
 
+/* 精简本期速查表格 */
+.quick-table-wrap {
+  margin-bottom: 14px;
+  white-space: normal;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface);
+}
+.quick-table-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+  padding: 8px 12px;
+  background: var(--primary-soft);
+  border-bottom: 1px solid var(--border);
+}
+.quick-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.quick-table th,
+.quick-table td {
+  padding: 8px 10px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+.quick-table th:last-child,
+.quick-table td:last-child {
+  border-right: none;
+}
+.quick-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.quick-table th {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: var(--surface-alt);
+}
+.quick-table td {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* 精简本期口诀列表 */
+.quick-summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  white-space: normal;
+}
+.quick-summary-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.quick-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.quick-text {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text);
+}
+.quick-text code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+.raw-summary-details {
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  white-space: normal;
+}
+.raw-summary-details summary {
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+.raw-summary-details summary:hover {
+  color: var(--primary);
+}
+.raw-summary-pre {
+  margin: 0;
+  padding: 0 14px 14px;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  color: var(--text-muted);
+  border-top: 1px dashed var(--border);
+  padding-top: 10px;
+}
+
 /* Toast */
 .toast {
   position: fixed;

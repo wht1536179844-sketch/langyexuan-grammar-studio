@@ -286,91 +286,137 @@ def parse_answers() -> list[dict]:
     return cleaned
 
 
-def parse_questions_hints() -> dict:
-    """从《仅题目》PDF 按块坐标提取每期要点总结 + 每题生词提示"""
+POS_WORDS = {
+    "adj", "adv", "vt", "vi", "n", "v", "prep", "conj", "pron", "art",
+    "num", "int", "pl", "sing", "sb", "sth", "doing", "done", "to", "do",
+    "be", "the", "a", "an", "of", "in", "on", "at", "for", "with", "and", "or",
+}
+
+SUMMARY_BLACKLIST_RE = re.compile(
+    r"(名词单数|名词复数|限定词|动词地位|特殊情况|助动词|一般疑问句|特殊疑问句|例如|比如|备注|温馨提示|也就是说|默认|此时|注意：|其中：|简称|本质)"
+)
+
+def norm_zh(s: str) -> str:
+    return re.sub(r"[\s，。！？；：、,.!?;:\"'“”‘’()（）\[\]—–\-]", "", s or "").lower()
+
+
+def extract_content_en_words(hint: str) -> list[str]:
+    cleaned = re.sub(r"\[[^\]]*\]", " ", hint)
+    words = re.findall(r"[A-Za-z]+", cleaned.lower())
+    return [w for w in words if len(w) >= 2 and w not in POS_WORDS]
+
+
+def hint_matches_en(hint: str, en_answer: str) -> bool:
+    en_low = (en_answer or "").lower()
+    en_words = set(re.findall(r"[a-z]+", en_low))
+    if any(k in hint for k in ("单复数同型", "注意时态", "不可数", "省略", "虚拟", "倒装", "强调")):
+        return True
+    h_words = extract_content_en_words(hint)
+    if not h_words:
+        return False
+    for hw in h_words:
+        if hw in en_words:
+            return True
+        # 兼容词形变化（如 likes/like, went/go, buying/buy, boxes/box）
+        stem = hw[:4] if len(hw) >= 5 else hw[:3]
+        if len(stem) >= 3 and any(ew.startswith(stem) or hw.startswith(ew[:4]) for ew in en_words if len(ew) >= 3):
+            return True
+        # 常见不规则动词映射
+        irreg = {
+            "go": "went", "come": "came", "eat": "ate", "see": "saw",
+            "buy": "bought", "bring": "brought", "catch": "caught", "teach": "taught",
+            "think": "thought", "find": "found", "make": "made", "take": "took",
+            "give": "gave", "write": "wrote", "speak": "spoke", "break": "broke",
+            "know": "knew", "fly": "flew", "wear": "wore", "run": "ran",
+            "sing": "sang", "drink": "drank", "swim": "swam", "sleep": "slept",
+            "leave": "left", "meet": "met", "keep": "kept", "feel": "felt",
+            "tell": "told", "sell": "sold", "say": "said", "pay": "paid",
+            "hear": "heard", "read": "read", "write": "written", "person": "people",
+            "child": "children", "man": "men", "woman": "women", "tooth": "teeth",
+        }
+        if hw in irreg and irreg[hw] in en_words:
+            return True
+        if any(v == hw and k in en_words for k, v in irreg.items()):
+            return True
+    return False
+
+
+def zh_match_score(stem_zh: str, target_zh: str) -> float:
+    a = norm_zh(stem_zh)
+    b = norm_zh(target_zh)
+    if not a or not b:
+        return 0.0
+    if a == b:
+        return 1.0
+    if (a in b or b in a) and (min(len(a), len(b)) / max(len(a), len(b)) >= 0.72):
+        return 0.92
+    # 字符多重集近似度
+    from collections import Counter
+    ca, cb = Counter(a), Counter(b)
+    inter = sum((ca & cb).values())
+    union = sum((ca | cb).values())
+    return inter / union if union else 0.0
+
+
+def extract_hint_candidates_from_questions_pdf() -> list[tuple[str, str]]:
+    """从《仅题目》PDF 全量提取所有可靠的 (中文题干, 括号生词提示) 候选对，不做盲目期号绑定"""
     doc = fitz.open(QUESTIONS_PDF)
-    is_v2 = False
-    cur_key = None
-    data = {}  # key -> {"summary": [...], "hints": {qnum: hint_str}}
+    candidates = []
+    seen = set()
 
-    # 先按每页的文本块顺序阅读（利用 y0, x0 区分左右两栏）
+    def scan_text(txt: str):
+        # 匹配形如 "1.她穿着她的裙子（穿=wear，裙子=skirt）"
+        # 允许括号内嵌套一层小括号/方括号
+        pattern = re.compile(
+            r"(?:^|(?<=\s)|(?<=。)|(?<=[)）]))(\d{1,2})\s*[.．]\s*([^0-9\n=]{2,90}?)[（(]([^()（）]*?(?:[（(][^()（）]*[)）][^()（）]*)*)[)）]"
+        )
+        for m in pattern.finditer(txt):
+            stem = re.sub(r"\s+", "", m.group(2)).strip("。？?！!")
+            hint = re.sub(r"\s+", " ", m.group(3)).strip()
+            if not stem or not hint:
+                continue
+            if not re.search(r"[\u4e00-\u9fff]", stem):
+                continue
+            if SUMMARY_BLACKLIST_RE.search(stem):
+                continue
+            if "=" not in hint and not re.search(r"\[(vt|vi|adj|adv|n|v|prep)", hint) and "单复数" not in hint and "注意" not in hint:
+                continue
+            if any(bad in hint for bad in ("特殊情况加", "可理解为", "详见", "非全面", "英语无量词", "具体请看")):
+                continue
+            if len(hint) > 200 or len(stem) > 70:
+                continue
+            k = (norm_zh(stem), hint)
+            if k not in seen:
+                seen.add(k)
+                candidates.append((stem, hint))
+
     for page in doc:
-        page_width = page.rect.width
-        blocks = page.get_text("blocks")
-        # 简单过滤纯空块并排序
-        text_blocks = [b for b in blocks if b[6] == 0 and b[4].strip()]
-        # 判断是否是页眉/跨栏块 vs 左右栏
-        items = []
-        for b in text_blocks:
-            x0, y0, x1, y1, txt, *_ = b
-            txt = clean_text(txt).strip()
-            col = 0
-            if (x1 - x0) < page_width * 0.55 and x0 > page_width * 0.42:
-                col = 1
-            items.append((y0, col, x0, txt))
+        blocks = [b for b in page.get_text("blocks") if b[6] == 0 and b[4].strip()]
+        # 逐块扫描（单栏/左右栏文本各自独立，彻底杜绝跨栏串行）
+        for b in blocks:
+            txt = clean_text(b[4])
+            # 按行保留空白，允许题干与括号之间换行，但不跨两道题
+            merged = re.sub(r"\n+", " ", txt)
+            scan_text(merged)
 
-        # 逐行按原顺序扫描标题和要点，用全文本块正则提取 "N.中文（提示）"
-        full_lines = []
-        for b in sorted(text_blocks, key=lambda t: (round(t[1] / 12), t[0])):
-            for raw in clean_text(b[4]).splitlines():
-                s = raw.strip()
-                if s:
-                    full_lines.append(s)
+    return candidates
 
-        # 用连续文本流识别 "题号.内容" 并提取括号提示
-        for s in full_lines:
-            if "习题v2.0" in s or "习题 v2.0" in s or "2.0 版" in s:
-                is_v2 = True
-                continue
-            m_ep = EP_HEAD_RE.match(s)
-            if m_ep and len(s) < 75:
-                ep_label = re.sub(r"\s+", "", m_ep.group(1))
-                cur_key = f"{'v2' if is_v2 else 'main'}-ep{ep_label}"
-                data.setdefault(cur_key, {"summary": [], "hints": {}})
-                continue
-            if not cur_key:
-                continue
-            if s.startswith("习题：") or s.startswith("部分要点总结") or s.startswith("B 站-温州浪叶轩"):
-                continue
 
-            # 尝试提取要点总结行（无题号，或带中文冒号说明且不含典型题干括号）
-            # 对单行内多个 "1.xxx（提示）" 的情况做扫描
-            matches = list(re.finditer(r"(?:^|\s)(\d{1,2})\s*[.．]\s*([^0-9\n][^（）\(\)]*[（(][^）)]+[）)])", s))
-            if matches:
-                for m in matches:
-                    qn = int(m.group(1))
-                    body = m.group(2)
-                    hm = re.search(r"[（(]([^()（）]*[A-Za-z][^()（）]*)[)）]\s*$", body)
-                    if hm:
-                        data[cur_key]["hints"][qn] = hm.group(1).strip()
-            else:
-                if len(s) > 3 and "=" not in s[:4] and not re.match(r"^\d{1,2}\s*[.．]\s*[\u4e00-\u9fff]", s):
-                    if len(data[cur_key]["summary"]) < 40 and not re.match(r"^(主语|宾语|我|你|他|她|它|我的|你的|主格|宾格|疑问词|助动词|数字|1|2|3|am|is|are|do|does)$", s):
-                        pass
-
-        # 更稳妥：用 fitz 块内拼接来提取跨行括号里的生词提示
-        page_key = cur_key
-        for b in sorted(text_blocks, key=lambda t: (0 if (t[2] - t[0]) > page_width * 0.55 else (1 if t[0] < page_width * 0.42 else 2), t[1])):
-            txt = re.sub(r"\s+", " ", clean_text(b[4])).strip()
-            m_ep = EP_HEAD_RE.match(txt)
-            if m_ep and len(txt) < 85:
-                ep_label = re.sub(r"\s+", "", m_ep.group(1))
-                page_key = f"{'v2' if is_v2 else 'main'}-ep{ep_label}"
-                data.setdefault(page_key, {"summary": [], "hints": {}})
-                continue
-            if not page_key:
-                continue
-            # 在块内匹配 "数字.中文...（包含英文字母的提示）"
-            for m in re.finditer(r"(?:^|(?<=\s))(\d{1,2})\s*[.．]\s*([^\d]{2,120}?)[（(]([^()（）]*[A-Za-z=][^()（）]*(?:[（(][^()（）]+[)）][^()（）]*)*)[)）]", txt):
-                qn = int(m.group(1))
-                hint = m.group(3).strip()
-                if 1 <= qn <= 40 and len(hint) <= 180 and re.search(r"[A-Za-z]", hint):
-                    # 优先保留更完整的提示
-                    prev = data[page_key]["hints"].get(qn, "")
-                    if len(hint) > len(prev):
-                        data[page_key]["hints"][qn] = hint
-
-    return data
+def match_best_hint(q_zh: str, q_en: str, candidates: list[tuple[str, str]]) -> str:
+    best_hint = ""
+    best_score = 0.0
+    for stem, hint in candidates:
+        sc = zh_match_score(stem, q_zh)
+        if sc < 0.78:
+            continue
+        if not hint_matches_en(hint, q_en):
+            continue
+        # 稍微偏向更完整的提示
+        score = sc + min(len(hint), 80) * 0.0005
+        if score > best_score:
+            best_score = score
+            best_hint = hint
+    return best_hint
 
 
 def extract_unit_summaries_from_questions() -> dict:
@@ -427,7 +473,7 @@ def attach_related_note_id(ep_label: str, notes: list[dict]) -> str:
 def main():
     notes = parse_notes()
     units = parse_answers()
-    hints_map = parse_questions_hints()
+    hint_candidates = extract_hint_candidates_from_questions_pdf()
     summaries_map = extract_unit_summaries_from_questions()
 
     total_q = 0
@@ -436,6 +482,7 @@ def main():
     with_hint = 0
     main_q = 0
     v2_q = 0
+    mismatch_warnings = 0
 
     for u in units:
         u["relatedNoteId"] = attach_related_note_id(u["epLabel"], notes)
@@ -448,7 +495,6 @@ def main():
             u["summary"] = ""
         u.pop("summaryLines", None)
 
-        h_dict = hints_map.get(u["id"], {}).get("hints", {})
         for q in u["questions"]:
             total_q += 1
             if u["isV2"]:
@@ -459,10 +505,16 @@ def main():
                 with_en += 1
             if q["explanation"]:
                 with_exp += 1
-            hint = h_dict.get(q["number"], "")
+            hint = match_best_hint(q["zh"], q["en"], hint_candidates)
             if hint:
-                q["hints"] = hint
-                with_hint += 1
+                if not hint_matches_en(hint, q["en"]):
+                    mismatch_warnings += 1
+                    q["hints"] = ""
+                else:
+                    q["hints"] = hint
+                    with_hint += 1
+            else:
+                q["hints"] = ""
 
     notes_path = OUT_DIR / "notes.json"
     ex_path = OUT_DIR / "exercises.json"
@@ -482,23 +534,23 @@ def main():
     }, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print("=== PARSE REPORT ===")
+    print(f"Hint candidates extracted: {len(hint_candidates)}")
     print(f"Notes chapters: {len(notes)} | sections: {sum(len(c['sections']) for c in notes)}")
     print(f"Exercise units: {len(units)} (main={sum(1 for u in units if not u['isV2'])}, v2={sum(1 for u in units if u['isV2'])})")
     print(f"Total questions: {total_q} (main={main_q}, v2={v2_q})")
     print(f"With EN answer: {with_en} ({with_en/max(1,total_q)*100:.1f}%)")
     print(f"With explanation: {with_exp} ({with_exp/max(1,total_q)*100:.1f}%)")
-    print(f"With vocab hint: {with_hint} ({with_hint/max(1,total_q)*100:.1f}%)")
+    print(f"With verified vocab hint: {with_hint} ({with_hint/max(1,total_q)*100:.1f}%)")
+    print(f"Mismatch warnings: {mismatch_warnings}")
 
-    print("\n=== UNIT COUNTS ===")
-    for u in units:
-        print(f"  {u['id']:16s} | q={len(u['questions']):2d} | {u['title']}")
-
-    print("\n=== SAMPLES ===")
-    for sample_id in ["main-ep1", "main-ep10", "main-ep25-26", "main-ep48-50", "v2-ep10.5"]:
-        u = next((x for x in units if x["id"] == sample_id), None)
-        if u and u["questions"]:
-            q0 = u["questions"][0]
-            print(f"[{sample_id}] Q{q0['number']}: {q0['zh']} => {q0['en']} | hint={q0['hints'][:50]}")
+    print("\n=== CHECK EP1-EP3 ===")
+    for uid in ["main-ep1", "main-ep2", "main-ep3"]:
+        u = next((x for x in units if x["id"] == uid), None)
+        if not u:
+            continue
+        print(f"--- {uid} ---")
+        for q in u["questions"][:10]:
+            print(f"  Q{q['number']:2d}: {q['zh']} => {q['en']} | HINT: {q['hints']}")
 
 
 if __name__ == "__main__":
