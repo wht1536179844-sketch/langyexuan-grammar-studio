@@ -122,6 +122,7 @@
     drawerTab: "summary",
     notesFilterChapter: "all",
     reviewFilter: "due",
+    collapsedWrongGroups: new Set(),
     blocksData: null, // { bank: [{id,text,used}], picked: [id] }
     progress: loadProgress(),
     aiConfig: loadAIConfig(),
@@ -880,28 +881,95 @@
       return;
     }
 
-    listEl.innerHTML = targetList
-      .sort((a, b) => (a.meta.nextReview || 0) - (b.meta.nextReview || 0))
-      .map((item) => {
-        const nextDate = new Date(item.meta.nextReview || Date.now()).toLocaleDateString("zh-CN");
+    // 按课程章节顺序分组
+    const unitOrder = new Map(state.units.map((u, idx) => [u.id, idx]));
+    const groupsMap = new Map();
+    for (const item of targetList) {
+      if (!groupsMap.has(item.unit.id)) {
+        groupsMap.set(item.unit.id, { unit: item.unit, items: [] });
+      }
+      groupsMap.get(item.unit.id).items.push(item);
+    }
+
+    const groups = Array.from(groupsMap.values()).sort(
+      (a, b) => (unitOrder.get(a.unit.id) ?? 999) - (unitOrder.get(b.unit.id) ?? 999)
+    );
+
+    listEl.innerHTML = groups
+      .map((g) => {
+        const sortedItems = g.items.sort((a, b) => a.q.number - b.q.number);
+        const isCollapsed = state.collapsedWrongGroups.has(g.unit.id);
+        const rowsHtml = sortedItems
+          .map((item) => {
+            const nextDate = new Date(item.meta.nextReview || Date.now()).toLocaleDateString("zh-CN");
+            return `
+              <div class="wrong-row">
+                <div class="wrong-row-main">
+                  <div class="wrong-item-zh">
+                    <span class="wrong-qnum">第 ${item.q.number} 题</span>
+                    ${escapeHtml(item.q.zh)}
+                  </div>
+                  <div class="wrong-item-en">${escapeHtml(item.q.en)}</div>
+                  <div class="wrong-item-meta">
+                    错误 ${item.meta.wrongCount || 1} 次 · 连续答对 ${item.meta.streak || 0}/2
+                    ${item.meta.graduated ? " · 已毕业" : ` · 下次复习 ${nextDate}`}
+                  </div>
+                </div>
+                <div class="wrong-row-actions">
+                  <button class="btn secondary small" data-review-one="${item.key}">重练</button>
+                  <button class="btn ghost small" data-del-wrong="${item.key}">移除</button>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+
         return `
-          <div class="card wrong-item">
-            <div>
-              <div class="wrong-item-zh">${escapeHtml(item.q.zh)}</div>
-              <div class="wrong-item-en">${escapeHtml(item.q.en)}</div>
-              <div class="wrong-item-meta">
-                ${escapeHtml(item.unit.title)} · 第 ${item.q.number} 题 · 错误 ${item.meta.wrongCount || 1} 次 · 连续答对 ${item.meta.streak || 0}/2
-                ${item.meta.graduated ? " · 已毕业" : ` · 下次复习 ${nextDate}`}
+          <section class="card wrong-group ${isCollapsed ? "collapsed" : ""}" data-group-id="${g.unit.id}">
+            <div class="wrong-group-head" data-toggle-group="${g.unit.id}">
+              <div class="wrong-group-title-wrap">
+                <span class="wrong-chevron" aria-hidden="true">${isCollapsed ? "▸" : "▾"}</span>
+                <span class="tag">${escapeHtml(g.unit.stageName)}</span>
+                <h3 class="wrong-group-title">${escapeHtml(g.unit.title)}</h3>
+                <span class="tag muted">共 ${sortedItems.length} 题</span>
+              </div>
+              <div class="wrong-group-actions">
+                <button class="btn secondary small" data-review-group="${g.unit.id}">重练本章错题</button>
               </div>
             </div>
-            <div style="display:flex;gap:8px;flex-shrink:0">
-              <button class="btn secondary small" data-review-one="${item.key}">重练</button>
-              <button class="btn ghost small" data-del-wrong="${item.key}">移除</button>
+            <div class="wrong-group-items">
+              ${rowsHtml}
             </div>
-          </div>
+          </section>
         `;
       })
       .join("");
+
+    $$("[data-toggle-group]").forEach((head) => {
+      head.addEventListener("click", (e) => {
+        if (e.target.closest("[data-review-group]")) return;
+        const gid = head.dataset.toggleGroup;
+        if (state.collapsedWrongGroups.has(gid)) {
+          state.collapsedWrongGroups.delete(gid);
+        } else {
+          state.collapsedWrongGroups.add(gid);
+        }
+        renderReview();
+      });
+    });
+
+    $$("[data-review-group]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const gid = btn.dataset.reviewGroup;
+        const g = groupsMap.get(gid);
+        if (!g) return;
+        const keys = g.items.sort((a, b) => a.q.number - b.q.number).map((x) => x.key);
+        state.queue = { label: `${g.unit.title} · 错题重练`, keys };
+        state.currentQIdx = 0;
+        switchView("practice");
+      });
+    });
 
     $$("[data-review-one]").forEach((b) => {
       b.addEventListener("click", () => {
