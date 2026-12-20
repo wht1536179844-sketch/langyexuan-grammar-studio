@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>浪叶轩主语法 1-50 期 · 学习与刷题系统</title>
+  <meta name="description" content="融合温州浪叶轩主语法 1-50 期完整视频笔记与 776 道造句练习题的交互式英语语法学习系统" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部导航栏 -->
+    <header class="topbar">
+      <div class="brand">
+        <button id="btnToggleSidebar" class="icon-btn mobile-only" title="切换目录" aria-label="切换目录">☰</button>
+        <span class="brand-badge">语法</span>
+        <div class="brand-text">
+          <h1>主语法 1-50 期工作台</h1>
+          <p class="brand-sub">一句一谓 · 笔记 + 造句 + 错题复习</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-view="practice" role="tab">闯关练习</button>
+        <button class="nav-tab" data-view="notes" role="tab">系统笔记</button>
+        <button class="nav-tab" data-view="review" role="tab">
+          错题本
+          <span id="wrongBadge" class="badge hidden">0</span>
+        </button>
+        <button class="nav-tab" data-view="stats" role="tab">学习统计</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span id="streakChip" class="chip" title="连续学习天数">🔥 0 天</span>
+        <button id="btnTheme" class="icon-btn" title="切换浅色/深色主题" aria-label="切换主题">🌙</button>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <!-- 左侧期数目录 -->
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-head">
+          <input id="unitSearch" type="search" class="search-input" placeholder="搜索期数或语法点…" />
+          <div id="overallProgress" class="mini-progress-wrap">
+            <div class="mini-progress-row">
+              <span>总掌握进度</span>
+              <strong id="overallProgressText">0 / 0</strong>
+            </div>
+            <div class="progress-track">
+              <div id="overallProgressBar" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+        <div id="unitList" class="unit-list"></div>
+      </aside>
+      <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+      <!-- 主内容区 -->
+      <main class="main-content">
+        <!-- 加载状态 -->
+        <div id="loadingView" class="card loading-card">
+          <div class="spinner"></div>
+          <p>正在加载浪叶轩 1-50 期笔记与题库…</p>
+        </div>
+
+        <!-- 视图 1：闯关练习 -->
+        <section id="viewPractice" class="view-panel hidden">
+          <div class="unit-header card">
+            <div class="unit-header-left">
+              <div class="eyebrow-row">
+                <span id="currentStageTag" class="tag">基础语法</span>
+                <span id="currentUnitProgressTag" class="tag muted">0 / 20 已掌握</span>
+                <span id="queueModeTag" class="tag accent hidden">错题复习队列</span>
+              </div>
+              <h2 id="currentUnitTitle">第1期：你、我、他</h2>
+            </div>
+            <div class="unit-header-right">
+              <div class="mode-switch" role="group" aria-label="答题模式">
+                <button class="mode-btn active" data-mode="typing">手打造句</button>
+                <button class="mode-btn" data-mode="blocks">积木拼句</button>
+              </div>
+              <button id="btnOpenDrawer" class="btn secondary">📖 本期笔记</button>
+              <button id="btnExitQueue" class="btn ghost hidden">返回课程</button>
+            </div>
+          </div>
+
+          <!-- 题目进度条 -->
+          <div id="qNavBar" class="q-nav-bar"></div>
+
+          <!-- 答题主卡片 -->
+          <div class="card question-card">
+            <div class="q-meta">
+              <div class="q-meta-left">
+                <span id="qNumberBadge" class="q-num">第 1 题</span>
+                <span id="qStatusBadge" class="status-pill hidden">已掌握</span>
+              </div>
+              <div class="q-meta-right">
+                <button id="btnToggleHint" class="btn text-btn">💡 显示生词提示</button>
+                <button id="btnToggleWrong" class="btn text-btn">☆ 加入错题本</button>
+              </div>
+            </div>
+
+            <div class="prompt-block">
+              <p class="prompt-label">请将下面句子翻译成英文：</p>
+              <div id="qZh" class="prompt-zh">加载中…</div>
+              <div id="qHints" class="hint-box hidden"></div>
+            </div>
+
+            <!-- 模式 A：手打造句 -->
+            <div id="typingArea" class="answer-area">
+              <textarea
+                id="answerInput"
+                class="answer-textarea"
+                rows="3"
+                placeholder="在这里输入英文句子… 按 Enter 提交，Ctrl + Enter 下一题"
+                spellcheck="false"
+                autocomplete="off"
+              ></textarea>
+            </div>
+
+            <!-- 模式 B：积木拼句 -->
+            <div id="blocksArea" class="answer-area hidden">
+              <div class="blocks-label">你的拼句（点击词块取消）：</div>
+              <div id="selectedBlocks" class="blocks-tray selected-tray">
+                <span class="tray-placeholder">点击下方词块按顺序拼出英文句子</span>
+              </div>
+              <div class="blocks-label">候选词块（含易错干扰项）：</div>
+              <div id="bankBlocks" class="blocks-tray bank-tray"></div>
+              <div class="blocks-actions">
+                <button id="btnClearBlocks" class="btn ghost small">清空重拼</button>
+                <button id="btnShuffleBlocks" class="btn ghost small">重新打乱</button>
+              </div>
+            </div>
+
+            <!-- 操作栏 -->
+            <div class="action-row">
+              <div class="action-left">
+                <button id="btnPrevQ" class="btn secondary">← 上一题</button>
+                <button id="btnNextQ" class="btn secondary">下一题 →</button>
+              </div>
+              <div class="action-right">
+                <button id="btnReveal" class="btn ghost">查看答案</button>
+                <button id="btnSubmit" class="btn primary">提交判题</button>
+              </div>
+            </div>
+
+            <!-- 判题反馈与解析 -->
+            <div id="feedbackArea" class="feedback-area hidden">
+              <div id="feedbackBanner" class="feedback-banner"></div>
+
+              <div class="feedback-grid">
+                <div id="diffBlock" class="diff-box hidden">
+                  <div class="box-title">逐词对比（绿=一致，红=缺失/有误，灰=多余）</div>
+                  <div id="diffContent" class="diff-content"></div>
+                </div>
+
+                <div class="std-answer-box">
+                  <div class="box-title-row">
+                    <span class="box-title">标准答案</span>
+                    <div class="std-actions">
+                      <button id="btnSpeak" class="btn ghost small">🔊 朗读</button>
+                      <button id="btnMarkMastered" class="btn secondary small">✓ 算我写对，标为掌握</button>
+                    </div>
+                  </div>
+                  <div id="stdAnswerText" class="std-answer"></div>
+                </div>
+
+                <div class="explanation-box">
+                  <div class="box-title">浪叶轩原版解析</div>
+                  <div id="explanationText" class="explanation-text"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 视图 2：系统笔记中心 -->
+        <section id="viewNotes" class="view-panel hidden">
+          <div class="card notes-toolbar">
+            <div>
+              <h2>系统笔记中心（1-50 期完整总结）</h2>
+              <p class="muted-text">收录 22 页视频笔记总结与各期习题要点，支持全文关键词检索与一键跳刷对应题库。</p>
+            </div>
+            <div class="notes-search-wrap">
+              <input id="notesSearch" type="search" class="search-input" placeholder="全文搜索笔记：一句一谓 / 单三 / 非谓语 / 倒装…" />
+            </div>
+          </div>
+          <div id="notesChapterNav" class="chapter-pills"></div>
+          <div id="notesContainer" class="notes-container"></div>
+        </section>
+
+        <!-- 视图 3：错题本 & SRS 复习 -->
+        <section id="viewReview" class="view-panel hidden">
+          <div class="card review-hero">
+            <div>
+              <h2>错题本 & 遗忘曲线复习</h2>
+              <p class="muted-text">做错自动收录；按 1 天 / 3 天 / 7 天间隔自动提醒复习，连续答对 2 次自动毕业。</p>
+            </div>
+            <div class="review-actions">
+              <button id="btnStartDueReview" class="btn primary">复习今日到期题 (<span id="dueCountBtn">0</span>)</button>
+              <button id="btnStartAllWrong" class="btn secondary">重练全部错题 (<span id="wrongCountBtn">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="review-filter-row">
+            <button class="filter-pill active" data-rfilter="due">今日待复习</button>
+            <button class="filter-pill" data-rfilter="all">全部错题</button>
+            <button class="filter-pill" data-rfilter="graduated">已毕业</button>
+          </div>
+
+          <div id="wrongList" class="wrong-list"></div>
+        </section>
+
+        <!-- 视图 4：学习统计 & 备份 -->
+        <section id="viewStats" class="view-panel hidden">
+          <div class="stats-grid">
+            <div class="card stat-card">
+              <span class="stat-label">累计已掌握</span>
+              <strong id="statMastered" class="stat-value">0</strong>
+              <span id="statMasteredSub" class="stat-sub">/ 776 题</span>
+            </div>
+            <div class="card stat-card">
+              <span class="stat-label">累计作答次数</span>
+              <strong id="statAttempts" class="stat-value">0</strong>
+              <span id="statTodaySub" class="stat-sub">今日 0 题</span>
+            </div>
+            <div class="card stat-card">
+              <span class="stat-label">历史正确率</span>
+              <strong id="statAccuracy" class="stat-value">0%</strong>
+              <span class="stat-sub">含容错判定</span>
+            </div>
+            <div class="card stat-card">
+              <span class="stat-label">当前连胜打卡</span>
+              <strong id="statStreak" class="stat-value">0 天</strong>
+              <span class="stat-sub">每天练 10 句稳步通关</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>分阶段掌握进度</h3>
+            <div id="stageProgressList" class="stage-progress-list"></div>
+          </div>
+
+          <div class="card backup-card">
+            <h3>数据备份与迁移</h3>
+            <p class="muted-text">你的所有做题进度、错题本、复习计划都保存在当前浏览器的本地存储中。建议定期导出备份 JSON，换电脑/手机随时导入。</p>
+            <div class="backup-actions">
+              <button id="btnExportData" class="btn secondary">导出学习记录 JSON</button>
+              <label class="btn secondary file-btn">
+                导入学习记录 JSON
+                <input id="inputImportData" type="file" accept=".json,application/json" hidden />
+              </label>
+              <button id="btnResetData" class="btn danger-ghost">清空本地记录</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- 右侧本期笔记/要点抽屉 -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="noteDrawer" class="note-drawer hidden" aria-label="本期笔记抽屉">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">本期要点与笔记</h3>
+      <button id="btnCloseDrawer" class="icon-btn" aria-label="关闭抽屉">✕</button>
+    </div>
+    <div class="drawer-tabs">
+      <button class="drawer-tab active" data-dtab="summary">本期要点总结</button>
+      <button class="drawer-tab" data-dtab="chapter">对应系统笔记</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+
+  <!-- 轻提示 Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
