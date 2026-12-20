@@ -2,8 +2,16 @@
   "use strict";
 
   const STORAGE_KEY = "langyexuan_grammar_studio_v1";
+  const AI_CONFIG_KEY = "langyexuan_ai_config_v1";
   const DAY_MS = 86400000;
   const SRS_INTERVALS = [1, 3, 7]; // 天
+
+  const AI_PRESETS = {
+    siliconflow: { label: "硅基流动", baseUrl: "https://api.siliconflow.cn/v1", model: "Qwen/Qwen2.5-7B-Instruct" },
+    deepseek: { label: "DeepSeek", baseUrl: "https://api.deepseek.com/v1", model: "deepseek-chat" },
+    openai: { label: "OpenAI", baseUrl: "https://api.openai.com/v1", model: "gpt-4o-mini" },
+    custom: { label: "自定义", baseUrl: "", model: "" },
+  };
 
   const STAGE_ORDER = [
     { key: "basic", label: "基础语法（1-10期）" },
@@ -116,7 +124,39 @@
     reviewFilter: "due",
     blocksData: null, // { bank: [{id,text,used}], picked: [id] }
     progress: loadProgress(),
+    aiConfig: loadAIConfig(),
+    aiPanelOpen: false,
+    aiChats: new Map(), // qKey -> [{ role, content, isError }]
+    aiBusy: false,
   };
+
+  function defaultAIConfig() {
+    return {
+      preset: "siliconflow",
+      baseUrl: AI_PRESETS.siliconflow.baseUrl,
+      apiKey: "",
+      model: AI_PRESETS.siliconflow.model,
+    };
+  }
+
+  function loadAIConfig() {
+    try {
+      const raw = localStorage.getItem(AI_CONFIG_KEY);
+      if (!raw) return defaultAIConfig();
+      const parsed = JSON.parse(raw);
+      return { ...defaultAIConfig(), ...parsed };
+    } catch {
+      return defaultAIConfig();
+    }
+  }
+
+  function saveAIConfig() {
+    try {
+      localStorage.setItem(AI_CONFIG_KEY, JSON.stringify(state.aiConfig));
+    } catch {
+      // 忽略存储超限
+    }
+  }
 
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -585,6 +625,9 @@
     // 反馈区隐藏
     $("#feedbackArea").classList.add("hidden");
     $("#diffBlock").classList.add("hidden");
+
+    // 同步 AI 面板当前题对话
+    renderAIPanel();
 
     $("#btnPrevQ").disabled = state.currentQIdx <= 0;
     $("#btnNextQ").disabled = state.currentQIdx >= totalInList - 1;
@@ -1150,9 +1193,310 @@
     });
   }
 
+  // ========== AI 语法私教模块 ==========
+  function renderSimpleMarkdown(md) {
+    let html = escapeHtml(md || "");
+    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/`([^`\n]+)`/g, "<code>$1</code>");
+    html = html.replace(/\n/g, "<br />");
+    return html;
+  }
+
+  function getCurrentUserDraft() {
+    if (state.mode === "typing") {
+      return ($("#answerInput")?.value || "").trim();
+    }
+    if (state.blocksData && state.blocksData.picked.length) {
+      return state.blocksData.picked
+        .map((id) => state.blocksData.bank.find((b) => b.id === id)?.text || "")
+        .join(" ")
+        .trim();
+    }
+    return "";
+  }
+
+  function buildAIContextText() {
+    const entry = getActiveEntry();
+    if (!entry) return "";
+    const { unit, q } = entry;
+    const draft = getCurrentUserDraft();
+    const lines = [
+      `【课程单元】${unit.title}（${unit.stageName}）`,
+      `【题号】第 ${q.number} 题`,
+      `【中文原句】${q.zh}`,
+    ];
+    if (q.hints) lines.push(`【生词提示】${q.hints}`);
+    lines.push(`【我的当前作答】${draft || "（尚未填写）"}`);
+    lines.push(`【参考标准答案】${q.en || q.enRaw || ""}`);
+    if (q.explanation) lines.push(`【原版解析】${q.explanation}`);
+    if (unit.summary) lines.push(`【本期要点摘要】${unit.summary.slice(0, 600)}`);
+    return lines.join("\n");
+  }
+
+  function updateAIBadge() {
+    const badge = $("#aiModelBadge");
+    if (!badge) return;
+    if (state.aiConfig.apiKey && state.aiConfig.baseUrl) {
+      badge.textContent = state.aiConfig.model || "已配置";
+      badge.classList.remove("muted");
+    } else {
+      badge.textContent = "未配置 API";
+      badge.classList.add("muted");
+    }
+  }
+
+  function renderAIPanel() {
+    updateAIBadge();
+    const panel = $("#aiTutorPanel");
+    if (!panel) return;
+    panel.classList.toggle("hidden", !state.aiPanelOpen);
+    if (!state.aiPanelOpen) return;
+
+    const entry = getActiveEntry();
+    if (!entry) return;
+    const key = qKey(entry.unit.id, entry.q.number);
+    const msgs = state.aiChats.get(key) || [];
+    const box = $("#aiMessages");
+
+    if (!msgs.length) {
+      box.innerHTML = `<div class="ai-empty">可以直接点上方快捷提问，或在下方输入你的疑问。<br />AI 会自动结合这道题的中文原句、你的作答和浪叶轩原版解析来回答。</div>`;
+      return;
+    }
+
+    box.innerHTML = msgs
+      .map((m) => {
+        const cls = m.isError ? "error" : m.role === "user" ? "user" : "assistant";
+        const body = m.role === "user" ? escapeHtml(m.content) : renderSimpleMarkdown(m.content || "思考中…");
+        return `<div class="ai-msg ${cls}">${body}</div>`;
+      })
+      .join("");
+    box.scrollTop = box.scrollHeight;
+  }
+
+  function toggleAIPanel(forceOpen) {
+    state.aiPanelOpen = typeof forceOpen === "boolean" ? forceOpen : !state.aiPanelOpen;
+    renderAIPanel();
+    if (state.aiPanelOpen) {
+      setTimeout(() => {
+        $("#aiTutorPanel")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        $("#aiInput")?.focus();
+      }, 60);
+    }
+  }
+
+  function openAIConfigModal() {
+    const cfg = state.aiConfig;
+    $("#aiBaseUrl").value = cfg.baseUrl || "";
+    $("#aiApiKey").value = cfg.apiKey || "";
+    $("#aiModel").value = cfg.model || "";
+    $$(".preset-btn").forEach((b) => b.classList.toggle("active", b.dataset.preset === cfg.preset));
+    $("#aiConfigBackdrop").classList.remove("hidden");
+    $("#aiConfigModal").classList.remove("hidden");
+  }
+
+  function closeAIConfigModal() {
+    $("#aiConfigBackdrop").classList.add("hidden");
+    $("#aiConfigModal").classList.add("hidden");
+  }
+
+  async function sendAIQuestion(userPrompt) {
+    const prompt = (userPrompt || "").trim();
+    if (!prompt) return;
+    if (state.aiBusy) {
+      toast("AI 正在回复上一条，请稍等…");
+      return;
+    }
+
+    const entry = getActiveEntry();
+    if (!entry) return;
+    const key = qKey(entry.unit.id, entry.q.number);
+
+    if (!state.aiConfig.apiKey || !state.aiConfig.baseUrl) {
+      toast("请先配置 API Key，或点「复制上下文」粘到外部 AI");
+      openAIConfigModal();
+      return;
+    }
+
+    state.aiPanelOpen = true;
+    const msgs = state.aiChats.get(key) || [];
+    msgs.push({ role: "user", content: prompt });
+    const assistantMsg = { role: "assistant", content: "" };
+    msgs.push(assistantMsg);
+    state.aiChats.set(key, msgs);
+    renderAIPanel();
+
+    state.aiBusy = true;
+    $("#btnAISend").disabled = true;
+    $("#btnAISend").textContent = "思考中…";
+
+    const systemPrompt =
+      "你是温和、耐心、表达通俗的英语语法私教，正在辅导零基础/基础薄弱的同学刷《温州浪叶轩主语法 1-50 期》。" +
+      "请全程用简体中文回答，先直接给明确结论，再结合「一句一谓」等核心规则用大白话讲透，尽量简短好读。\n\n" +
+      "以下是当前题目与学生的作答信息：\n" +
+      buildAIContextText();
+
+    const apiMessages = [
+      { role: "system", content: systemPrompt },
+      ...msgs.slice(0, -1).filter((m) => !m.isError).map((m) => ({ role: m.role, content: m.content })),
+    ];
+
+    const endpoint = `${state.aiConfig.baseUrl.replace(/\/+$/, "")}/chat/completions`;
+
+    try {
+      const resp = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${state.aiConfig.apiKey.trim()}`,
+        },
+        body: JSON.stringify({
+          model: (state.aiConfig.model || "Qwen/Qwen2.5-7B-Instruct").trim(),
+          messages: apiMessages,
+          temperature: 0.4,
+          stream: true,
+        }),
+      });
+
+      if (!resp.ok) {
+        const errText = await resp.text().catch(() => "");
+        throw new Error(`HTTP ${resp.status}${errText ? "：" + errText.slice(0, 200) : ""}`);
+      }
+
+      const contentType = resp.headers.get("content-type") || "";
+      if (contentType.includes("text/event-stream") && resp.body) {
+        const reader = resp.body.getReader();
+        const decoder = new TextDecoder("utf-8");
+        let buf = "";
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buf += decoder.decode(value, { stream: true });
+          const lines = buf.split("\n");
+          buf = lines.pop() || "";
+          for (const rawLine of lines) {
+            const line = rawLine.trim();
+            if (!line.startsWith("data:")) continue;
+            const payload = line.slice(5).trim();
+            if (payload === "[DONE]") continue;
+            try {
+              const json = JSON.parse(payload);
+              const delta = json.choices?.[0]?.delta?.content || "";
+              if (delta) {
+                assistantMsg.content += delta;
+                renderAIPanel();
+              }
+            } catch {
+              // 忽略分片非 JSON 行
+            }
+          }
+        }
+        if (!assistantMsg.content) assistantMsg.content = "（接口未返回文本内容）";
+      } else {
+        const data = await resp.json();
+        assistantMsg.content = data.choices?.[0]?.message?.content || "（接口未返回文本内容）";
+      }
+      renderAIPanel();
+    } catch (err) {
+      assistantMsg.isError = true;
+      assistantMsg.content = `请求失败：${err.message}\n提示：请点击右上角「⚙️ 配置 API」检查 Base URL、API Key（注意前缀通常为 sk-）和模型名是否正确。`;
+      renderAIPanel();
+    } finally {
+      state.aiBusy = false;
+      $("#btnAISend").disabled = false;
+      $("#btnAISend").textContent = "发送";
+    }
+  }
+
+  function bindAIEvents() {
+    $("#btnAskAI").addEventListener("click", () => toggleAIPanel());
+    $("#btnAskAIFromFeedback").addEventListener("click", () => toggleAIPanel(true));
+    $("#btnAIClose").addEventListener("click", () => toggleAIPanel(false));
+
+    $("#btnAIClear").addEventListener("click", () => {
+      const entry = getActiveEntry();
+      if (!entry) return;
+      state.aiChats.delete(qKey(entry.unit.id, entry.q.number));
+      renderAIPanel();
+      toast("已清空本题对话");
+    });
+
+    $("#btnAICopyCtx").addEventListener("click", async () => {
+      const text = buildAIContextText() + "\n\n请用大白话帮我看看我这样写对不对，并解释本题核心语法。";
+      try {
+        await navigator.clipboard.writeText(text);
+        toast("已复制完整题干上下文，可直接粘到外部 AI");
+      } catch {
+        toast("复制失败，请检查浏览器剪贴板权限");
+      }
+    });
+
+    $$(".ai-quick-chip").forEach((chip) => {
+      chip.addEventListener("click", () => sendAIQuestion(chip.dataset.prompt));
+    });
+
+    $("#btnAISend").addEventListener("click", () => {
+      const input = $("#aiInput");
+      const val = input.value.trim();
+      if (!val) return;
+      input.value = "";
+      sendAIQuestion(val);
+    });
+    $("#aiInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        const val = e.target.value.trim();
+        if (!val) return;
+        e.target.value = "";
+        sendAIQuestion(val);
+      }
+    });
+
+    // 配置弹窗
+    $("#btnAIConfig").addEventListener("click", openAIConfigModal);
+    $("#btnCloseAIConfig").addEventListener("click", closeAIConfigModal);
+    $("#btnCancelAIConfig").addEventListener("click", closeAIConfigModal);
+    $("#aiConfigBackdrop").addEventListener("click", closeAIConfigModal);
+
+    $$(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = btn.dataset.preset;
+        $$(".preset-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        const info = AI_PRESETS[p];
+        if (info && p !== "custom") {
+          $("#aiBaseUrl").value = info.baseUrl;
+          $("#aiModel").value = info.model;
+        }
+        state.aiConfig.preset = p;
+      });
+    });
+
+    $("#btnSaveAIConfig").addEventListener("click", () => {
+      const activePreset = $(".preset-btn.active")?.dataset.preset || "custom";
+      state.aiConfig = {
+        preset: activePreset,
+        baseUrl: $("#aiBaseUrl").value.trim(),
+        apiKey: $("#aiApiKey").value.trim(),
+        model: $("#aiModel").value.trim(),
+      };
+      saveAIConfig();
+      updateAIBadge();
+      closeAIConfigModal();
+      toast("AI 配置已保存到当前浏览器");
+    });
+
+    $("#btnClearAIConfig").addEventListener("click", () => {
+      state.aiConfig = defaultAIConfig();
+      localStorage.removeItem(AI_CONFIG_KEY);
+      updateAIBadge();
+      closeAIConfigModal();
+      toast("已清除 API Key");
+    });
+  }
+
   async function init() {
     applyTheme(state.progress.theme || "light");
     bindEvents();
+    bindAIEvents();
 
     try {
       const [notesRes, exRes] = await Promise.all([

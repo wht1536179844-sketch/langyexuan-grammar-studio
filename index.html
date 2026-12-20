@@ -139,6 +139,7 @@
                 <button id="btnNextQ" class="btn secondary">下一题 →</button>
               </div>
               <div class="action-right">
+                <button id="btnAskAI" class="btn secondary">🤖 问 AI</button>
                 <button id="btnReveal" class="btn ghost">查看答案</button>
                 <button id="btnSubmit" class="btn primary">提交判题</button>
               </div>
@@ -159,6 +160,7 @@
                     <span class="box-title">标准答案</span>
                     <div class="std-actions">
                       <button id="btnSpeak" class="btn ghost small">🔊 朗读</button>
+                      <button id="btnAskAIFromFeedback" class="btn secondary small">🤖 问 AI</button>
                       <button id="btnMarkMastered" class="btn secondary small">✓ 算我写对，标为掌握</button>
                     </div>
                   </div>
@@ -169,6 +171,42 @@
                   <div class="box-title">浪叶轩原版解析</div>
                   <div id="explanationText" class="explanation-text"></div>
                 </div>
+              </div>
+            </div>
+
+            <!-- 内嵌 AI 语法私教面板 -->
+            <div id="aiTutorPanel" class="ai-tutor-panel hidden">
+              <div class="ai-panel-head">
+                <div class="ai-head-left">
+                  <span class="ai-title">🤖 AI 语法私教</span>
+                  <span id="aiModelBadge" class="tag muted">未配置 API</span>
+                </div>
+                <div class="ai-head-actions">
+                  <button id="btnAICopyCtx" class="btn ghost small" title="复制完整题干与作答上下文，可直接粘到外部 AI">📋 复制上下文</button>
+                  <button id="btnAIConfig" class="btn secondary small">⚙️ 配置 API</button>
+                  <button id="btnAIClear" class="btn ghost small" title="清空本题对话">清空</button>
+                  <button id="btnAIClose" class="icon-btn small-icon" title="收起" aria-label="收起 AI 面板">✕</button>
+                </div>
+              </div>
+
+              <div class="ai-quick-row">
+                <button type="button" class="ai-quick-chip" data-prompt="我这样写算对吗？如果错请指出具体错在哪里。">我这样写算对吗？</button>
+                <button type="button" class="ai-quick-chip" data-prompt="请用大白话把这题的底层语法逻辑讲透，结合一句一谓原则。">用大白话讲透这题语法</button>
+                <button type="button" class="ai-quick-chip" data-prompt="请围绕这题考点，再举 3 个简单好懂的同类中文→英文例句帮助我巩固。">举3个同类例句巩固</button>
+                <button type="button" class="ai-quick-chip" data-prompt="这题新手最容易踩什么坑？怎么一眼避开？">这题容易踩什么坑？</button>
+              </div>
+
+              <div id="aiMessages" class="ai-messages"></div>
+
+              <div class="ai-input-row">
+                <input
+                  id="aiInput"
+                  type="text"
+                  class="search-input ai-input"
+                  placeholder="围绕本题自由追问（按 Enter 发送）…"
+                  autocomplete="off"
+                />
+                <button id="btnAISend" class="btn primary">发送</button>
               </div>
             </div>
           </div>
@@ -271,6 +309,50 @@
     </div>
     <div id="drawerBody" class="drawer-body"></div>
   </aside>
+
+  <!-- AI 接口配置弹窗 -->
+  <div id="aiConfigBackdrop" class="drawer-backdrop hidden"></div>
+  <div id="aiConfigModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="aiConfigTitle">
+    <div class="modal-head">
+      <h3 id="aiConfigTitle">⚙️ 配置 AI 语法私教接口</h3>
+      <button id="btnCloseAIConfig" class="icon-btn small-icon" aria-label="关闭弹窗">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="muted-text">支持任何 OpenAI 兼容接口。Key <strong>仅保存在你当前浏览器的 localStorage</strong>，直连你的接口，不经过任何中转，也不会随学习记录导出。</p>
+
+      <div class="form-group">
+        <label class="form-label">一键预设</label>
+        <div class="preset-row">
+          <button type="button" class="preset-btn" data-preset="deepseek">DeepSeek</button>
+          <button type="button" class="preset-btn" data-preset="siliconflow">硅基流动</button>
+          <button type="button" class="preset-btn" data-preset="openai">OpenAI</button>
+          <button type="button" class="preset-btn" data-preset="custom">自定义</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="aiBaseUrl">Base URL</label>
+        <input id="aiBaseUrl" type="url" class="search-input" placeholder="https://api.deepseek.com/v1" />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="aiApiKey">API Key</label>
+        <input id="aiApiKey" type="password" class="search-input" placeholder="sk-..." autocomplete="off" />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="aiModel">Model 模型名</label>
+        <input id="aiModel" type="text" class="search-input" placeholder="deepseek-chat" />
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button id="btnClearAIConfig" class="btn danger-ghost small">清除配置</button>
+      <div style="display:flex;gap:8px">
+        <button id="btnCancelAIConfig" class="btn ghost">取消</button>
+        <button id="btnSaveAIConfig" class="btn primary">保存配置</button>
+      </div>
+    </div>
+  </div>
 
   <!-- 轻提示 Toast -->
   <div id="toast" class="toast hidden"></div>
