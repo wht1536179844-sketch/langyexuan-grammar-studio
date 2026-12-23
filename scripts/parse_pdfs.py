@@ -300,16 +300,88 @@ def norm_zh(s: str) -> str:
     return re.sub(r"[\s，。！？；：、,.!?;:\"'“”‘’()（）\[\]—–\-]", "", s or "").lower()
 
 
+IRREG_MAP = {
+    "go": ["went", "gone"],
+    "come": ["came", "come"],
+    "eat": ["ate", "eaten"],
+    "see": ["saw", "seen"],
+    "buy": ["bought"],
+    "bring": ["brought"],
+    "catch": ["caught"],
+    "teach": ["taught"],
+    "think": ["thought"],
+    "find": ["found"],
+    "make": ["made"],
+    "take": ["took", "taken"],
+    "give": ["gave", "given"],
+    "write": ["wrote", "written"],
+    "speak": ["spoke", "spoken"],
+    "break": ["broke", "broken"],
+    "know": ["knew", "known"],
+    "fly": ["flew", "flown"],
+    "wear": ["wore", "worn"],
+    "run": ["ran", "run"],
+    "sing": ["sang", "sung"],
+    "drink": ["drank", "drunk"],
+    "swim": ["swam", "swum"],
+    "sleep": ["slept"],
+    "leave": ["left"],
+    "meet": ["met"],
+    "keep": ["kept"],
+    "feel": ["felt"],
+    "tell": ["told"],
+    "sell": ["sold"],
+    "say": ["said"],
+    "pay": ["paid"],
+    "hear": ["heard"],
+    "read": ["read"],
+    "begin": ["began", "begun"],
+    "choose": ["chose", "chosen"],
+    "drive": ["drove", "driven"],
+    "steal": ["stole", "stolen"],
+    "fall": ["fell", "fallen"],
+    "grow": ["grew", "grown"],
+    "show": ["showed", "shown"],
+    "throw": ["threw", "thrown"],
+    "draw": ["drew", "drawn"],
+    "bite": ["bit", "bitten"],
+    "hide": ["hid", "hidden"],
+    "forget": ["forgot", "forgotten"],
+    "freeze": ["froze", "frozen"],
+    "wake": ["woke", "woken"],
+    "tear": ["tore", "torn"],
+    "do": ["did", "done"],
+    "be": ["am", "is", "are", "was", "were", "been"],
+    "have": ["has", "had"],
+    "lie": ["lay", "lain", "lying"],
+    "person": ["people"],
+    "child": ["children"],
+    "man": ["men"],
+    "woman": ["women"],
+    "tooth": ["teeth"],
+}
+
+HINT_SIGNAL_RE = re.compile(
+    r"(=|\[(vt|vi|adj|adv|n|v|prep)|单复数|不可数|强制用|注意|题目中的括号)"
+)
+
+PURE_ZH_HINT_KEYS = (
+    "单复数同型", "注意时态", "不可数", "省略", "虚拟", "倒装", "强调", "强制用", "注意",
+)
+
+WATERMARK_LINE_RE = re.compile(r"^(?:B\s*站[·\-\s]*)?温州浪叶轩原创$|^[B站温州浪叶轩原创]$")
+
+
 def extract_content_en_words(hint: str) -> list[str]:
-    cleaned = re.sub(r"\[[^\]]*\]", " ", hint)
-    words = re.findall(r"[A-Za-z]+", cleaned.lower())
+    # 保留方括号中的英文词形变化（如 [went/gone]、[heard/heard]），仅靠 POS_WORDS 过滤词性缩写
+    words = re.findall(r"[A-Za-z]+", (hint or "").lower())
     return [w for w in words if len(w) >= 2 and w not in POS_WORDS]
 
 
 def hint_matches_en(hint: str, en_answer: str) -> bool:
     en_low = (en_answer or "").lower()
     en_words = set(re.findall(r"[a-z]+", en_low))
-    if any(k in hint for k in ("单复数同型", "注意时态", "不可数", "省略", "虚拟", "倒装", "强调")):
+    if any(k in hint for k in PURE_ZH_HINT_KEYS):
         return True
     h_words = extract_content_en_words(hint)
     if not h_words:
@@ -321,22 +393,10 @@ def hint_matches_en(hint: str, en_answer: str) -> bool:
         stem = hw[:4] if len(hw) >= 5 else hw[:3]
         if len(stem) >= 3 and any(ew.startswith(stem) or hw.startswith(ew[:4]) for ew in en_words if len(ew) >= 3):
             return True
-        # 常见不规则动词映射
-        irreg = {
-            "go": "went", "come": "came", "eat": "ate", "see": "saw",
-            "buy": "bought", "bring": "brought", "catch": "caught", "teach": "taught",
-            "think": "thought", "find": "found", "make": "made", "take": "took",
-            "give": "gave", "write": "wrote", "speak": "spoke", "break": "broke",
-            "know": "knew", "fly": "flew", "wear": "wore", "run": "ran",
-            "sing": "sang", "drink": "drank", "swim": "swam", "sleep": "slept",
-            "leave": "left", "meet": "met", "keep": "kept", "feel": "felt",
-            "tell": "told", "sell": "sold", "say": "said", "pay": "paid",
-            "hear": "heard", "read": "read", "write": "written", "person": "people",
-            "child": "children", "man": "men", "woman": "women", "tooth": "teeth",
-        }
-        if hw in irreg and irreg[hw] in en_words:
+        # 不规则动词与复数映射（支持过去式/过去分词列表）
+        if hw in IRREG_MAP and any(v in en_words for v in IRREG_MAP[hw]):
             return True
-        if any(v == hw and k in en_words for k, v in irreg.items()):
+        if any(hw in vals and (k in en_words or any(v in en_words for v in vals)) for k, vals in IRREG_MAP.items()):
             return True
     return False
 
@@ -358,46 +418,295 @@ def zh_match_score(stem_zh: str, target_zh: str) -> float:
     return inter / union if union else 0.0
 
 
+def _join_lines_smart(lines: list[str]) -> str:
+    """拼接同一道题的跨行文本：去掉中文之间多余空格，保留英文单词间空格。"""
+    if not lines:
+        return ""
+    out = lines[0].strip()
+    for raw in lines[1:]:
+        nxt = raw.strip()
+        if not nxt:
+            continue
+        prev_ch = out[-1] if out else ""
+        next_ch = nxt[0]
+        if (
+            re.match(r"[\u4e00-\u9fff，。！？；：、（）\[\]]", prev_ch)
+            and re.match(r"[\u4e00-\u9fff，。！？；：、=）\]（\[]", next_ch)
+        ):
+            out += nxt
+        elif prev_ch in "=/[（(" or next_ch in "=/)]），。！？；：、":
+            out += nxt
+        else:
+            out += " " + nxt
+    return re.sub(r"\s+", " ", out).strip()
+
+
+def _clean_hint_text(hint: str) -> str:
+    s = re.sub(r"\s+", " ", hint or "").strip()
+    # 去掉末尾多余句号
+    s = s.rstrip("。.")
+    # 去掉末尾多余的孤立右圆括号/右方括号（保持内部成对括号完整）
+    while s.endswith(("）", ")", "]")):
+        if s.endswith(("）", ")")):
+            depth = 0
+            unbalanced = False
+            for ch in s:
+                if ch in "（(":
+                    depth += 1
+                elif ch in "）)":
+                    depth -= 1
+                    if depth < 0:
+                        unbalanced = True
+                        break
+            if unbalanced or depth < 0:
+                s = s[:-1].rstrip()
+                continue
+        if s.endswith("]"):
+            depth = 0
+            unbalanced = False
+            for ch in s:
+                if ch == "[":
+                    depth += 1
+                elif ch == "]":
+                    depth -= 1
+                    if depth < 0:
+                        unbalanced = True
+                        break
+            if unbalanced or depth < 0:
+                s = s[:-1].rstrip()
+                continue
+        break
+    s = s.strip(" ，,；;")
+    # 修复极少数水印单字夹在开头
+    s = re.sub(r"^(?:[B站浪轩原创]+)\s+", "", s)
+    return s.strip()
+
+
+def split_stem_and_hint(item_text: str) -> tuple[str, str]:
+    """把一道完整的单题文本拆分为 (中文题干, 生词/作答提示)。兼容题干含括号、括号混用及漏打右括号。"""
+    s = re.sub(r"^(\d{1,2})\s*[.．、]\s*", "", item_text.strip())
+    if not s:
+        return "", ""
+
+    open_chars = {"（", "(", "["}
+    close_map = {"（": "）", "(": ")", "[": "]"}
+    all_closes = {"）", ")", "]"}
+
+    n = len(s)
+    hint_start = -1
+    hint_end = n
+    i = 0
+    while i < n:
+        ch = s[i]
+        if ch in open_chars:
+            # 找到这个左括号对应的闭合右括号（如果有的话）
+            depth = 1
+            j = i + 1
+            while j < n and depth > 0:
+                if s[j] in open_chars:
+                    depth += 1
+                elif s[j] in all_closes:
+                    depth -= 1
+                j += 1
+            if depth == 0:
+                inner = s[i + 1 : j - 1]
+                tail = s[j:].strip()
+                # 如果这个括号内部不含任何提示信号，且后面还有中文正文和后续括号，则视为题干内嵌括号，跳过继续找
+                has_later_bracket = any(c in tail for c in ("（", "(", "["))
+                has_tail_zh = bool(re.search(r"[\u4e00-\u9fff]", tail))
+                if not HINT_SIGNAL_RE.search(inner) and has_tail_zh and has_later_bracket:
+                    i = j
+                    continue
+                # 如果这个括号本身包含提示信号，就是生词提示起点，严格截取到对应闭合括号
+                if HINT_SIGNAL_RE.search(inner):
+                    hint_start = i
+                    hint_end = j - 1
+                    break
+                # 不含提示信号但也没有后续括号，直接放弃
+                i = j
+                continue
+            else:
+                # 未闭合：检查从这里到末尾是否包含提示信号（如漏打最外层右括号）
+                rest = s[i + 1 :]
+                if HINT_SIGNAL_RE.search(rest):
+                    hint_start = i
+                    hint_end = n
+                break
+        i += 1
+
+    if hint_start < 0:
+        return "", ""
+
+    stem = s[:hint_start].strip().rstrip("。？?！!;；")
+    raw_hint = s[hint_start + 1 : hint_end].strip()
+    hint = _clean_hint_text(raw_hint)
+    # 兜底清理水印残留
+    hint = re.sub(r"\s*B\s*站[·\-\s]*温州浪叶轩原创\s*", "", hint).strip()
+    if not stem or not hint:
+        return "", ""
+    return stem, hint
+
+
+def _extract_page_question_zones(page) -> list[tuple[float, float]]:
+    """根据 '第X期' 与 '部分要点总结' 的 y 坐标切分出当前页的题目区域 (y_min, y_max)。"""
+    d = page.get_text("dict")
+    events = []  # (y0, kind)
+    for b in d["blocks"]:
+        if b["type"] != 0:
+            continue
+        for line in b["lines"]:
+            txt = "".join(sp["text"] for sp in line["spans"]).strip()
+            if not txt:
+                continue
+            y0 = line["bbox"][1]
+            if EP_HEAD_RE.match(txt) and len(txt) < 75:
+                events.append((y0, "ep"))
+            elif txt.startswith("部分要点总结"):
+                events.append((y0, "summary"))
+            elif txt.startswith("习题：") or txt.startswith("习题:"):
+                events.append((y0, "ex_start"))
+    events.sort()
+    # 默认页面顶部延续上一页的题目区（除非一开头就是 '部分要点总结'）
+    zones = []
+    cur_start = 0.0
+    in_q = True
+    for y0, kind in events:
+        if kind == "summary":
+            if in_q and y0 > cur_start:
+                zones.append((cur_start, y0 - 1.0))
+            in_q = False
+        elif kind in ("ex_start", "ep"):
+            if not in_q:
+                cur_start = y0
+                in_q = True
+            elif kind == "ep" and y0 > cur_start + 5:
+                # 连续两期之间没有 summary 的情况，保持在题目区
+                pass
+    if in_q:
+        zones.append((cur_start, page.rect.height + 1.0))
+    return zones
+
+
 def extract_hint_candidates_from_questions_pdf() -> list[tuple[str, str]]:
-    """从《仅题目》PDF 全量提取所有可靠的 (中文题干, 括号生词提示) 候选对，不做盲目期号绑定"""
+    """从《仅题目》PDF 按坐标严格分栏提取所有可靠的 (中文题干, 生词提示) 候选对。"""
     doc = fitz.open(QUESTIONS_PDF)
     candidates = []
     seen = set()
 
-    def scan_text(txt: str):
-        # 匹配形如 "1.她穿着她的裙子（穿=wear，裙子=skirt）"
-        # 允许括号内嵌套一层小括号/方括号
-        pattern = re.compile(
-            r"(?:^|(?<=\s)|(?<=。)|(?<=[)）]))(\d{1,2})\s*[.．]\s*([^0-9\n=]{2,90}?)[（(]([^()（）]*?(?:[（(][^()（）]*[)）][^()（）]*)*)[)）]"
-        )
-        for m in pattern.finditer(txt):
-            stem = re.sub(r"\s+", "", m.group(2)).strip("。？?！!")
-            hint = re.sub(r"\s+", " ", m.group(3)).strip()
+    def consume_stream(lines: list[str]):
+        items = []
+        cur = []
+        for ln in lines:
+            if Q_START_RE.match(ln):
+                if cur:
+                    items.append(_join_lines_smart(cur))
+                cur = [ln]
+            elif cur:
+                cur.append(ln)
+        if cur:
+            items.append(_join_lines_smart(cur))
+
+        for item in items:
+            stem, hint = split_stem_and_hint(item)
             if not stem or not hint:
                 continue
             if not re.search(r"[\u4e00-\u9fff]", stem):
                 continue
             if SUMMARY_BLACKLIST_RE.search(stem):
                 continue
-            if "=" not in hint and not re.search(r"\[(vt|vi|adj|adv|n|v|prep)", hint) and "单复数" not in hint and "注意" not in hint:
+            if not HINT_SIGNAL_RE.search(hint):
                 continue
             if any(bad in hint for bad in ("特殊情况加", "可理解为", "详见", "非全面", "英语无量词", "具体请看")):
                 continue
-            if len(hint) > 200 or len(stem) > 70:
+            if len(hint) > 260 or len(stem) > 90:
                 continue
             k = (norm_zh(stem), hint)
             if k not in seen:
                 seen.add(k)
                 candidates.append((stem, hint))
 
+    def _merge_spans_to_lines(spans: list[tuple[float, float, float, str]]) -> list[str]:
+        """将同一栏的 spans 按垂直位置 y 聚合成行，行内按 x 升序拼接。"""
+        if not spans:
+            return []
+        spans.sort(key=lambda t: (t[0], t[1]))
+        rows = []
+        cur_y = spans[0][0]
+        cur_row = [spans[0]]
+        for sp in spans[1:]:
+            if abs(sp[0] - cur_y) <= 2.5:
+                cur_row.append(sp)
+            else:
+                cur_row.sort(key=lambda t: t[1])
+                rows.append("".join(t[3] for t in cur_row).strip())
+                cur_y = sp[0]
+                cur_row = [sp]
+        if cur_row:
+            cur_row.sort(key=lambda t: t[1])
+            rows.append("".join(t[3] for t in cur_row).strip())
+        return [r for r in rows if r]
+
     for page in doc:
-        blocks = [b for b in page.get_text("blocks") if b[6] == 0 and b[4].strip()]
-        # 逐块扫描（单栏/左右栏文本各自独立，彻底杜绝跨栏串行）
-        for b in blocks:
-            txt = clean_text(b[4])
-            # 按行保留空白，允许题干与括号之间换行，但不跨两道题
-            merged = re.sub(r"\n+", " ", txt)
-            scan_text(merged)
+        w = page.rect.width
+        mid_x = w * 0.495
+        zones = _extract_page_question_zones(page)
+        d = page.get_text("dict")
+        left_spans, right_spans = [], []
+        for b in d["blocks"]:
+            if b["type"] != 0:
+                continue
+            for line in b["lines"]:
+                # 整行级标题/水印过滤
+                full_line_txt = clean_text("".join(sp["text"] for sp in line["spans"])).strip()
+                if not full_line_txt:
+                    continue
+                if WATERMARK_LINE_RE.match(full_line_txt):
+                    continue
+                if EP_HEAD_RE.match(full_line_txt) and len(full_line_txt) < 75:
+                    continue
+                if full_line_txt.startswith("习题：") or full_line_txt.startswith("习题:") or full_line_txt.startswith("部分要点总结"):
+                    continue
+                if "习题" in full_line_txt and "附详细解析" in full_line_txt:
+                    continue
+                # span 级严格分栏（彻底消除左右两栏合并在同一 line 对象时的粘连）
+                for sp in line["spans"]:
+                    stxt = clean_text(sp["text"])
+                    if not stxt.strip():
+                        continue
+                    sx0, sy0, sx1, sy1 = sp["bbox"]
+                    # 忽略跨中线的超宽单行标题或页眉噪声
+                    if stxt.strip() in ("B", "站", "温", "州", "浪", "叶", "轩", "原", "创") and (sx1 - sx0) > 15:
+                        continue
+                    if not any(z0 <= sy0 < z1 for z0, z1 in zones):
+                        continue
+                    # 确定当前 span 所属 zone，防止同一栏跨要点总结区拼在一起
+                    zid = next((idx for idx, (z0, z1) in enumerate(zones) if z0 <= sy0 < z1), 0)
+                    # 用字符中点分栏，避免标点略微越过中线
+                    cx = (sx0 + sx1) * 0.5
+                    # 如果一个 span 内部同时横跨了左栏和右栏（极少见），按文本里的 "）\s*\d{1,2}\." 做硬切
+                    if sx0 < mid_x - 10 and sx1 > mid_x + 10 and re.search(r"[)）\]]\s*\d{1,2}\s*[.．]", stxt):
+                        parts = re.split(r"(?<=[)）\]])\s*(?=\d{1,2}\s*[.．])", stxt, maxsplit=1)
+                        if len(parts) == 2:
+                            left_spans.append((zid, sy0, sx0, sx1, parts[0]))
+                            right_spans.append((zid, sy0, mid_x + 1, sx1, parts[1]))
+                            continue
+                    if "温州浪叶轩" in stxt or "B站·" in stxt:
+                        continue
+                    if sx0 >= 280 and sx0 < mid_x and re.match(r"^(1[1-9]|2[0-9]|30)\s*[.．]?$", stxt.strip()):
+                        right_spans.append((zid, sy0, sx0, sx1, stxt))
+                    elif sx0 < mid_x and cx < mid_x:
+                        left_spans.append((zid, sy0, sx0, sx1, stxt))
+                    else:
+                        right_spans.append((zid, sy0, sx0, sx1, stxt))
+
+        # 按 zone 逐栏消费
+        for zid in range(len(zones)):
+            l_zone = [(y0, x0, x1, t) for (z, y0, x0, x1, t) in left_spans if z == zid]
+            r_zone = [(y0, x0, x1, t) for (z, y0, x0, x1, t) in right_spans if z == zid]
+            if l_zone:
+                consume_stream(_merge_spans_to_lines(l_zone))
+            if r_zone:
+                consume_stream(_merge_spans_to_lines(r_zone))
 
     return candidates
 

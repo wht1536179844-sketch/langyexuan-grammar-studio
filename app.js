@@ -118,7 +118,7 @@
     currentUnitId: null,
     currentQIdx: 0,
     queue: null, // null 或 { label, keys: [...] }
-    showHints: false,
+    showHints: true,
     drawerTab: "summary",
     notesFilterChapter: "all",
     reviewFilter: "due",
@@ -173,6 +173,7 @@
   function defaultProgress() {
     return {
       theme: "light",
+      showHints: true,
       lastUnitId: null,
       lastQIdx: 0,
       mastered: {}, // qKey -> true
@@ -1445,6 +1446,8 @@
 
     $("#btnToggleHint").addEventListener("click", () => {
       state.showHints = !state.showHints;
+      state.progress.showHints = state.showHints;
+      saveProgress();
       $("#qHints").classList.toggle("hidden", !state.showHints);
       $("#btnToggleHint").textContent = state.showHints ? "🙈 隐藏生词提示" : "💡 显示生词提示";
     });
@@ -1927,13 +1930,14 @@
 
   async function init() {
     applyTheme(state.progress.theme || "light");
+    state.showHints = state.progress.showHints !== false;
     bindEvents();
     bindAIEvents();
 
     try {
       const [notesRes, exRes] = await Promise.all([
-        fetch("./data/notes.json?v=20261220e"),
-        fetch("./data/exercises.json?v=20261220e"),
+        fetch("./data/notes.json?v=20261223a"),
+        fetch("./data/exercises.json?v=20261223a"),
       ]);
       if (!notesRes.ok || !exRes.ok) throw new Error("数据加载失败");
       const notes = await notesRes.json();
