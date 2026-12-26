@@ -1936,8 +1936,8 @@
 
     try {
       const [notesRes, exRes] = await Promise.all([
-        fetch("./data/notes.json?v=20261223a"),
-        fetch("./data/exercises.json?v=20261223a"),
+        fetch("./data/notes.json?v=20261226a"),
+        fetch("./data/exercises.json?v=20261226a"),
       ]);
       if (!notesRes.ok || !exRes.ok) throw new Error("数据加载失败");
       const notes = await notesRes.json();
